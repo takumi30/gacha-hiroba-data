@@ -131,6 +131,299 @@
         "サンリオ",
         "チャーム"
       ]
+    },
+    {
+      "id": "tamagotchi-push-charm",
+      "name": "たまごっち プッシュチャームコレクション",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4,
+      "total": 6
+    },
+    {
+      "id": "youkai-mejirushi",
+      "name": "妖怪ウォッチ めじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2027-01",
+      "total": 6,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "doraemon-mejirushi-3",
+      "name": "ドラえもん めじるしアクセサリー vol.3",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4,
+      "total": 6,
+      "tags": [
+        "めじるし"
+      ],
+      "resale": true
+    },
+    {
+      "id": "bananafish-mejirushi",
+      "name": "BANANA FISH めじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4,
+      "total": 5,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "persona-mejirushi",
+      "name": "ペルソナ 歴代主人公 めじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4,
+      "total": 8,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "codegeass-mejirushi",
+      "name": "コードギアス めじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4,
+      "total": 5,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "usamaru-mejirushi",
+      "name": "うさまる めじるしガチャマスコット",
+      "maker": "タカラトミーアーツ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3,
+      "total": 5,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "harrypotter-mejirushi",
+      "name": "ハリー・ポッター プラプラめじるしガチャマスコット",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "nekodaikon-mejirushi",
+      "name": "ふわふわ大根おろしのねこちゃあぁぁん めじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3,
+      "total": 5,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "kishix-mejirushi",
+      "name": "騎士X めじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4,
+      "total": 4,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "hg-project-red",
+      "name": "HG PROJECT R.E.D.",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4,
+      "total": 4
+    },
+    {
+      "id": "robot-damashii-mini-2",
+      "name": "ROBOT魂 Miniature Collection2",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4,
+      "total": 4
+    },
+    {
+      "id": "disney-princess-mirror",
+      "name": "ディズニープリンセス コンパクトミラー",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4,
+      "total": 5
+    },
+    {
+      "id": "chameleon-apiru",
+      "name": "カメレオンアピるチャーム",
+      "maker": "ターリン・インターナショナル",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3,
+      "total": 9
+    },
+    {
+      "id": "nyanchu-puppet",
+      "name": "ニャンちゅう フィンガーパペットぬいぐるみ",
+      "maker": "パレード",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "total": 5
+    },
+    {
+      "id": "neko-shokupan-pouch",
+      "name": "ねこねこ食パンポーチ（#C-pla限定）",
+      "maker": "オールハーツ・カンパニー",
+      "price": 500,
+      "releaseMonth": "2026-12"
+    },
+    {
+      "id": "brunch-brother-ring-2",
+      "name": "BRUNCH BROTHER つながリングチャーム Part2",
+      "maker": "タカラトミーアーツ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3
+    },
+    {
+      "id": "uchinoko-button",
+      "name": "うちの子 おしゃべりボタン",
+      "maker": "ピーナッツ・クラブ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "total": 5
+    },
+    {
+      "id": "kobito-metal",
+      "name": "こびとづかん メタルフィギュアコレクション",
+      "maker": "Qualia",
+      "price": 500,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 1,
+      "total": 6
+    },
+    {
+      "id": "spiderman-mejirushi",
+      "name": "MARVEL スパイダーマン めじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3,
+      "total": 5,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "remember-me-swing",
+      "name": "リメンバー・ミー スイングマスコット",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3,
+      "total": 4
+    },
+    {
+      "id": "marvel-korechara",
+      "name": "MARVEL コレキャラ！めじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "total": 6,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "stranger-things-metal",
+      "name": "STRANGER THINGS メタルチャームマスコット",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4,
+      "total": 6
+    },
+    {
+      "id": "capybara-biyori-2",
+      "name": "ちゅるりカピバラ日和2",
+      "maker": "トカゲドー",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "total": 7
+    },
+    {
+      "id": "sanrio-holiday-ornament",
+      "name": "サンリオキャラクターズ Holidayオーナメントチャーム",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "total": 5
+    },
+    {
+      "id": "meisakukun-charm",
+      "name": "あはれ！名作くん キラキラちゅるん2連チャーム",
+      "maker": "YSN",
+      "price": 400,
+      "releaseMonth": "2027-01",
+      "total": 5
+    },
+    {
+      "id": "tenipuri-mejirushi",
+      "name": "新テニスの王子様 ラブいコ めじるしガチャマスコット",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2027-01",
+      "total": 5,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "fancy-mingei",
+      "name": "ファンシー民芸",
+      "maker": "タカラトミーアーツ",
+      "price": 300,
+      "releaseMonth": "2027-01",
+      "releaseWeek": 3,
+      "total": 5
+    },
+    {
+      "id": "toystory-sid",
+      "name": "トイ・ストーリー シドが来た！",
+      "maker": "タカラトミーアーツ",
+      "price": 500,
+      "releaseMonth": "2027-01",
+      "total": 4
+    },
+    {
+      "id": "gundam-zero-03",
+      "name": "ガンダム ガシャポン戦士ZERO 03",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2027-01",
+      "total": 15
     }
   ],
   "arrivals": []
