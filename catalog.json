@@ -10,14 +10,16 @@
       "id": "gachaoukoku-ozu",
       "name": "ガチャ王国 オズコレボ広島店",
       "address": "広島市中区大手町1-8-17 木定ビル2F",
-      "area": "紙屋町・本通・八丁堀"
+      "area": "紙屋町・本通・八丁堀",
+      "gashaponCode": "S90000089"
     },
     {
       "id": "cpla-niitani",
       "name": "#C-pla 広島ニイタニビル店",
       "address": "広島市中区紙屋町2-2-16 広島ニイタニビル1F",
       "snsUrl": "https://x.com/Cplaniitanibiru",
-      "area": "紙屋町・本通・八丁堀"
+      "area": "紙屋町・本通・八丁堀",
+      "gashaponCode": "S90001514"
     },
     {
       "id": "cpla-hondori",
@@ -37,21 +39,24 @@
       "name": "ガシャポンのデパート エディオン広島本店",
       "address": "広島市中区紙屋町2-1-18 B1F",
       "snsUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001463",
-      "area": "紙屋町・本通・八丁堀"
+      "area": "紙屋町・本通・八丁堀",
+      "gashaponCode": "S90001463"
     },
     {
       "id": "gashapon-kamiyacho",
       "name": "ガシャポンのデパート 広島紙屋町店",
       "address": "広島市中区大手町2-3-3 アニメイトビル1F",
       "snsUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
-      "area": "紙屋町・本通・八丁堀"
+      "area": "紙屋町・本通・八丁堀",
+      "gashaponCode": "S90000481"
     },
     {
       "id": "gashapon-apina-hatchobori",
       "name": "ガシャポンのデパート アピナ広島八丁堀西店",
       "address": "広島市中区八丁堀16-10 ドン・キホーテ広島八丁堀西店7F",
       "snsUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
-      "area": "紙屋町・本通・八丁堀"
+      "area": "紙屋町・本通・八丁堀",
+      "gashaponCode": "S90001657"
     },
     {
       "id": "dreamcapsule-shareo",
@@ -77,21 +82,24 @@
       "name": "ガシャポンのデパート ゆめタウン広島店",
       "address": "広島市南区皆実町2-8-17 ゆめタウン広島3F namco内",
       "snsUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
-      "area": "皆実町"
+      "area": "皆実町",
+      "gashaponCode": "S90000231"
     },
     {
       "id": "mori-gion",
       "name": "ガチャガチャの森 イオンモール広島祇園店",
       "address": "広島市安佐南区祇園3-2-1 イオンモール広島祇園3F",
       "snsUrl": "https://x.com/gachanomori",
-      "area": "祇園"
+      "area": "祇園",
+      "gashaponCode": "S90001541"
     },
     {
       "id": "mori-outlet",
       "name": "ガチャガチャの森 ジ・アウトレット広島店",
       "address": "広島市佐伯区石内東4-1-1 THE OUTLETS HIROSHIMA 1F",
       "snsUrl": "https://x.com/gachanomori",
-      "area": "石内"
+      "area": "石内",
+      "gashaponCode": "S90001009"
     }
   ],
   "products": [
@@ -5487,5 +5495,4661 @@
       "total": 15
     }
   ],
-  "arrivals": []
+  "arrivals": [
+    {
+      "productId": "g-4582769917271000-2026-12",
+      "storeId": "gachaoukoku-ozu",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000089",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770054637000-2026-12",
+      "storeId": "gachaoukoku-ozu",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000089",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770054675000-2026-12",
+      "storeId": "gachaoukoku-ozu",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000089",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770068320000-2026-12",
+      "storeId": "gachaoukoku-ozu",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000089",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770071122000-2026-12",
+      "storeId": "gachaoukoku-ozu",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000089",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770081435000-2026-12",
+      "storeId": "gachaoukoku-ozu",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000089",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770094428000-2026-12",
+      "storeId": "gachaoukoku-ozu",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000089",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770129083000-2026-12",
+      "storeId": "gachaoukoku-ozu",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000089",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118201942000-2026-12",
+      "storeId": "gachaoukoku-ozu",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000089",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770031041000-2026-12",
+      "storeId": "gachaoukoku-ozu",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000089",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770070248000-2026-12",
+      "storeId": "gachaoukoku-ozu",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000089",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770070828000-2026-12",
+      "storeId": "gachaoukoku-ozu",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000089",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770081442000-2026-12",
+      "storeId": "gachaoukoku-ozu",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000089",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770095050000-2026-12",
+      "storeId": "gachaoukoku-ozu",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000089",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770121926000-2026-12",
+      "storeId": "gachaoukoku-ozu",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000089",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770122039000-2026-12",
+      "storeId": "gachaoukoku-ozu",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000089",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770130003000-2026-12",
+      "storeId": "gachaoukoku-ozu",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000089",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770130089000-2026-12",
+      "storeId": "gachaoukoku-ozu",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000089",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770130171000-2026-12",
+      "storeId": "gachaoukoku-ozu",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000089",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770140187000-2026-12",
+      "storeId": "gachaoukoku-ozu",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000089",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770140972000-2026-12",
+      "storeId": "gachaoukoku-ozu",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000089",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770054811000-2026-12",
+      "storeId": "gachaoukoku-ozu",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000089",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118197153000-2026-12",
+      "storeId": "gachaoukoku-ozu",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000089",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769979750000-2026-12",
+      "storeId": "gachaoukoku-ozu",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000089",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770027907000-2026-12",
+      "storeId": "gachaoukoku-ozu",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000089",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770055245000-2026-12",
+      "storeId": "gachaoukoku-ozu",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000089",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770068597000-2026-12",
+      "storeId": "gachaoukoku-ozu",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000089",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770068931000-2026-12",
+      "storeId": "gachaoukoku-ozu",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000089",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770069310000-2026-12",
+      "storeId": "gachaoukoku-ozu",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000089",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770071078000-2026-12",
+      "storeId": "gachaoukoku-ozu",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000089",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770094374000-2026-12",
+      "storeId": "gachaoukoku-ozu",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000089",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769995149000-2026-12",
+      "storeId": "gachaoukoku-ozu",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000089",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770081527000-2026-12",
+      "storeId": "gachaoukoku-ozu",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000089",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770095128000-2026-12",
+      "storeId": "gachaoukoku-ozu",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000089",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770130461000-2026-12",
+      "storeId": "gachaoukoku-ozu",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000089",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118186980000-2026-12",
+      "storeId": "gachaoukoku-ozu",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000089",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770140798000-2026-12",
+      "storeId": "gachaoukoku-ozu",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000089",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770141047000-2026-12",
+      "storeId": "gachaoukoku-ozu",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000089",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770070507000-2026-12",
+      "storeId": "gachaoukoku-ozu",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000089",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770122138000-2026-11",
+      "storeId": "gachaoukoku-ozu",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000089",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770129953000-2026-11",
+      "storeId": "gachaoukoku-ozu",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000089",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770068450000-2026-11",
+      "storeId": "gachaoukoku-ozu",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000089",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118206602000-2026-11",
+      "storeId": "gachaoukoku-ozu",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000089",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770054699000-2026-11",
+      "storeId": "gachaoukoku-ozu",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000089",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770068917000-2026-11",
+      "storeId": "gachaoukoku-ozu",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000089",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770054996000-2026-11",
+      "storeId": "gachaoukoku-ozu",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000089",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770056044000-2026-11",
+      "storeId": "gachaoukoku-ozu",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000089",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770068269000-2026-11",
+      "storeId": "gachaoukoku-ozu",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000089",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770094725000-2026-11",
+      "storeId": "gachaoukoku-ozu",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000089",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770121650000-2026-11",
+      "storeId": "gachaoukoku-ozu",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000089",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770053920000-2026-11",
+      "storeId": "gachaoukoku-ozu",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000089",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118206565000-2026-11",
+      "storeId": "gachaoukoku-ozu",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000089",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770130461000-2026-12",
+      "storeId": "cpla-niitani",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001514",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118181442000-2026-12",
+      "storeId": "cpla-niitani",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001514",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770071115000-2026-12",
+      "storeId": "cpla-niitani",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001514",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769809545000-2026-11",
+      "storeId": "cpla-niitani",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001514",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118197078000-2026-11",
+      "storeId": "cpla-niitani",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001514",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769995729000-2026-11",
+      "storeId": "cpla-niitani",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001514",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770055764000-2026-11",
+      "storeId": "cpla-niitani",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001514",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770139204000-2026-11",
+      "storeId": "cpla-niitani",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001514",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118202307000-2026-11",
+      "storeId": "cpla-niitani",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001514",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769927607000-2026-11",
+      "storeId": "cpla-niitani",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001514",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769979248000-2026-11",
+      "storeId": "cpla-niitani",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001514",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118186485000-2026-11",
+      "storeId": "cpla-niitani",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001514",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769981838000-2026-11",
+      "storeId": "cpla-niitani",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001514",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770056051000-2026-11",
+      "storeId": "cpla-niitani",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001514",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770026689000-2026-11",
+      "storeId": "cpla-niitani",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001514",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770027259000-2026-12",
+      "storeId": "gashapon-edion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001463",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770054590000-2026-12",
+      "storeId": "gashapon-edion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001463",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770071214000-2026-12",
+      "storeId": "gashapon-edion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001463",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770071382000-2026-12",
+      "storeId": "gashapon-edion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001463",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770131406000-2026-12",
+      "storeId": "gashapon-edion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001463",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118184511000-2026-12",
+      "storeId": "gashapon-edion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001463",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770054637000-2026-12",
+      "storeId": "gashapon-edion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001463",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770054675000-2026-12",
+      "storeId": "gashapon-edion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001463",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770068320000-2026-12",
+      "storeId": "gashapon-edion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001463",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770081435000-2026-12",
+      "storeId": "gashapon-edion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001463",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770094428000-2026-12",
+      "storeId": "gashapon-edion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001463",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770129083000-2026-12",
+      "storeId": "gashapon-edion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001463",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118201942000-2026-12",
+      "storeId": "gashapon-edion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001463",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770070828000-2026-12",
+      "storeId": "gashapon-edion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001463",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770081442000-2026-12",
+      "storeId": "gashapon-edion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001463",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770121926000-2026-12",
+      "storeId": "gashapon-edion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001463",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770122039000-2026-12",
+      "storeId": "gashapon-edion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001463",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770140972000-2026-12",
+      "storeId": "gashapon-edion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001463",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770054811000-2026-12",
+      "storeId": "gashapon-edion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001463",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770095500000-2026-12",
+      "storeId": "gashapon-edion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001463",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770027907000-2026-12",
+      "storeId": "gashapon-edion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001463",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770070651000-2026-12",
+      "storeId": "gashapon-edion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001463",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770071078000-2026-12",
+      "storeId": "gashapon-edion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001463",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770094374000-2026-12",
+      "storeId": "gashapon-edion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001463",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769995149000-2026-12",
+      "storeId": "gashapon-edion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001463",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770081527000-2026-12",
+      "storeId": "gashapon-edion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001463",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770095128000-2026-12",
+      "storeId": "gashapon-edion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001463",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770139976000-2026-12",
+      "storeId": "gashapon-edion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001463",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770140798000-2026-12",
+      "storeId": "gashapon-edion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001463",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770015324000-2026-12",
+      "storeId": "gashapon-edion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001463",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770068900000-2026-12",
+      "storeId": "gashapon-edion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001463",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770121759000-2026-12",
+      "storeId": "gashapon-edion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001463",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770071030000-2026-12",
+      "storeId": "gashapon-edion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001463",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118198471000-2026-11",
+      "storeId": "gashapon-edion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001463",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770122138000-2026-11",
+      "storeId": "gashapon-edion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001463",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770129175000-2026-11",
+      "storeId": "gashapon-edion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001463",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769832642000-2026-11",
+      "storeId": "gashapon-edion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001463",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769911477000-2026-11",
+      "storeId": "gashapon-edion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001463",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770026795000-2026-11",
+      "storeId": "gashapon-edion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001463",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770070781000-2026-11",
+      "storeId": "gashapon-edion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001463",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770094824000-2026-11",
+      "storeId": "gashapon-edion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001463",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769979675000-2026-11",
+      "storeId": "gashapon-edion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001463",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770076783000-2026-11",
+      "storeId": "gashapon-edion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001463",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770081497000-2026-11",
+      "storeId": "gashapon-edion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001463",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770054651000-2026-11",
+      "storeId": "gashapon-edion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001463",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770094725000-2026-11",
+      "storeId": "gashapon-edion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001463",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770130454000-2026-11",
+      "storeId": "gashapon-edion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001463",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4549660664413000-2026-11",
+      "storeId": "gashapon-edion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001463",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4549660664437000-2026-11",
+      "storeId": "gashapon-edion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001463",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118186485000-2026-11",
+      "storeId": "gashapon-edion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001463",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118206145000-2026-11",
+      "storeId": "gashapon-edion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001463",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769817021000-2026-11",
+      "storeId": "gashapon-edion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001463",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770068832000-2026-11",
+      "storeId": "gashapon-edion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001463",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118184511000-2026-12",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770026863000-2026-12",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770054637000-2026-12",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770054675000-2026-12",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770068320000-2026-12",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770081435000-2026-12",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770094428000-2026-12",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770129083000-2026-12",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118201942000-2026-12",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770070828000-2026-12",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770081442000-2026-12",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770121926000-2026-12",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770122039000-2026-12",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770139921000-2026-12",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770054811000-2026-12",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770095500000-2026-12",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118197153000-2026-12",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769979750000-2026-12",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770055245000-2026-12",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770068597000-2026-12",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770068931000-2026-12",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770070651000-2026-12",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770071078000-2026-12",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770094374000-2026-12",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770095425000-2026-12",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769995149000-2026-12",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770095128000-2026-12",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770130461000-2026-12",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118186980000-2026-12",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770027174000-2026-12",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770140798000-2026-12",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770141047000-2026-12",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118185174000-2026-12",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770015324000-2026-12",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770068900000-2026-12",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770121759000-2026-12",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118181442000-2026-12",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769981845000-2026-12",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770071115000-2026-12",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770070507000-2026-12",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770071030000-2026-12",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118198471000-2026-11",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769809545000-2026-11",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769968518000-2026-11",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770027587000-2026-11",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770095142000-2026-11",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770122138000-2026-11",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770129175000-2026-11",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118181701000-2026-11",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118197078000-2026-11",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769832642000-2026-11",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769928567000-2026-11",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770026795000-2026-11",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770070613000-2026-11",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770070781000-2026-11",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770129953000-2026-11",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118201843000-2026-11",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769891229000-2026-11",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770054583000-2026-11",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770054699000-2026-11",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770055559000-2026-11",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770076783000-2026-11",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770081497000-2026-11",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118202307000-2026-11",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770026931000-2026-11",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770054651000-2026-11",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770070644000-2026-11",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770070897000-2026-11",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770129830000-2026-11",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770130447000-2026-11",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770130454000-2026-11",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4549660664413000-2026-11",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118186485000-2026-11",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118206145000-2026-11",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769817021000-2026-11",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118186904000-2026-11",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770053920000-2026-11",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770069136000-2026-11",
+      "storeId": "gashapon-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770026863000-2026-12",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770054637000-2026-12",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770054668000-2026-12",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770068320000-2026-12",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770094428000-2026-12",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118201942000-2026-12",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770029062000-2026-12",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770070828000-2026-12",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770121926000-2026-12",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770122039000-2026-12",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770139921000-2026-12",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770140972000-2026-12",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770054811000-2026-12",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770095500000-2026-12",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118197153000-2026-12",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770055245000-2026-12",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770070651000-2026-12",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770094374000-2026-12",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769995149000-2026-12",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770068986000-2026-12",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770081527000-2026-12",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770095128000-2026-12",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770129472000-2026-12",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770130461000-2026-12",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770139976000-2026-12",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118186980000-2026-12",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770140798000-2026-12",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770141047000-2026-12",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769855658000-2026-12",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770015324000-2026-12",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770027372000-2026-12",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770121759000-2026-12",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118181442000-2026-12",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769981845000-2026-12",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770071115000-2026-12",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770070507000-2026-12",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770071030000-2026-12",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118185273000-2026-11",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118198471000-2026-11",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769968518000-2026-11",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770027587000-2026-11",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770095142000-2026-11",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770122138000-2026-11",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770129175000-2026-11",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770071160000-2026-11",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770139730000-2026-11",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4535123852138000-2026-11",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769832642000-2026-11",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769928567000-2026-11",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770026795000-2026-11",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770070613000-2026-11",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770070774000-2026-11",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770070781000-2026-11",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770094824000-2026-11",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770129953000-2026-11",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769995729000-2026-11",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770055436000-2026-11",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770055764000-2026-11",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118201843000-2026-11",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769891229000-2026-11",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769979675000-2026-11",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770026610000-2026-11",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770054583000-2026-11",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770054699000-2026-11",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770055559000-2026-11",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770070873000-2026-11",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770076783000-2026-11",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770081497000-2026-11",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770081770000-2026-11",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770095487000-2026-11",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770139204000-2026-11",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118202307000-2026-11",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770026931000-2026-11",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770054651000-2026-11",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770068580000-2026-11",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770070644000-2026-11",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770070897000-2026-11",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770094725000-2026-11",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770129199000-2026-11",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770130447000-2026-11",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770140125000-2026-11",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770141306000-2026-11",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4549660664413000-2026-11",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4549660664437000-2026-11",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118186485000-2026-11",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118206145000-2026-11",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769817021000-2026-11",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770068832000-2026-11",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118182043000-2026-11",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118186904000-2026-11",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770053920000-2026-11",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770094367000-2026-11",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770055627000-2026-11",
+      "storeId": "gashapon-apina-hatchobori",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118184511000-2026-12",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770054637000-2026-12",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770054675000-2026-12",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770068320000-2026-12",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770081435000-2026-12",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770094428000-2026-12",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770129083000-2026-12",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770029062000-2026-12",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770095050000-2026-12",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770122039000-2026-12",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770130003000-2026-12",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770130171000-2026-12",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770139921000-2026-12",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770140972000-2026-12",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770054811000-2026-12",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770095500000-2026-12",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118197153000-2026-12",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769979750000-2026-12",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770027907000-2026-12",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770055245000-2026-12",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770068931000-2026-12",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770069310000-2026-12",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770070651000-2026-12",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770071078000-2026-12",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770094374000-2026-12",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770095425000-2026-12",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770095517000-2026-12",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769995149000-2026-12",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770068986000-2026-12",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770095128000-2026-12",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770129472000-2026-12",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770139976000-2026-12",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118186980000-2026-12",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770027174000-2026-12",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770140798000-2026-12",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770141047000-2026-12",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118185174000-2026-12",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770015324000-2026-12",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770068900000-2026-12",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770121759000-2026-12",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769981845000-2026-12",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770070507000-2026-12",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118198471000-2026-11",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769809545000-2026-11",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770026788000-2026-11",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770027587000-2026-11",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770095142000-2026-11",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770129175000-2026-11",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118181701000-2026-11",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118197078000-2026-11",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769832642000-2026-11",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769911477000-2026-11",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769928567000-2026-11",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770026795000-2026-11",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770068276000-2026-11",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770068979000-2026-11",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770070613000-2026-11",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770070774000-2026-11",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770070781000-2026-11",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770094824000-2026-11",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118201843000-2026-11",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118202550000-2026-11",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770026610000-2026-11",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770054583000-2026-11",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770054699000-2026-11",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770055559000-2026-11",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770076783000-2026-11",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118202307000-2026-11",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770026931000-2026-11",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770054651000-2026-11",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770068580000-2026-11",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770070644000-2026-11",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770129830000-2026-11",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770130454000-2026-11",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118186485000-2026-11",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118206145000-2026-11",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769817021000-2026-11",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770068832000-2026-11",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770098372000-2026-11",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118182043000-2026-11",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118186904000-2026-11",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770053920000-2026-11",
+      "storeId": "gashapon-youmetown",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118198037000-2026-12",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770070811000-2026-12",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769917271000-2026-12",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770026863000-2026-12",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770054675000-2026-12",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770068320000-2026-12",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770071122000-2026-12",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770076530000-2026-12",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770094428000-2026-12",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770129083000-2026-12",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118201942000-2026-12",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770029062000-2026-12",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770031041000-2026-12",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770069396000-2026-12",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770070248000-2026-12",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770070828000-2026-12",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770081442000-2026-12",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770095050000-2026-12",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770121926000-2026-12",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770122039000-2026-12",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770122565000-2026-12",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770130003000-2026-12",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770130065000-2026-12",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770130089000-2026-12",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770130171000-2026-12",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770131482000-2026-12",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770140972000-2026-12",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770054811000-2026-12",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770095500000-2026-12",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118197153000-2026-12",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770027907000-2026-12",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770068597000-2026-12",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770069310000-2026-12",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770070651000-2026-12",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770071078000-2026-12",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770094374000-2026-12",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770095425000-2026-12",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4549660562610000-2026-12",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769995149000-2026-12",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770081527000-2026-12",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770095128000-2026-12",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770095289000-2026-12",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770129472000-2026-12",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770130461000-2026-12",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770139976000-2026-12",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118186980000-2026-12",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770027174000-2026-12",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770129649000-2026-12",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770140798000-2026-12",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770141047000-2026-12",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118185174000-2026-12",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769855658000-2026-12",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769876240000-2026-12",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770015324000-2026-12",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770027372000-2026-12",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770068900000-2026-12",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770121759000-2026-12",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769981845000-2026-12",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770071115000-2026-12",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770070507000-2026-12",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770071030000-2026-12",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118185273000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118198471000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769752896000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769809545000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769968518000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770026788000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770095142000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770122138000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118181701000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118205483000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770139730000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4535123852138000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118121493000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118184474000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118197078000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769832642000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769846588000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769911477000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769928567000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769990762000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769995224000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770026795000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770054866000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770068276000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770068368000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770068979000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770070613000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770094824000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118185099000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769777059000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769888434000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770055436000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770068450000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770081565000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118201843000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118202550000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118206602000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769910876000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769979675000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770026610000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770054699000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770055559000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770081497000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770095487000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770139204000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770054996000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118202307000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770054651000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770056044000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770068269000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770070644000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770070897000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770121773000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770129199000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770129830000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770130447000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770141306000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118184450000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769927607000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769979248000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4549660664413000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4549660664437000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118181589000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118186485000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118206145000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769981838000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770055405000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770055498000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770068832000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770081596000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770098372000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770121650000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118181541000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118186904000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769935077000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770053920000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770094367000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770026689000-2026-11",
+      "storeId": "mori-gion",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001541",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770027259000-2026-12",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770056068000-2026-12",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770070811000-2026-12",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770071214000-2026-12",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118184511000-2026-12",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769917271000-2026-12",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770026863000-2026-12",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770054637000-2026-12",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770054675000-2026-12",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770068320000-2026-12",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770071122000-2026-12",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770076530000-2026-12",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770094428000-2026-12",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770129083000-2026-12",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118201942000-2026-12",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770029062000-2026-12",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770031041000-2026-12",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770069396000-2026-12",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770070248000-2026-12",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770070828000-2026-12",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770081442000-2026-12",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770095050000-2026-12",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770121926000-2026-12",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770122039000-2026-12",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770122565000-2026-12",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770130003000-2026-12",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770130065000-2026-12",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770130089000-2026-12",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770130171000-2026-12",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770131482000-2026-12",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770139921000-2026-12",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770140187000-2026-12",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770140972000-2026-12",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770054811000-2026-12",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770095500000-2026-12",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118197153000-2026-12",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769979750000-2026-12",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770027907000-2026-12",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770055245000-2026-12",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770055429000-2026-12",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770068931000-2026-12",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770069310000-2026-12",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770070651000-2026-12",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770071078000-2026-12",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770094374000-2026-12",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770095425000-2026-12",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770095517000-2026-12",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769995149000-2026-12",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770068986000-2026-12",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770081527000-2026-12",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770095128000-2026-12",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770129472000-2026-12",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770130461000-2026-12",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770139976000-2026-12",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118186980000-2026-12",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770027174000-2026-12",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770129649000-2026-12",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770141047000-2026-12",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118185174000-2026-12",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769855658000-2026-12",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770015324000-2026-12",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770027372000-2026-12",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770068900000-2026-12",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769927997000-2026-12",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769981845000-2026-12",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770070507000-2026-12",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770071030000-2026-12",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118185273000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118198471000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769752896000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769809545000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769968518000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770026788000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770027587000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770095142000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770122138000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770129175000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118181701000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118205483000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4535123852138000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118121493000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118184474000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118197078000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769832642000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769846588000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769911477000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769928567000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769990762000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769995224000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770026795000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770054866000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770068276000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770068368000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770068979000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770070613000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770094824000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770149159000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118185099000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769777059000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769888434000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770055436000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770068450000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770081565000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118201843000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118202550000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118206602000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769891229000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769910876000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769979675000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770026610000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770054583000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770054699000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770055559000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770068917000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770069341000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770071467000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770076783000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770081497000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770095487000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770139204000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770054996000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118202307000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770054651000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770068269000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770068580000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770070644000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770070897000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770094725000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770121773000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770129199000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770129830000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770130447000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770140125000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118184450000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769911538000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769927607000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769979248000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4549660664413000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118181589000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118186485000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118206145000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770055498000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770068832000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770081596000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770098372000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770121650000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118211132000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118181541000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118186904000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769935077000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770053920000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118184122000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118206565000-2026-11",
+      "storeId": "mori-outlet",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    }
+  ]
 }
