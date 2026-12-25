@@ -17,9 +17,15 @@
       "snsUrl": "https://x.com/Cplaniitanibiru"
     },
     {
+      "id": "cpla-hondori",
+      "name": "#C-pla 広島本通り店",
+      "address": "広島市中区本通8-32 鷲尾本通ビル"
+    },
+    {
       "id": "cpla-parco",
       "name": "#C-pla 広島PARCO店",
-      "address": "広島市中区本通10-1 広島PARCO本館8F"
+      "address": "広島市中区本通10-1 広島PARCO本館8F",
+      "snsUrl": "https://x.com/cpla_parco"
     },
     {
       "id": "cpla-minamoa",
