@@ -101,7 +101,7 @@
       "maker": "Qualia",
       "price": 400,
       "releaseMonth": "2026-12",
-      "releaseWeek": 2,
+      "releaseWeek": 1,
       "total": 7,
       "tags": [
         "こびとづかん"
@@ -118,162 +118,6 @@
         "コジコジ",
         "サンリオ"
       ]
-    },
-    {
-      "id": "bandai-sanrio-donut-charm",
-      "name": "サンリオ ドリーミィドーナツチャーム",
-      "maker": "バンダイ",
-      "price": 300,
-      "releaseMonth": "2026-12",
-      "releaseWeek": 3,
-      "total": 5,
-      "tags": [
-        "サンリオ",
-        "チャーム"
-      ]
-    },
-    {
-      "id": "tamagotchi-push-charm",
-      "name": "たまごっち プッシュチャームコレクション",
-      "maker": "バンダイ",
-      "price": 400,
-      "releaseMonth": "2026-12",
-      "releaseWeek": 4,
-      "total": 6
-    },
-    {
-      "id": "youkai-mejirushi",
-      "name": "妖怪ウォッチ めじるしアクセサリー",
-      "maker": "バンダイ",
-      "price": 300,
-      "releaseMonth": "2027-01",
-      "total": 6,
-      "tags": [
-        "めじるし"
-      ]
-    },
-    {
-      "id": "doraemon-mejirushi-3",
-      "name": "ドラえもん めじるしアクセサリー vol.3",
-      "maker": "バンダイ",
-      "price": 300,
-      "releaseMonth": "2026-12",
-      "releaseWeek": 4,
-      "total": 6,
-      "tags": [
-        "めじるし"
-      ],
-      "resale": true
-    },
-    {
-      "id": "bananafish-mejirushi",
-      "name": "BANANA FISH めじるしアクセサリー",
-      "maker": "バンダイ",
-      "price": 400,
-      "releaseMonth": "2026-12",
-      "releaseWeek": 4,
-      "total": 5,
-      "tags": [
-        "めじるし"
-      ]
-    },
-    {
-      "id": "persona-mejirushi",
-      "name": "ペルソナ 歴代主人公 めじるしアクセサリー",
-      "maker": "バンダイ",
-      "price": 400,
-      "releaseMonth": "2026-12",
-      "releaseWeek": 4,
-      "total": 8,
-      "tags": [
-        "めじるし"
-      ]
-    },
-    {
-      "id": "codegeass-mejirushi",
-      "name": "コードギアス めじるしアクセサリー",
-      "maker": "バンダイ",
-      "price": 400,
-      "releaseMonth": "2026-12",
-      "releaseWeek": 4,
-      "total": 5,
-      "tags": [
-        "めじるし"
-      ]
-    },
-    {
-      "id": "usamaru-mejirushi",
-      "name": "うさまる めじるしガチャマスコット",
-      "maker": "タカラトミーアーツ",
-      "price": 300,
-      "releaseMonth": "2026-12",
-      "releaseWeek": 3,
-      "total": 5,
-      "tags": [
-        "めじるし"
-      ]
-    },
-    {
-      "id": "harrypotter-mejirushi",
-      "name": "ハリー・ポッター プラプラめじるしガチャマスコット",
-      "maker": "タカラトミーアーツ",
-      "price": 400,
-      "releaseMonth": "2026-12",
-      "releaseWeek": 3,
-      "tags": [
-        "めじるし"
-      ]
-    },
-    {
-      "id": "nekodaikon-mejirushi",
-      "name": "ふわふわ大根おろしのねこちゃあぁぁん めじるしアクセサリー",
-      "maker": "バンダイ",
-      "price": 300,
-      "releaseMonth": "2026-12",
-      "releaseWeek": 3,
-      "total": 5,
-      "tags": [
-        "めじるし"
-      ]
-    },
-    {
-      "id": "kishix-mejirushi",
-      "name": "騎士X めじるしアクセサリー",
-      "maker": "バンダイ",
-      "price": 400,
-      "releaseMonth": "2026-12",
-      "releaseWeek": 4,
-      "total": 4,
-      "tags": [
-        "めじるし"
-      ]
-    },
-    {
-      "id": "hg-project-red",
-      "name": "HG PROJECT R.E.D.",
-      "maker": "バンダイ",
-      "price": 500,
-      "releaseMonth": "2026-12",
-      "releaseWeek": 4,
-      "total": 4
-    },
-    {
-      "id": "robot-damashii-mini-2",
-      "name": "ROBOT魂 Miniature Collection2",
-      "maker": "バンダイ",
-      "price": 500,
-      "releaseMonth": "2026-12",
-      "releaseWeek": 4,
-      "total": 4
-    },
-    {
-      "id": "disney-princess-mirror",
-      "name": "ディズニープリンセス コンパクトミラー",
-      "maker": "バンダイ",
-      "price": 500,
-      "releaseMonth": "2026-12",
-      "releaseWeek": 4,
-      "total": 5
     },
     {
       "id": "chameleon-apiru",
@@ -300,14 +144,6 @@
       "releaseMonth": "2026-12"
     },
     {
-      "id": "brunch-brother-ring-2",
-      "name": "BRUNCH BROTHER つながリングチャーム Part2",
-      "maker": "タカラトミーアーツ",
-      "price": 300,
-      "releaseMonth": "2026-12",
-      "releaseWeek": 3
-    },
-    {
       "id": "uchinoko-button",
       "name": "うちの子 おしゃべりボタン",
       "maker": "ピーナッツ・クラブ",
@@ -325,61 +161,12 @@
       "total": 6
     },
     {
-      "id": "spiderman-mejirushi",
-      "name": "MARVEL スパイダーマン めじるしアクセサリー",
-      "maker": "バンダイ",
-      "price": 400,
-      "releaseMonth": "2026-11",
-      "releaseWeek": 3,
-      "total": 5,
-      "tags": [
-        "めじるし"
-      ]
-    },
-    {
-      "id": "remember-me-swing",
-      "name": "リメンバー・ミー スイングマスコット",
-      "maker": "バンダイ",
-      "price": 400,
-      "releaseMonth": "2026-11",
-      "releaseWeek": 3,
-      "total": 4
-    },
-    {
-      "id": "marvel-korechara",
-      "name": "MARVEL コレキャラ！めじるしアクセサリー",
-      "maker": "バンダイ",
-      "price": 400,
-      "releaseMonth": "2026-11",
-      "total": 6,
-      "tags": [
-        "めじるし"
-      ]
-    },
-    {
-      "id": "stranger-things-metal",
-      "name": "STRANGER THINGS メタルチャームマスコット",
-      "maker": "タカラトミーアーツ",
-      "price": 400,
-      "releaseMonth": "2026-11",
-      "releaseWeek": 4,
-      "total": 6
-    },
-    {
       "id": "capybara-biyori-2",
       "name": "ちゅるりカピバラ日和2",
       "maker": "トカゲドー",
       "price": 300,
       "releaseMonth": "2026-11",
       "total": 7
-    },
-    {
-      "id": "sanrio-holiday-ornament",
-      "name": "サンリオキャラクターズ Holidayオーナメントチャーム",
-      "maker": "バンダイ",
-      "price": 300,
-      "releaseMonth": "2026-11",
-      "total": 5
     },
     {
       "id": "meisakukun-charm",
@@ -390,7 +177,4282 @@
       "total": 5
     },
     {
-      "id": "tenipuri-mejirushi",
+      "id": "g-4570118184122000-2026-11",
+      "name": "【フラットガシャポン】たまごっち クリアラバーコースター",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 1,
+      "resale": true
+    },
+    {
+      "id": "g-4570118206565000-2026-11",
+      "name": "プリキュアオールスターズ 変身めじるしアクセサリー２",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 1,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "g-4582770026689000-2026-11",
+      "name": "プリキュアオールスターズ 変身ダイキャストチャーム＆パッケージ5",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 1
+    },
+    {
+      "id": "g-4582770055627000-2026-11",
+      "name": "HG レジェンドライダーvol.6",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 1
+    },
+    {
+      "id": "g-4582770069136000-2026-11",
+      "name": "MINECRAFT ぬいぐるみマスコット",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 1
+    },
+    {
+      "id": "g-4582770095357000-2026-11",
+      "name": "ZETT（ゼット） 野球グローブコレクション",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 1
+    },
+    {
+      "id": "g-4549660664413000-2026-11",
+      "name": "From TV animation ONE PIECE　ワンピの実 第一海戦",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 2,
+      "resale": true
+    },
+    {
+      "id": "g-4549660664437000-2026-11",
+      "name": "From TV animation ONE PIECE　ワンピの実 第二海戦",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 2,
+      "resale": true
+    },
+    {
+      "id": "g-4570118129611000-2026-11",
+      "name": "【ガシャポンバンダイオフィシャルショップ限定再販】なりきりオーナーシリーズ - 日産 歴代GT-R コレクタブルキー -",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 2,
+      "resale": true
+    },
+    {
+      "id": "g-4570118211132000-2026-11",
+      "name": "カピバラさん めじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 2,
+      "tags": [
+        "めじるし"
+      ],
+      "resale": true
+    },
+    {
+      "id": "g-4582769876028000-2026-11",
+      "name": "【ガシャポンバンダイオフィシャルショップ限定再販】たかはたまさお 木彫り風 FIGURE COLLECTION",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 2,
+      "resale": true
+    },
+    {
+      "id": "g-4570118206145000-2026-11",
+      "name": "たまごっち アクリルスライドミラーコレクション 30th anniversary edition",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 2,
+      "resale": true
+    },
+    {
+      "id": "g-4582769817021000-2026-11",
+      "name": "【フラットガシャポン】サンエックスユニバース ネイルシール",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 2,
+      "resale": true
+    },
+    {
+      "id": "g-4582769911231000-2026-11",
+      "name": "ぽぼっと。さんのひとくち粘土図鑑 めじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 2,
+      "tags": [
+        "めじるし"
+      ],
+      "resale": true
+    },
+    {
+      "id": "g-4582769968501000-2026-11",
+      "name": "おジャ魔女どれみ めじるしアクセサリー ポロンタップver.1",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 2,
+      "tags": [
+        "めじるし"
+      ],
+      "resale": true
+    },
+    {
+      "id": "g-4570118181541000-2026-11",
+      "name": "パワーパフ ガールズ めじるしアクセサリー3",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 2,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "g-4570118181589000-2026-11",
+      "name": "グレムリン ぬいぐるみマスコット",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 2
+    },
+    {
+      "id": "g-4570118182043000-2026-11",
+      "name": "それいけ！アンパンマン くるりんフェイスアンパンマン",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 2
+    },
+    {
+      "id": "g-4570118185587000-2026-11",
+      "name": "ドラえもん ベーカリーチャーム",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 2
+    },
+    {
+      "id": "g-4570118186485000-2026-11",
+      "name": "aespa ぷくっとリング",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 2
+    },
+    {
+      "id": "g-4570118186904000-2026-11",
+      "name": "ジュエルペット キラキラミラー風コレクション",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 2
+    },
+    {
+      "id": "g-4582769935077000-2026-11",
+      "name": "アニメ「桜蘭高校ホスト部」 つまんでつなげてますこっと",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 2
+    },
+    {
+      "id": "g-4582769981838000-2026-11",
+      "name": "機動戦士ガンダムSEED FREEDOM のっかるんです♪フィギュア",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 2
+    },
+    {
+      "id": "g-4582770053920000-2026-11",
+      "name": "モンチッチ ふわふわカラともマスコット",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 2
+    },
+    {
+      "id": "g-4582770054026000-2026-11",
+      "name": "お文具といっしょ カプセルラバーマスコット～おでんであったまるんです～",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 2
+    },
+    {
+      "id": "g-4582770055405000-2026-11",
+      "name": "From TV animation ONE PIECE ワンピの実 第二十七海戦",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 2
+    },
+    {
+      "id": "g-4582770055498000-2026-11",
+      "name": "【フラットガシャポン】ジョジョの奇妙な冒険 マウスシートコレクション",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 2
+    },
+    {
+      "id": "g-4582770055504000-2026-11",
+      "name": "銀魂 めじるしアクセサリー3 ～身に着けている物で趣味が大体分かる～",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 2,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "g-4582770055931000-2026-11",
+      "name": "STAR WARS ボトルキャップコレクション マンダロリアン・アンド・グローグー",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 2
+    },
+    {
+      "id": "g-4582770056051000-2026-11",
+      "name": "アイドリッシュセブン ふわふわぬいバッジvol.1",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 2
+    },
+    {
+      "id": "g-4582770068832000-2026-11",
+      "name": "とんがり帽子のアトリエ めじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 2,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "g-4582770081596000-2026-11",
+      "name": "Lil ala mode スイングコレクション ～天使と悪魔～",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 2
+    },
+    {
+      "id": "g-4582770094367000-2026-11",
+      "name": "まちぼうけ 冬の場合 その2",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 2
+    },
+    {
+      "id": "g-4582770098372000-2026-11",
+      "name": "PROJECT R.E.D. まちぼうけ",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 2
+    },
+    {
+      "id": "g-4582770121650000-2026-11",
+      "name": "チロルチョコ めじるしアクセサリー2",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 2,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "g-4582769769207000-2026-11",
+      "name": "【ガシャポンバンダイオフィシャルショップ限定再販】サンリオキャラクターズ 夢みるエンジェルスイング2",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3,
+      "resale": true
+    },
+    {
+      "id": "g-4582769889752000-2026-11",
+      "name": "【ガシャポンバンダイオフィシャルショップ限定再販】 たまごっち カラフルマルチチャーム",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3,
+      "resale": true
+    },
+    {
+      "id": "g-4582769911538000-2026-11",
+      "name": "モリゾーとキッコロ めじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3,
+      "tags": [
+        "めじるし"
+      ],
+      "resale": true
+    },
+    {
+      "id": "g-4582769860621000-2026-11",
+      "name": "妖怪ウォッチ ミニチュアパッケージコレクション",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3,
+      "resale": true
+    },
+    {
+      "id": "g-4582769898327000-2026-11",
+      "name": "PEANUTS めじるしアクセサリー FUNNY ver.",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3,
+      "tags": [
+        "めじるし"
+      ],
+      "resale": true
+    },
+    {
+      "id": "g-4582769898525000-2026-11",
+      "name": "クレヨンしんちゃん ミニチュアパッケージコレクション２",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3,
+      "resale": true
+    },
+    {
+      "id": "g-4582769927607000-2026-11",
+      "name": "機動戦士ガンダム ROBOT魂 ミニチュアコレクション",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3,
+      "resale": true
+    },
+    {
+      "id": "g-4582769890260000-2026-11",
+      "name": "ケロロ軍曹 ちびケロめじるしアクセサリーであります",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3,
+      "tags": [
+        "めじるし"
+      ],
+      "resale": true
+    },
+    {
+      "id": "g-4570118205940000-2026-11",
+      "name": "お茶犬・お茶猫 めじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3,
+      "tags": [
+        "めじるし"
+      ],
+      "resale": true
+    },
+    {
+      "id": "g-4582769995774000-2026-11",
+      "name": "ハイキュー!! めじるしアクセサリー アニマルver.1",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3,
+      "tags": [
+        "めじるし"
+      ],
+      "resale": true
+    },
+    {
+      "id": "g-4570118197252000-2026-11",
+      "name": "NO MORE映画泥棒 めじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3,
+      "tags": [
+        "めじるし"
+      ],
+      "resale": true
+    },
+    {
+      "id": "g-4570118184450000-2026-11",
+      "name": "“ディズニーキャラクター” なかよしペアスイング3",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4570118202307000-2026-11",
+      "name": "赤見かるび たべすぎまして・・・",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582769979248000-2026-11",
+      "name": "勝利の女神：NIKKE まちぼうけ",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582769995750000-2026-11",
+      "name": "初音ミク めじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "g-4582770026504000-2026-11",
+      "name": "TOM and JERRY なりきりハンバーガーマスコットチャーム",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582770026931000-2026-11",
+      "name": "“ピクサーキャラクター” 手作りおやつチャーム #しぼりクッキー",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582770054187000-2026-11",
+      "name": "名探偵コナン ぎゅーこっと2",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582770054651000-2026-11",
+      "name": "capsuleトルソー “ディズニーキャラクター” ミニチュア＆パッケージコレクション",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582770054996000-2026-11",
+      "name": "メイドインアビス めじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "g-4582770056044000-2026-11",
+      "name": "劇場版『チェンソーマン レゼ篇』 まちぼうけ",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582770061741000-2026-11",
+      "name": "すとぷり めじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "g-4582770068269000-2026-11",
+      "name": "リメンバー・ミー スイングマスコット",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3,
+      "total": 4
+    },
+    {
+      "id": "g-4582770068313000-2026-11",
+      "name": "“ディズニーキャラクター” 雪だるまふわふわめじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "g-4582770068351000-2026-11",
+      "name": "サンリオキャラクターズ 雪だるまふわふわめじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "g-4582770068580000-2026-11",
+      "name": "よこみぞゆりのなんでもいきもの ふわふわめじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "g-4582770070644000-2026-11",
+      "name": "まちぼうけ ダイナーの場合",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582770070897000-2026-11",
+      "name": "こんなこいるかな フォトフレームマスコット",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582770071191000-2026-11",
+      "name": "Sassy めじるしアクセサリー2",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "g-4582770094718000-2026-11",
+      "name": "クレヨンしんちゃん まちぼうけ8 『映画クレヨンしんちゃん 暗黒タマタマ大追跡』",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582770094725000-2026-11",
+      "name": "クレヨンしんちゃん カラともマスコット",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582770121773000-2026-11",
+      "name": "ホロライブ カラフルカラビナもふしっぽマスコット",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582770122527000-2026-11",
+      "name": "ウルトラマン ウルトラ怪獣ぽんちょめじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "g-4582770129199000-2026-11",
+      "name": "【フラットガシャポン】シュガーバニーズ クリアラバーコースター",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582770129830000-2026-11",
+      "name": "メゾピアノ グッズコレクション",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582770130447000-2026-11",
+      "name": "キングダム Comics Charm Collection",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582770130454000-2026-11",
+      "name": "【フラットガシャポン】キングダム ポスターコレクション",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582770139860000-2026-11",
+      "name": "豆ガシャ本 「犬夜叉」",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582770140125000-2026-11",
+      "name": "ちびまる子ちゃん＆クレヨンしんちゃん ラバーマスコット",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582770141306000-2026-11",
+      "name": "【フラットガシャポン】ゴジラ MOVIEクリアファイルコレクション",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4570118201843000-2026-11",
+      "name": "ハリー・ポッター ディスプレイコレクション～魔法の杖～",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4570118202550000-2026-11",
+      "name": "きらりん☆レボリューション つまんでつなげてますこっと",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4570118206602000-2026-11",
+      "name": "怒ったおおきいわんぴーすわんちゃあぁぁん2",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582769891229000-2026-11",
+      "name": "MINECRAFT ミニチュアパッケージチャーム",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582769910876000-2026-11",
+      "name": "パチンコ魂 SANYO サウンドコレクション",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582769979675000-2026-11",
+      "name": "HOT WHEELS™ ミニチュアパッケージチャーム",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582770026610000-2026-11",
+      "name": "JRはたらく電車 カラフルマルチチャーム",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582770054583000-2026-11",
+      "name": "【CAP'in GALLERY】クマども FIGURE COLLECTION",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582770054699000-2026-11",
+      "name": "【CAP'in GALLERY】SANRIO CHARACTERS Sugar & Spice",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582770054767000-2026-11",
+      "name": "サンリオキャラクターズ Holidayオーナメントチャーム",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3,
+      "total": 5
+    },
+    {
+      "id": "g-4582770055559000-2026-11",
+      "name": "【CAP'in GALLERY】Mooney the Ghost by Koichi Yairi フィギュアコレクション",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582770068917000-2026-11",
+      "name": "ジョジョの奇妙な冒険 カプセルフィギュアコレクション08",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582770069327000-2026-11",
+      "name": "デジモンアドベンチャー めじるしアクセサリー3",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "g-4582770069341000-2026-11",
+      "name": "MARVEL スパイダーマン めじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3,
+      "tags": [
+        "めじるし"
+      ],
+      "total": 5
+    },
+    {
+      "id": "g-4582770070873000-2026-11",
+      "name": "ケアベア™ カラフルマルチチャーム",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582770071467000-2026-11",
+      "name": "クローズ＆WORST カプセルフィギュアコレクション",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582770076783000-2026-11",
+      "name": "のびのび！ぼにゃる ねこちゃあぁぁん",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582770081497000-2026-11",
+      "name": "SIROCARA めじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "g-4582770081770000-2026-11",
+      "name": "ポケットモンスター スイングコレクションType:Water",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582770094862000-2026-11",
+      "name": "ナルミヤキャラクターズ めじるしアクセサリー2",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "g-4582770095418000-2026-11",
+      "name": "MARVEL コレキャラ！めじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3,
+      "tags": [
+        "めじるし"
+      ],
+      "total": 6
+    },
+    {
+      "id": "g-4582770095487000-2026-11",
+      "name": "ハイキュー!! ねむらせ隊3",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582770098730000-2026-11",
+      "name": "超かぐや姫！ まちぼうけ",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582770137750000-2026-11",
+      "name": "ポンデクルール ちいかわ マルチカラーパウダー",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582770139204000-2026-11",
+      "name": "仮面ライダーマイス GPライダーエグズ03",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4570118121493000-2026-11",
+      "name": "たまごっち スイングケース",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4,
+      "resale": true
+    },
+    {
+      "id": "g-4570118211354000-2026-11",
+      "name": "ピクミン めじるしアクセサリー2",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4,
+      "tags": [
+        "めじるし"
+      ],
+      "resale": true
+    },
+    {
+      "id": "g-4582769832642000-2026-11",
+      "name": "【ジャンボカードダス/フラットガシャポン】たまごっち ジャンボシールダス２",
+      "maker": "バンダイ",
+      "price": 200,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4,
+      "resale": true
+    },
+    {
+      "id": "g-4582769752896000-2026-11",
+      "name": "ケロロ軍曹 つまんでつなげてマスコットであります",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4,
+      "resale": true
+    },
+    {
+      "id": "g-4582769722660000-2026-11",
+      "name": "ピーターラビット™ めじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4,
+      "tags": [
+        "めじるし"
+      ],
+      "resale": true
+    },
+    {
+      "id": "g-4582769836558000-2026-11",
+      "name": "ゲゲゲの鬼太郎（第4期） めじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4,
+      "tags": [
+        "めじるし"
+      ],
+      "resale": true
+    },
+    {
+      "id": "g-4582769911477000-2026-11",
+      "name": "パワーパフ ガールズ ブリスターチャームコレクション",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4,
+      "resale": true
+    },
+    {
+      "id": "g-4582769809545000-2026-11",
+      "name": "MINITEEN ぷっくりめじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4,
+      "tags": [
+        "めじるし"
+      ],
+      "resale": true
+    },
+    {
+      "id": "g-4582769928567000-2026-11",
+      "name": "なめこ栽培キット ぬいぐるみマスコット",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4,
+      "resale": true
+    },
+    {
+      "id": "g-4582770055764000-2026-11",
+      "name": "MINECRAFT カラフルキーボードチャーム",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4,
+      "resale": true
+    },
+    {
+      "id": "g-4570118197955000-2026-11",
+      "name": "ぷちきゅあ めじるしアクセサリー ～Heart Collection～",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4,
+      "tags": [
+        "めじるし"
+      ],
+      "resale": true
+    },
+    {
+      "id": "g-4582769978005000-2026-11",
+      "name": "サンリオキャラクターズ ジェリーデコバンド",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4,
+      "resale": true
+    },
+    {
+      "id": "g-4582770095234000-2026-11",
+      "name": "仮面ライダーシリーズ めじるしアクセサリーBEST",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4,
+      "tags": [
+        "めじるし"
+      ],
+      "resale": true
+    },
+    {
+      "id": "g-4570118205483000-2026-11",
+      "name": "Disney Princess コスチュームめじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4,
+      "tags": [
+        "めじるし"
+      ],
+      "resale": true
+    },
+    {
+      "id": "g-4535123852138000-2026-11",
+      "name": "るかっぷミニチュアコレクション 銀魂",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4570118181701000-2026-11",
+      "name": "ざわざわ森のがんこちゃん ミニチュアパッケージチャーム",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4570118181725000-2026-11",
+      "name": "カプキャラ にゃんこ大戦争14周年Special",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4570118184474000-2026-11",
+      "name": "“ディズニーキャラクター” クリスタルめじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "g-4570118184993000-2026-11",
+      "name": "Poppy Playtime めじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "g-4570118185099000-2026-11",
+      "name": "東野圭吾 『ガリレオ』シリーズ ブックチャーム",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4570118185273000-2026-11",
+      "name": "つめとぎにゃんこ",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4570118197078000-2026-11",
+      "name": "アイカツ！ ヘアコームコレクション",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4570118198433000-2026-11",
+      "name": "テレタビーズ カラふるリングチャーム",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4570118198471000-2026-11",
+      "name": "beco+81 ライトマスコット",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582769777059000-2026-11",
+      "name": "NCT WISH つまんでつなげてますこっと",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582769846588000-2026-11",
+      "name": "機動戦士ガンダム MOBILE SUIT ENSEMBLE ガンダムメカⅡ",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582769888434000-2026-11",
+      "name": "ソニック ドットフィギュア めじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "g-4582769968518000-2026-11",
+      "name": "おジャ魔女どれみ めじるしアクセサリー ポロンタップver.2",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "g-4582769981791000-2026-11",
+      "name": "HUNTER×HUNTER めじるしアクセサリー キメラアント編Vol.2",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "g-4582769990762000-2026-11",
+      "name": "しばんばん めじるしアクセサリー2",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "g-4582769995224000-2026-11",
+      "name": "mofusand 宇宙飛行士にゃん",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582769995729000-2026-11",
+      "name": "機動戦士ガンダム CAPSULE INDEX 04",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770026788000-2026-11",
+      "name": "逆転裁判 つまんでつなげてますこっと",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770026795000-2026-11",
+      "name": "じょせまる ミニチュアパッケージチャーム",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770027587000-2026-11",
+      "name": "いちご100％ Comics Charm Collection02",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770027648000-2026-11",
+      "name": "マクロスF(フロンティア) ミニCDコレクション2",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770054774000-2026-11",
+      "name": "サンリオキャラクターズ バレリーナめじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "g-4582770054866000-2026-11",
+      "name": "カードキャプターさくら 桜マスコットチャーム",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770055436000-2026-11",
+      "name": "ドラゴンボール S.H.Figuarts Miniature Collection3",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770068276000-2026-11",
+      "name": "“ディズニーキャラクター” Holidayオーナメントチャーム",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770068368000-2026-11",
+      "name": "さんりおきゃらくたぁず 和みの抹茶ふぃぎゅあ",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770068450000-2026-11",
+      "name": "みいつけた！ カラフルマルチチャーム",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770068979000-2026-11",
+      "name": "ラブライブ！シリーズ15周年記念企画 ミニCDコレクション3",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770069075000-2026-11",
+      "name": "Pigeon ピジョンミニチャーム2",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770070446000-2026-11",
+      "name": "mojojojo めじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "g-4582770070613000-2026-11",
+      "name": "おぱんちゅうさぎ おすしのますこっと",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770070774000-2026-11",
+      "name": "サンリオキャラクターズ 星座スイングマスコットPART1",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770070781000-2026-11",
+      "name": "サンリオキャラクターズ 星座スイングマスコットPART2",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770071023000-2026-11",
+      "name": "たまごっち めじるしアクセサリー 30th anniversary edition",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "g-4582770071160000-2026-11",
+      "name": "牧場物語 スイングコレクション",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770071634000-2026-11",
+      "name": "HG ゴジラ-0.0",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770081565000-2026-11",
+      "name": "ニャンちゅう カラフルマルチチャーム",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770094824000-2026-11",
+      "name": "otome to okaka ファッションカラビナマスコットチャーム",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770095142000-2026-11",
+      "name": "＃ハッシュタグつける 葬送のフリーレン",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770122138000-2026-11",
+      "name": "コンタック カラフルマルチチャーム",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770129175000-2026-11",
+      "name": "サンリオキャラクターズ フロッキークリップ～ラテクマデザイン～",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770129786000-2026-11",
+      "name": "タコピーの原罪 めじるしアクセサリー ハッピーキラキラver.",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "g-4582770129953000-2026-11",
+      "name": "妖怪ウォッチ フェイスぬいぐるみ",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770139730000-2026-11",
+      "name": "ポケットモンスター トートバッグ＆ポーチコレクションvol.12",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770149159000-2026-11",
+      "name": "とっとこハム太郎 スイングマスコット～スペシャルカラーver.～",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770070507000-2026-12",
+      "name": "プリキュアオールスターズ なりきりプリキュアDX3～ファイトコレクション～",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 1
+    },
+    {
+      "id": "g-4582770070729000-2026-12",
+      "name": "サンリオキャラクターズ ミニチュアキャンディチャーム",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 1
+    },
+    {
+      "id": "g-4582770070743000-2026-12",
+      "name": "サンリオキャラクターズ ～なりきりだるまさん～ めじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 1,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "g-4582770071030000-2026-12",
+      "name": "たまごっち ブリスターパッケージコレクション2",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 1
+    },
+    {
+      "id": "g-4582770081688000-2026-12",
+      "name": "LOTTEチョコレート めじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 1,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "g-4582769810268000-2026-12",
+      "name": "ほっぺちゃん めじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 2,
+      "tags": [
+        "めじるし"
+      ],
+      "resale": true
+    },
+    {
+      "id": "g-4582769876240000-2026-12",
+      "name": "めじるしアクセサリー シーズンコレクション ～winter ornament～",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 2,
+      "tags": [
+        "めじるし"
+      ],
+      "resale": true
+    },
+    {
+      "id": "g-4582769927997000-2026-12",
+      "name": "ハリー・ポッター めじるしアクセサリー＋4",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 2,
+      "tags": [
+        "めじるし"
+      ],
+      "resale": true
+    },
+    {
+      "id": "g-4582769876202000-2026-12",
+      "name": "【ガシャポンバンダイオフィシャルショップ限定再販】Gibson Miniature Collection",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 2,
+      "resale": true
+    },
+    {
+      "id": "g-4582769855658000-2026-12",
+      "name": "【フラットガシャポン】ジョジョの奇妙な冒険 ネイルシール",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 2,
+      "resale": true
+    },
+    {
+      "id": "g-4570118181442000-2026-12",
+      "name": "それいけ！アンパンマン アンパンマン DE おみせやさん☆5",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 2
+    },
+    {
+      "id": "g-4570118185174000-2026-12",
+      "name": "Polly Pocket™ ミニチュアチャーム3",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 2
+    },
+    {
+      "id": "g-4582769981845000-2026-12",
+      "name": "初音ミク のっかるんです♪フィギュア",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 2
+    },
+    {
+      "id": "g-4582770015324000-2026-12",
+      "name": "それいけ！アンパンマン ブロックラボスイング16",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 2
+    },
+    {
+      "id": "g-4582770027372000-2026-12",
+      "name": "【フラットガシャポン】mofusand ミニおりたたみコンテナ",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 2
+    },
+    {
+      "id": "g-4582770068900000-2026-12",
+      "name": "ONE PIECE 海のごちそうレストラン ダブルアクリルチャーム",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 2
+    },
+    {
+      "id": "g-4582770071115000-2026-12",
+      "name": "なめこ栽培キット ミニチュアパッケージチャーム",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 2
+    },
+    {
+      "id": "g-4582770095036000-2026-12",
+      "name": "家庭教師ヒットマンREBORN! Ringcolle! DX ニューボンゴレリング",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 2
+    },
+    {
+      "id": "g-4582770121759000-2026-12",
+      "name": "ペコちゃん お菓子のぬいぐるみクリップ",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 2
+    },
+    {
+      "id": "g-4549660562559000-2026-12",
+      "name": "【箱売】機動戦士ガンダム MOBILE SUIT ENSEMBLE 16",
+      "maker": "バンダイ",
+      "price": 550,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 2,
+      "resale": true
+    },
+    {
+      "id": "g-4570118181626000-2026-12",
+      "name": "コジコジ ふわふわめじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 2,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "g-4570118186980000-2026-12",
+      "name": "LITTLE NIGHTMARES ミニチュアパッケージコレクション",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 2
+    },
+    {
+      "id": "g-4582770027174000-2026-12",
+      "name": "カードキャプターさくら×サンリオキャラクターズ コラボチャーム",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 2
+    },
+    {
+      "id": "g-4582770070408000-2026-12",
+      "name": "スタジオUG にしむらゆうじ めじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 2,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "g-4582770129649000-2026-12",
+      "name": "たかはたまさお 木彫り風 FIGURE COLLECTION３ 冬じたく熊",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 2
+    },
+    {
+      "id": "g-4582770131529000-2026-12",
+      "name": "星のカービィ めじるしアクセサリー3 フロッキーver.",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 2,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "g-4582770140798000-2026-12",
+      "name": "【フラットガシャポン】銀魂 ステッカーコレクション 2 ～ステッカーなんて集めれば集めるだけいい～",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 2
+    },
+    {
+      "id": "g-4582770141047000-2026-12",
+      "name": "機動戦士ガンダム MSメカニカルバスト10 デスティニーガンダム",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 2
+    },
+    {
+      "id": "g-4549660562610000-2026-12",
+      "name": "機動戦士ガンダム MOBILE SUIT ENSEMBLE 16",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3,
+      "resale": true
+    },
+    {
+      "id": "g-4582769875991000-2026-12",
+      "name": "もちにゃみ めじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3,
+      "tags": [
+        "めじるし"
+      ],
+      "resale": true
+    },
+    {
+      "id": "g-4582769967337000-2026-12",
+      "name": "【ガシャポンバンダイオフィシャルショップ限定再販】たまごっち めじるしアクセサリー2 アナザーカラーver.",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3,
+      "tags": [
+        "めじるし"
+      ],
+      "resale": true
+    },
+    {
+      "id": "g-4582769860256000-2026-12",
+      "name": "めじるしアクセサリー サンリオキャラクターズ ～ふわふわスノー～",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3,
+      "tags": [
+        "めじるし"
+      ],
+      "resale": true
+    },
+    {
+      "id": "g-4582769995149000-2026-12",
+      "name": "【フラットガシャポン】たまごっち マウスシートコレクション",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3,
+      "resale": true
+    },
+    {
+      "id": "g-4570118197153000-2026-12",
+      "name": "ケロロ軍曹☆ ちびケロぷにぷにし隊",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4570118201942000-2026-12",
+      "name": "スポンジ・ボブ ライトマスコット",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582769968389000-2026-12",
+      "name": "HG HUNTER×HUNTER Vol.2",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582769979750000-2026-12",
+      "name": "まちぼうけ ガンダムの場合5",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582770027105000-2026-12",
+      "name": "NANA めじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "g-4582770027181000-2026-12",
+      "name": "うっかりペネロペ めじるしアクセサリー2",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "g-4582770027907000-2026-12",
+      "name": "ブルーロック まちぼうけ2",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582770029062000-2026-12",
+      "name": "TVアニメ「らんま1/2」 ぎゅーこっと",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582770031041000-2026-12",
+      "name": "こぐまいたんカフェ ミニチュアチャームコレクション3",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582770054811000-2026-12",
+      "name": "サンリオキャラクターズ ドリーミィドーナツチャーム",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582770055245000-2026-12",
+      "name": "UNDERTALE つまんでつなげてマスコット2",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582770055252000-2026-12",
+      "name": "めじるしアクセサリー miffy Winter",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "g-4582770055429000-2026-12",
+      "name": "ドラゴンボール つまんでつなげてますこっと",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582770068597000-2026-12",
+      "name": "クレヨンしんちゃん キーチャーム",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582770068931000-2026-12",
+      "name": "DEATH NOTE もぐもぐ隊",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582770068986000-2026-12",
+      "name": "ラブライブ！シリーズ15周年記念企画 ラブライブレード！ミニチュアコレクション",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582770069310000-2026-12",
+      "name": "機動戦士ガンダム カラフルマルチチャーム～ハロ～",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582770069396000-2026-12",
+      "name": "僕のヒーローアカデミア ぎゅーこっと",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582770070248000-2026-12",
+      "name": "TOM and JERRY おふとんかぶりっこ",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582770070651000-2026-12",
+      "name": "まちぼうけ キャンプの場合",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582770070828000-2026-12",
+      "name": "30周年 NHKいないいないばあっ！カラフルカラビナマスコット",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582770071078000-2026-12",
+      "name": "mofusand ぬいぐるみクリップ2",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582770081442000-2026-12",
+      "name": "パワーパフ ガールズ マスコットキャップチャーム2",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582770081527000-2026-12",
+      "name": "M-1グランプリ BIGフィギュアコレクション",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582770094374000-2026-12",
+      "name": "まちぼうけぬいぐるみ パンの場合",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582770095050000-2026-12",
+      "name": "鬼滅の刃 まちぼうけ『劇場版「鬼滅の刃」無限城編 第一章 猗窩座再来』02",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582770095128000-2026-12",
+      "name": "プロ野球スピリッツA 調子くん ならぶんです。セントラル・リーグ（ビジターVer.）",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582770095289000-2026-12",
+      "name": "けいおん！ めじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "g-4582770095425000-2026-12",
+      "name": "STAR WARS コレキャラ！めじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "g-4582770095500000-2026-12",
+      "name": "呪術廻戦 ねむらせ隊",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582770095517000-2026-12",
+      "name": "D.Gray-man Comics Charm Collection01",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582770121926000-2026-12",
+      "name": "シュガーバニーズ フロッキークリップ",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582770122039000-2026-12",
+      "name": "Esther Bunny（エスターバニー） ジェリーデコバンド",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582770122565000-2026-12",
+      "name": "うちの3姉妹 めじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "g-4582770129472000-2026-12",
+      "name": "GUNDAM × hololive production カプセルラバーマスコット2",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582770130003000-2026-12",
+      "name": "ケロロ軍曹☆ ミニチュアパッケージチャーム NEW EDITION",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582770130065000-2026-12",
+      "name": "デジタルモンスターカードゲーム アクリルチャームコレクション03",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582770130089000-2026-12",
+      "name": "デジモン ドットフィギュアチャーム２",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582770130171000-2026-12",
+      "name": "NBA ボールミニチュアチャーム",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582770130461000-2026-12",
+      "name": "豆ガシャ本 「キングダム」",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582770131482000-2026-12",
+      "name": "＃ハッシュタグつける 刃牙",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582770139921000-2026-12",
+      "name": "【フラットガシャポン】BT21 クリアラバーコースター",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582770139976000-2026-12",
+      "name": "ReGLOSS おなまえぷっくりラバーマスコット",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582770140187000-2026-12",
+      "name": "【フラットガシャポン】モンチッチ デザインタオル",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4582770140972000-2026-12",
+      "name": "豆ガシャ本 「週刊少年ジャンプ ジャンプコミックスコレクション」06",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3
+    },
+    {
+      "id": "g-4549660664451000-2026-12",
+      "name": "From TV animation ONE PIECE　ワンピの実 第三海戦",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4,
+      "resale": true
+    },
+    {
+      "id": "g-4549660664475000-2026-12",
+      "name": "From TV animation ONE PIECE　ワンピの実 第四海戦",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4,
+      "resale": true
+    },
+    {
+      "id": "g-4582769822216000-2026-12",
+      "name": "【ガシャポンバンダイオフィシャルショップ限定再販】サンリオキャラクターズ いたずらこあくまスイング",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4,
+      "resale": true
+    },
+    {
+      "id": "g-4582769917271000-2026-12",
+      "name": "クレヨンしんちゃん カラフルマルチチャーム",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4,
+      "resale": true
+    },
+    {
+      "id": "g-4582769935497000-2026-12",
+      "name": "capsule flockies たまごっち",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4,
+      "resale": true
+    },
+    {
+      "id": "g-4582769927522000-2026-12",
+      "name": "【ガシャポンバンダイオフィシャルショップ限定再販】BT21 フォトフレームマスコット",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4,
+      "resale": true
+    },
+    {
+      "id": "g-4570118198037000-2026-12",
+      "name": "ポケットモンスター ポケプラブリスターマスコットチャーム",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4,
+      "resale": true
+    },
+    {
+      "id": "g-4570118181602000-2026-12",
+      "name": "お文具といっしょ めじるしアクセサリー～いろんなお文具さんなのです～",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "g-4570118184511000-2026-12",
+      "name": "ディズニープリンセス コンパクトミラー",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4,
+      "total": 5
+    },
+    {
+      "id": "g-4570118186164000-2026-12",
+      "name": "DAISUKE KONDO めじるしアクセサリー2",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "g-4570118196811000-2026-12",
+      "name": "モンスターハンター 捕獲し隊5",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4570118197351000-2026-12",
+      "name": "ミズノ 野球グローブコレクション 第2弾",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582769891960000-2026-12",
+      "name": "カプキャラ パンどろぼう2",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582769917127000-2026-12",
+      "name": "TINY HEADED KINGDOM ファッションカラビナマスコット",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582769981876000-2026-12",
+      "name": "どこでもいっしょ ドットフィギュアチャーム",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582769995200000-2026-12",
+      "name": "たまごっち プッシュチャームコレクション",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4,
+      "total": 6
+    },
+    {
+      "id": "g-4582770003680000-2026-12",
+      "name": "ポケットモンスター しっぽみてみて！フィギュア4",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770026573000-2026-12",
+      "name": "『ペルソナ』シリーズ めじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "g-4582770026863000-2026-12",
+      "name": "SKZOO ミニチュアパッケージチャーム",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770027259000-2026-12",
+      "name": "クレヨンしんちゃん おもちゃスイング",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770027297000-2026-12",
+      "name": "たまごっち シャカシャカテトラチャーム",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770053913000-2026-12",
+      "name": "Lil ala mode ふわふわめじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "g-4582770054590000-2026-12",
+      "name": "【CAP'in GALLERY】UAMOU FIGURE COLLECTION",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770054637000-2026-12",
+      "name": "“ディズニーキャラクター” ふんわりすやすやスイング",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770054668000-2026-12",
+      "name": "“ディズニーキャラクター” ボンボンドロップミニチュアチャーム",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770054675000-2026-12",
+      "name": "“ディズニーキャラクター” ふわふわフロッキードール2",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770054781000-2026-12",
+      "name": "サンリオキャラクターズ ふわふわループチャーム ～ラビット～",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770054941000-2026-12",
+      "name": "アニメ『薬屋のひとりごと』 めじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "g-4582770055139000-2026-12",
+      "name": "ちいかわ マカロンミラーチャーム",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770055818000-2026-12",
+      "name": "PICO PARK つまんでつなげてますこっと",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770056068000-2026-12",
+      "name": "アイドリッシュセブン ふわふわぬいバッジvol.2",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770056181000-2026-12",
+      "name": "Wiggle Wiggle カラフルカラビナマスコットミラー",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770061758000-2026-12",
+      "name": "騎士X - Knight X -  めじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "g-4582770068320000-2026-12",
+      "name": "“ディズニーキャラクター” ラテアートミニチュアスイング",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770069358000-2026-12",
+      "name": "TVアニメ「黄泉のツガイ」 カプセルフィギュアコレクション2",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770070552000-2026-12",
+      "name": "名探偵コナン めじるしアクセサリー4",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "g-4582770070811000-2026-12",
+      "name": "サンリオキャラクターズ えもかわカラフルマルチチャーム",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770070866000-2026-12",
+      "name": "PEANUTS ミニチュアパッケージチャーム",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770071009000-2026-12",
+      "name": "クレヨンしんちゃん つまんでつなげてますこっと『映画クレヨンしんちゃん ヘンダーランドの大冒険』",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770071047000-2026-12",
+      "name": "たまごっち シャカシャカチャームコレクション ～アナザーカラーver.～",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770071108000-2026-12",
+      "name": "学園アイドルマスター ねむらせ隊",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770071122000-2026-12",
+      "name": "なめこ栽培キット つまんでつなげてマスコット2",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770071214000-2026-12",
+      "name": "【CAP'in GALLERY】せりのりか Figure Collection",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770071320000-2026-12",
+      "name": "ジョジョの奇妙な冒険 JOJO球 カプセルヒーローズ05",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770071382000-2026-12",
+      "name": "暗殺教室 殺せんせー 色んなおかおライトコレクション",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770076530000-2026-12",
+      "name": "シクフォニ つまんでつなげてますこっと",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770076615000-2026-12",
+      "name": "機動戦士ガンダム ROBOT魂 Miniature Collection 2",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770081435000-2026-12",
+      "name": "【フラットガシャポン】パワーパフ ガールズ おなまえチャームこれくしょん",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770081558000-2026-12",
+      "name": "にゃんこ大戦争 スイングコレクション08",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770094428000-2026-12",
+      "name": "Winnie the Pooh Classical Mode",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770094671000-2026-12",
+      "name": "ノンタン カラフルマルチチャーム",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770094794000-2026-12",
+      "name": "ミニモちゃん 巾着コレクション",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770094879000-2026-12",
+      "name": "ナルミヤキャラクターズ カラフルマルチチャーム",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770094893000-2026-12",
+      "name": "エンジェルブルー クリスタルめじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "g-4582770095463000-2026-12",
+      "name": "コードギアス 反逆のルルーシュ めじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "g-4582770095555000-2026-12",
+      "name": "忍たま乱太郎 めじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "g-4582770095630000-2026-12",
+      "name": "いきもの大図鑑 くわがた13",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770098389000-2026-12",
+      "name": "HG PROJECT R.E.D.",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4,
+      "total": 4
+    },
+    {
+      "id": "g-4582770098594000-2026-12",
+      "name": "ハリー・ポッター ダイキャストダブルチャームコレクション２",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770098723000-2026-12",
+      "name": "BANANA FISH めじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4,
+      "tags": [
+        "めじるし"
+      ],
+      "total": 5
+    },
+    {
+      "id": "g-4582770121971000-2026-12",
+      "name": "【フラットガシャポン】どうぶつの森 クリアラバーコースター2",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770122152000-2026-12",
+      "name": "【CAP'in GALLERY】VIRUSWEETS figure collection ～Fruit Parlor～",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770122244000-2026-12",
+      "name": "銀魂 ねむらせ隊2",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770122466000-2026-12",
+      "name": "まちぼうけ 仮面ライダーの場合 その5",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770122497000-2026-12",
+      "name": "仮面にゃいだー その5",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770129083000-2026-12",
+      "name": "ズートピア ミニチュアパッケージチャーム",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770129748000-2026-12",
+      "name": "【フラットガシャポン】miffy クリアラバーコースター4",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770130386000-2026-12",
+      "name": "『From TV animation ONE PIECE ワンピの実ミクロ』 ブリスターチャーム メタリックver.",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770131406000-2026-12",
+      "name": "まちぼうけ ウルトラマンの場合3",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770140132000-2026-12",
+      "name": "ちびまる子ちゃん＆クレヨンしんちゃん めじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "g-4582770140545000-2026-12",
+      "name": "MINECRAFT カラフルキーボードチャーム2",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770140644000-2026-12",
+      "name": "アイカツ！ めじるしアクセサリー～Cute Collection～",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "g-4582770141344000-2026-12",
+      "name": "ふわふわ大根おろしのねこちゃあぁぁん めじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4,
+      "tags": [
+        "めじるし"
+      ],
+      "total": 5
+    },
+    {
+      "id": "g-4582770157185000-2026-12",
+      "name": "スーパーマリオ めじるしアクセサリー ～ヨッシーコレクション～",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4,
+      "tags": [
+        "めじるし"
+      ],
+      "resale": true
+    },
+    {
+      "id": "g-4582770172355000-2026-12",
+      "name": "豆ガシャ本 「ジョジョの奇妙な冒険」第１部～第９部",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4
+    },
+    {
+      "id": "g-4582770070675000-2026-12",
+      "name": "シャカシャカビーズチャーム RIIZE FANLIGHT ver.",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2026-12"
+    },
+    {
+      "id": "g-4570118184061000-2027-01",
+      "name": "ドラえもん めじるしアクセサリー vol.3",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2027-01",
+      "releaseWeek": 2,
+      "tags": [
+        "めじるし"
+      ],
+      "resale": true,
+      "total": 6
+    },
+    {
+      "id": "g-4570118181664000-2027-01",
+      "name": "はらぺこあおむし カラともマスコット",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2027-01",
+      "releaseWeek": 2
+    },
+    {
+      "id": "g-4582769860638000-2027-01",
+      "name": "妖怪ウォッチ めじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2027-01",
+      "tags": [
+        "めじるし"
+      ],
+      "resale": true,
+      "total": 6
+    },
+    {
+      "id": "g-4570118186522000-2027-01",
+      "name": "aespa ミニチュアパッケージチャーム",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2027-01"
+    },
+    {
+      "id": "g-4582769935084000-2027-01",
+      "name": "Capsuleトルソー 魔法騎士レイアース",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2027-01"
+    },
+    {
+      "id": "g-4582770068535000-2027-01",
+      "name": "ロボット パルタ めじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2027-01",
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "g-4582770069037000-2027-01",
+      "name": "魔法使いの夜 めじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2027-01",
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "g-4582770071368000-2027-01",
+      "name": "黒子のバスケ ねむらせ隊",
+      "maker": "バンダイ",
+      "price": 400,
+      "releaseMonth": "2027-01"
+    },
+    {
+      "id": "g-4582770071412000-2027-01",
+      "name": "豆ガシャ本 「ジャンプSQ.コミックスコレクション」",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2027-01"
+    },
+    {
+      "id": "g-4582770140705000-2027-01",
+      "name": "森永乳業アイス めじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2027-01",
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "g-4582770156539000-2027-01",
+      "name": "【バンダイナムコアミューズメント限定】機動戦士ガンダム MSメカニカルバスト ストライクフリーダムガンダム SPECIAL",
+      "maker": "バンダイ",
+      "price": 500,
+      "releaseMonth": "2027-01"
+    },
+    {
+      "id": "tt-Y088759-2026-11",
+      "name": "肩ズンFig. ペルソナ５ ザ・ロイヤル vol.1",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 2,
+      "total": 5
+    },
+    {
+      "id": "tt-Y096952-2026-11",
+      "name": "スーパーマリオ ボトルキャップコレクション",
+      "maker": "タカラトミーアーツ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 2,
+      "total": 7
+    },
+    {
+      "id": "tt-Y097263-2026-11",
+      "name": "つながリングチャーム ガチャピン・ムックと仲間たち",
+      "maker": "タカラトミーアーツ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 2,
+      "total": 4
+    },
+    {
+      "id": "tt-Y903373-2026-11",
+      "name": "Hide&Seek かくれんぼフィギュア ズートピア2",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 2,
+      "total": 3
+    },
+    {
+      "id": "tt-Y904219-2026-11",
+      "name": "つながリングチャーム ピクミン",
+      "maker": "タカラトミーアーツ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 2,
+      "total": 5
+    },
+    {
+      "id": "tt-Y904363-2026-11",
+      "name": "おねがいアイプリ めじるしガチャマスコット",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 2,
+      "total": 5,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "tt-Y906251-2026-11",
+      "name": "プレイバックムービー ナイトメア・ビフォア・クリスマス",
+      "maker": "タカラトミーアーツ",
+      "price": 500,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 2,
+      "total": 3
+    },
+    {
+      "id": "tt-Y906824-2026-11",
+      "name": "リロ＆スティッチ ファッションリング",
+      "maker": "タカラトミーアーツ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 2,
+      "total": 7
+    },
+    {
+      "id": "tt-Y907623-2026-11",
+      "name": "むぎゅっと! ゴジラ",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 2,
+      "total": 4
+    },
+    {
+      "id": "tt-Y907753-2026-11",
+      "name": "肩ズンFig. けいおん！",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 2,
+      "total": 5
+    },
+    {
+      "id": "tt-Y908491-2026-11",
+      "name": "くるまりスタイル ディズニーキャラクター　ふわふわ",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 2,
+      "total": 4
+    },
+    {
+      "id": "tt-Y908736-2026-11",
+      "name": "KIYATA 木工アートミニチュアコレクション2",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 2,
+      "total": 4
+    },
+    {
+      "id": "tt-Y909016-2026-11",
+      "name": "おさるのジョージ もふもふフェイスポーチ",
+      "maker": "タカラトミーアーツ",
+      "price": 500,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 2,
+      "total": 4
+    },
+    {
+      "id": "tt-Y911613-2026-11",
+      "name": "パウ・パトロール クリアめじるしガチャマスコット",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 2,
+      "total": 4,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "tt-Y086861-2026-11",
+      "name": "でふぉフィグ！ 薬屋のひとりごとキーホルダー",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3,
+      "total": 4
+    },
+    {
+      "id": "tt-Y091582-2026-11",
+      "name": "ホビーガチャ ワイルド・スピード/ジェットブレイク",
+      "maker": "タカラトミーアーツ",
+      "price": 500,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3,
+      "total": 4
+    },
+    {
+      "id": "tt-Y094743-2026-11",
+      "name": "アナと雪の女王 アイテムコレクション",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3,
+      "total": 4
+    },
+    {
+      "id": "tt-Y099380-2026-11",
+      "name": "トイ・ストーリー Charmy Roomettes",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3,
+      "total": 4
+    },
+    {
+      "id": "tt-Y904165-2026-11",
+      "name": "ディズニーキャラクター なかないモン そのさん",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3,
+      "total": 4
+    },
+    {
+      "id": "tt-Y904776-2026-11",
+      "name": "つながリングチャーム　トムとジェリー Sweetsになったトムとジェリー",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3,
+      "total": 4
+    },
+    {
+      "id": "tt-Y905575-2026-11",
+      "name": "ポケモン 30周年 メタルチャームマスコット イーブイフレンズ",
+      "maker": "タカラトミーアーツ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3,
+      "total": 9
+    },
+    {
+      "id": "tt-Y907098-2026-11",
+      "name": "肩ズンFig. 忍たま乱太郎 五年生の段",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3,
+      "total": 5
+    },
+    {
+      "id": "tt-Y907760-2026-11",
+      "name": "Spookiz めじるしガチャマスコット",
+      "maker": "タカラトミーアーツ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3,
+      "total": 5,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "tt-Y909795-2026-11",
+      "name": "オトメン（乙男） アクリルめじるしガチャマスコット",
+      "maker": "タカラトミーアーツ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3,
+      "total": 12,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "tt-Y912016-2026-11",
+      "name": "miffy きらきら星空の めじるしガチャマスコット",
+      "maker": "タカラトミーアーツ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3,
+      "total": 5,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "tt-Y912030-2026-11",
+      "name": "BRANDALISED ナップサックコレクション",
+      "maker": "タカラトミーアーツ",
+      "price": 500,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3,
+      "total": 5
+    },
+    {
+      "id": "tt-Y912337-2026-11",
+      "name": "サンリオキャラクターズ なかよしチャーム　オーロラMIX",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 3,
+      "total": 8
+    },
+    {
+      "id": "tt-Y088766-2026-11",
+      "name": "肩ズンFig. ペルソナ５ ザ・ロイヤル vol.2",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4,
+      "total": 5
+    },
+    {
+      "id": "tt-Y094453-2026-11",
+      "name": "肩ズンFig. 鬼滅の刃 第肆弾",
+      "maker": "タカラトミーアーツ",
+      "price": 500,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4,
+      "total": 4
+    },
+    {
+      "id": "tt-Y099403-2026-11",
+      "name": "野菜チェス",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4,
+      "total": 12
+    },
+    {
+      "id": "tt-Y901393-2026-11",
+      "name": "がんこちゃん＆がんぺーちゃんいっぱい まんまるリングコレクション",
+      "maker": "タカラトミーアーツ",
+      "price": 500,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4,
+      "total": 6
+    },
+    {
+      "id": "tt-Y905636-2026-11",
+      "name": "ポケモン Texture Selection ～CLEAR～",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4,
+      "total": 4
+    },
+    {
+      "id": "tt-Y905902-2026-11",
+      "name": "ひつじのショーン フロッキーめじるしガチャマスコット",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4,
+      "total": 4,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "tt-Y906022-2026-11",
+      "name": "ディズニーキャラクター ぴたぷりっマスコット",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4,
+      "total": 4
+    },
+    {
+      "id": "tt-Y906787-2026-11",
+      "name": "バーバパパ いっぱいコレクション",
+      "maker": "タカラトミーアーツ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4,
+      "total": 5
+    },
+    {
+      "id": "tt-Y907715-2026-11",
+      "name": "ズートピア -ムービーアイテムコレクション-",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4,
+      "total": 6
+    },
+    {
+      "id": "tt-Y908538-2026-11",
+      "name": "おりぼんにゃんこ",
+      "maker": "タカラトミーアーツ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4,
+      "total": 4
+    },
+    {
+      "id": "tt-Y908675-2026-11",
+      "name": "LOVE像",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4,
+      "total": 4
+    },
+    {
+      "id": "tt-Y908835-2026-11",
+      "name": "RODY×サンリオキャラクターズ マスコットチャーム",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4,
+      "total": 5
+    },
+    {
+      "id": "tt-Y908842-2026-11",
+      "name": "サンリオキャラクターズ つながるおでんチャーム",
+      "maker": "タカラトミーアーツ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4,
+      "total": 5
+    },
+    {
+      "id": "tt-Y908859-2026-11",
+      "name": "サンリオキャラクターズ チャイルドシートチャーム",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4,
+      "total": 5
+    },
+    {
+      "id": "tt-Y909047-2026-11",
+      "name": "ポケモン じゃらじゃらキーホルダー",
+      "maker": "タカラトミーアーツ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4,
+      "total": 5
+    },
+    {
+      "id": "tt-Y909207-2026-11",
+      "name": "ハリー・ポッター ホグワーツクレストピンズ",
+      "maker": "タカラトミーアーツ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4,
+      "total": 5
+    },
+    {
+      "id": "tt-Y909474-2026-11",
+      "name": "劇場版『チェンソーマン レゼ篇』 ポチタいっぱいコレクション ～Dnacing Edition～",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4,
+      "total": 4
+    },
+    {
+      "id": "tt-Y909597-2026-11",
+      "name": "まんまるどうぶつ まんまるねこ めじるしガチャマスコット",
+      "maker": "タカラトミーアーツ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4,
+      "total": 6,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "tt-Y909658-2026-11",
+      "name": "UCC上島珈琲 めじるしガチャマスコット",
+      "maker": "タカラトミーアーツ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4,
+      "total": 5,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "tt-Y909726-2026-11",
+      "name": "でふぉラバ! とんでもスキルで異世界放浪メシ2 キーホルダーvol.2",
+      "maker": "タカラトミーアーツ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4,
+      "total": 6
+    },
+    {
+      "id": "tt-Y909788-2026-11",
+      "name": "でふぉラバ! アニメ「グロウアップショウ ～ひまわりのサーカス団～」キーホルダー",
+      "maker": "タカラトミーアーツ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4,
+      "total": 6
+    },
+    {
+      "id": "tt-Y910319-2026-11",
+      "name": "星のカービィ ぷくっとラバーカンバッジ",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4,
+      "total": 6
+    },
+    {
+      "id": "tt-Y910555-2026-11",
+      "name": "STRANGER THINGS メタルチャームマスコット",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4,
+      "total": 6
+    },
+    {
+      "id": "tt-Y911125-2026-11",
+      "name": "でふぉラバ! ウマ娘 プリティーダービー キーホルダー",
+      "maker": "タカラトミーアーツ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4,
+      "total": 7
+    },
+    {
+      "id": "tt-Y911767-2026-11",
+      "name": "ピクサーキャラクター ファッションリング オーロラクリア",
+      "maker": "タカラトミーアーツ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4,
+      "total": 9
+    },
+    {
+      "id": "tt-Y911965-2026-11",
+      "name": "プラレールキーホルダーSP クリアver.",
+      "maker": "タカラトミーアーツ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4,
+      "total": 5
+    },
+    {
+      "id": "tt-Y912375-2026-11",
+      "name": "Disney ツイステッドワンダーランド 寮章リングコレクション",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4,
+      "total": 7
+    },
+    {
+      "id": "tt-Y912771-2026-11",
+      "name": "カプセルプラレール きかんしゃトーマス ヘリコプターのハロルドがやってきた！編",
+      "maker": "タカラトミーアーツ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 4,
+      "total": 11
+    },
+    {
+      "id": "tt-Y901614-2026-11",
+      "name": "サンリオキャラクターズ ふわわフロッキーマスコット",
+      "maker": "タカラトミーアーツ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 5,
+      "total": 5
+    },
+    {
+      "id": "tt-Y903618-2026-11",
+      "name": "トイ・ストーリー5 ゆらゆらつながるマスコット Part2",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 5,
+      "total": 6
+    },
+    {
+      "id": "tt-Y905001-2026-11",
+      "name": "お部屋ぐまルーミー ほのぼのマスコット",
+      "maker": "タカラトミーアーツ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 5,
+      "total": 5
+    },
+    {
+      "id": "tt-Y905711-2026-11",
+      "name": "ポケットトミカ はたらく現場!建設編",
+      "maker": "タカラトミーアーツ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 5,
+      "total": 7
+    },
+    {
+      "id": "tt-Y906503-2026-11",
+      "name": "バレバレ化け狐〈ばけぎつね〉",
+      "maker": "タカラトミーアーツ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 5,
+      "total": 5
+    },
+    {
+      "id": "tt-Y906527-2026-11",
+      "name": "スター・ウォーズ グローグーいっぱいコレクション3",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 5,
+      "total": 4
+    },
+    {
+      "id": "tt-Y911248-2026-11",
+      "name": "パンダの穴 ミニチュアねこ SPECIAL COLOR Ver.",
+      "maker": "タカラトミーアーツ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 5,
+      "total": 5
+    },
+    {
+      "id": "tt-Y912238-2026-11",
+      "name": "パンダの穴 アニべこ めじるしガチャマスコット",
+      "maker": "タカラトミーアーツ",
+      "price": 300,
+      "releaseMonth": "2026-11",
+      "releaseWeek": 5,
+      "total": 6,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "tt-Y096457-2026-12",
+      "name": "パワーパフガールズ ぬいぐるみといっしょフィギュア",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 1,
+      "total": 4
+    },
+    {
+      "id": "tt-Y099687-2026-12",
+      "name": "ドラえもん つながリングチャーム",
+      "maker": "タカラトミーアーツ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 1,
+      "total": 4
+    },
+    {
+      "id": "tt-Y900129-2026-12",
+      "name": "トムとジェリー タフィーいっぱいコレクション2",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 1,
+      "total": 4
+    },
+    {
+      "id": "tt-Y901201-2026-12",
+      "name": "ポケモン Yummy! スイーツマスコット ～みやびなおかし～",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 1,
+      "total": 4
+    },
+    {
+      "id": "tt-Y905087-2026-12",
+      "name": "肩ズンFig. 新こちら葛飾区亀有公園前派出所",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 1,
+      "total": 4
+    },
+    {
+      "id": "tt-Y905438-2026-12",
+      "name": "スポンジ・ボブ teary eyes",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 1,
+      "total": 4
+    },
+    {
+      "id": "tt-Y906275-2026-12",
+      "name": "コスチュームエイリアン ゆらゆらつながるマスコット Part1",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 1,
+      "total": 5
+    },
+    {
+      "id": "tt-Y906626-2026-12",
+      "name": "プレイバック・ムービー リロ＆スティッチ",
+      "maker": "タカラトミーアーツ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 1,
+      "total": 3
+    },
+    {
+      "id": "tt-Y907869-2026-12",
+      "name": "おねがいアイプリ めじるしガチャマスコット2",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 1,
+      "total": 6,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "tt-Y908521-2026-12",
+      "name": "Care Bears™ × ILLIT フィギュアマスコット",
+      "maker": "タカラトミーアーツ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 1,
+      "total": 5
+    },
+    {
+      "id": "tt-Y909078-2026-12",
+      "name": "夏目友人帳 フェイス型シリコンケース",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 1,
+      "total": 5
+    },
+    {
+      "id": "tt-Y909436-2026-12",
+      "name": "〈BEAMS BOY〉ミニチュアコレクション  -リカちゃんコラボレーション-",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 1
+    },
+    {
+      "id": "tt-Y910975-2026-12",
+      "name": "MOOMIN もふもふポーシェット2",
+      "maker": "タカラトミーアーツ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 1,
+      "total": 5
+    },
+    {
+      "id": "tt-Y911293-2026-12",
+      "name": "おさるのジョージ 推し色パーカーマスコット",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 1,
+      "total": 8
+    },
+    {
+      "id": "tt-Y911699-2026-12",
+      "name": "KPOPガールズ!デーモン・ハンターズ シャイニーポーシェット",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 1,
+      "total": 4
+    },
+    {
+      "id": "tt-Y912214-2026-12",
+      "name": "PEANUTS 十二支メタルチャームマスコット",
+      "maker": "タカラトミーアーツ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 1,
+      "total": 12
+    },
+    {
+      "id": "tt-Y913075-2026-12",
+      "name": "E.T. 名場面コレクション -ボクたちの大好きなE.T.-",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 1,
+      "total": 5
+    },
+    {
+      "id": "tt-Y093739-2026-12",
+      "name": "Disney SERIES CREATED by MUS バッグコレクション",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 2,
+      "total": 8
+    },
+    {
+      "id": "tt-Y901683-2026-12",
+      "name": "肩ズンFig. ペルソナ3 リロード　vol.1",
+      "maker": "タカラトミーアーツ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 2,
+      "total": 5
+    },
+    {
+      "id": "tt-Y904318-2026-12",
+      "name": "くまのプーさん Likeぬいマスコット",
+      "maker": "タカラトミーアーツ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 2,
+      "total": 4
+    },
+    {
+      "id": "tt-Y904325-2026-12",
+      "name": "アナと雪の女王 Hide&Seek かくれんぼフィギュア",
+      "maker": "タカラトミーアーツ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 2,
+      "total": 4
+    },
+    {
+      "id": "tt-Y905025-2026-12",
+      "name": "サンリオキャラクターズ おとぎばなしマスコット",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 2,
+      "total": 5
+    },
+    {
+      "id": "tt-Y905186-2026-12",
+      "name": "ポケモン おうちで！りらくっしょんマスコット Part7",
+      "maker": "タカラトミーアーツ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 2,
+      "total": 4
+    },
+    {
+      "id": "tt-Y905773-2026-12",
+      "name": "ハイキュー!! ぬいっちマスコット キーホルダー",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 2,
+      "total": 4
+    },
+    {
+      "id": "tt-Y905780-2026-12",
+      "name": "肩ズンFig. ハイキュー!! 中学生 Vol.2",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 2,
+      "total": 6
+    },
+    {
+      "id": "tt-Y907371-2026-12",
+      "name": "カードキャプターさくら ファッションリング",
+      "maker": "タカラトミーアーツ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 2,
+      "total": 4
+    },
+    {
+      "id": "tt-Y907609-2026-12",
+      "name": "うさまる めじるしガチャマスコット",
+      "maker": "タカラトミーアーツ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 2,
+      "total": 5,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "tt-Y908156-2026-12",
+      "name": "パンダの穴 DELIVER ZOO２",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 2,
+      "total": 5
+    },
+    {
+      "id": "tt-Y908545-2026-12",
+      "name": "BRUNCH BROTHER つながリングチャーム Part2",
+      "maker": "タカラトミーアーツ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 2,
+      "total": 5
+    },
+    {
+      "id": "tt-Y908637-2026-12",
+      "name": "肩ズンFig. ROWDY SHOGUN　Part.1",
+      "maker": "タカラトミーアーツ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 2,
+      "total": 6
+    },
+    {
+      "id": "tt-Y908712-2026-12",
+      "name": "ノンタン あかんべゆらゆらつながるマスコット1",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 2,
+      "total": 4
+    },
+    {
+      "id": "tt-Y908958-2026-12",
+      "name": "ミニオンズ もぐもぐFig.３",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 2,
+      "total": 4
+    },
+    {
+      "id": "tt-Y909467-2026-12",
+      "name": "笑点 アイテムコレクション",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 2,
+      "total": 5
+    },
+    {
+      "id": "tt-Y909665-2026-12",
+      "name": "MNH めじるしガチャマスコット",
+      "maker": "タカラトミーアーツ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 2,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "tt-Y910449-2026-12",
+      "name": "タヌキとキツネ フロッキーめじるしガチャマスコット",
+      "maker": "タカラトミーアーツ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 2,
+      "total": 5,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "tt-Y910562-2026-12",
+      "name": "STRANGER THINGS ポーチコレクション",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 2,
+      "total": 7
+    },
+    {
+      "id": "tt-Y911262-2026-12",
+      "name": "うさぎのモフィ フロッキーマスコットチャーム",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 2,
+      "total": 5
+    },
+    {
+      "id": "tt-Y911279-2026-12",
+      "name": "もちにまる　そのよん",
+      "maker": "タカラトミーアーツ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 2,
+      "total": 5
+    },
+    {
+      "id": "tt-Y911873-2026-12",
+      "name": "パンダの穴 Zoo Zoo Zoo  「ついてく寝」 めじるしガチャマスコット",
+      "maker": "タカラトミーアーツ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 2,
+      "total": 9,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "tt-Y911958-2026-12",
+      "name": "グレムリン2 キョロ目アクリルキーチェーン",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 2,
+      "total": 5
+    },
+    {
+      "id": "tt-Y912153-2026-12",
+      "name": "ポケピース もふもふポーシェット",
+      "maker": "タカラトミーアーツ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 2,
+      "total": 5
+    },
+    {
+      "id": "tt-Y912641-2026-12",
+      "name": "夏目友人帳 ニャンコ先生 駄菓子めじるしガチャマスコット",
+      "maker": "タカラトミーアーツ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 2,
+      "total": 5,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "tt-Y912788-2026-12",
+      "name": "ハリー・ポッター プラプラめじるしガチャマスコット",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 2,
+      "total": 4,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "tt-Y913327-2026-12",
+      "name": "MOMOREI フェイスきんちゃく",
+      "maker": "タカラトミーアーツ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 2,
+      "total": 4
+    },
+    {
+      "id": "tt-Y093142-2026-12",
+      "name": "むぎゅっと! 薬屋のひとりごと",
+      "maker": "タカラトミーアーツ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3,
+      "total": 4
+    },
+    {
+      "id": "tt-Y901706-2026-12",
+      "name": "でふぉラバ! ペルソナシリーズ 歴代主人公キーホルダー",
+      "maker": "タカラトミーアーツ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3,
+      "total": 7
+    },
+    {
+      "id": "tt-Y901942-2026-12",
+      "name": "ディズニープリンセス ひみつのお茶会",
+      "maker": "タカラトミーアーツ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3,
+      "total": 8
+    },
+    {
+      "id": "tt-Y903397-2026-12",
+      "name": "リロ＆スティッチ Hide&Seekかくれんぼフィギュア",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3,
+      "total": 4
+    },
+    {
+      "id": "tt-Y904172-2026-12",
+      "name": "ピクサーキャラクター なかないモン　そのいち",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3,
+      "total": 4
+    },
+    {
+      "id": "tt-Y904301-2026-12",
+      "name": "肩ズンFig. トイ・ストーリー5 Part2",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3,
+      "total": 4
+    },
+    {
+      "id": "tt-Y906145-2026-12",
+      "name": "TVアニメ『しゅごキャラ!』集合!マスコット",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3,
+      "total": 4
+    },
+    {
+      "id": "tt-Y906510-2026-12",
+      "name": "スター・ウォーズ ライトセーバー -ダイキャストセレクション/シス-",
+      "maker": "タカラトミーアーツ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3,
+      "total": 5
+    },
+    {
+      "id": "tt-Y906534-2026-12",
+      "name": "ふんばり～ぬ４",
+      "maker": "タカラトミーアーツ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3,
+      "total": 5
+    },
+    {
+      "id": "tt-Y906947-2026-12",
+      "name": "肩ズンFig. 劇場版『チェンソーマン レゼ篇』Vol.2",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3,
+      "total": 5
+    },
+    {
+      "id": "tt-Y907548-2026-12",
+      "name": "サンリオキャラクターズ 憧れ♥ショートケーキガール",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3,
+      "total": 4
+    },
+    {
+      "id": "tt-Y908972-2026-12",
+      "name": "トミカキーホルダー9",
+      "maker": "タカラトミーアーツ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3,
+      "total": 4
+    },
+    {
+      "id": "tt-Y909719-2026-12",
+      "name": "でふぉラバ! TVアニメ「ヒカルの碁」キーホルダー",
+      "maker": "タカラトミーアーツ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3,
+      "total": 6
+    },
+    {
+      "id": "tt-Y910593-2026-12",
+      "name": "サンリオキャラクターズ 星色天使チャーム2",
+      "maker": "タカラトミーアーツ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3,
+      "total": 5
+    },
+    {
+      "id": "tt-Y910616-2026-12",
+      "name": "サンリオキャラクターズ なかよしチャームオーロラMIX2",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3,
+      "total": 8
+    },
+    {
+      "id": "tt-Y912160-2026-12",
+      "name": "カプセルプラレール しあわせのドクターイエロー大集合スペシャル編",
+      "maker": "タカラトミーアーツ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3,
+      "total": 15
+    },
+    {
+      "id": "tt-Y912993-2026-12",
+      "name": "ハリー・ポッター 魔法の杖コレクション　～ハリー・ポッターと賢者の石～",
+      "maker": "タカラトミーアーツ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3,
+      "total": 6
+    },
+    {
+      "id": "tt-Y913563-2026-12",
+      "name": "サンリオキャラクターズ おくるみベイビーマスコット ピーチピンクver.",
+      "maker": "タカラトミーアーツ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3,
+      "total": 5
+    },
+    {
+      "id": "tt-Y083822-2026-12",
+      "name": "ホビーガチャ ワイルド・スピード×2",
+      "maker": "タカラトミーアーツ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4,
+      "total": 4
+    },
+    {
+      "id": "tt-Y096204-2026-12",
+      "name": "家庭教師ヒットマンREBORN! ボンゴレリングコレクション",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4,
+      "total": 7
+    },
+    {
+      "id": "tt-Y904752-2026-12",
+      "name": "怪物園 めじるしガチャマスコット",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4,
+      "total": 5,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "tt-Y906657-2026-12",
+      "name": "MOOMIN ミニチュアランプ　Part4",
+      "maker": "タカラトミーアーツ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4,
+      "total": 4
+    },
+    {
+      "id": "tt-Y907333-2026-12",
+      "name": "肩ズンFig. 僕のヒーローアカデミア 敵＜ヴィラン＞",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4,
+      "total": 4
+    },
+    {
+      "id": "tt-Y908507-2026-12",
+      "name": "LE SSERAFIM × MY MELODY フィギュアマスコット",
+      "maker": "タカラトミーアーツ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4,
+      "total": 5
+    },
+    {
+      "id": "tt-Y908514-2026-12",
+      "name": "LE SSERAFIM × KUROMI フィギュアマスコット",
+      "maker": "タカラトミーアーツ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4,
+      "total": 5
+    },
+    {
+      "id": "tt-Y909290-2026-12",
+      "name": "コールマン ランタンコレクション",
+      "maker": "タカラトミーアーツ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4,
+      "total": 5
+    },
+    {
+      "id": "tt-Y909313-2026-12",
+      "name": "きかんしゃトーマス クリッカーマスコット",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4,
+      "total": 6
+    },
+    {
+      "id": "tt-Y912917-2026-12",
+      "name": "アイアンマン -MOVIE ITEM COLLECTION DELUXE-",
+      "maker": "タカラトミーアーツ",
+      "price": 500,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4,
+      "total": 6
+    },
+    {
+      "id": "tt-Y913686-2026-12",
+      "name": "ガチャ 黒ひげ危機一発 みんなで勝負!!",
+      "maker": "タカラトミーアーツ",
+      "price": 300,
+      "releaseMonth": "2026-12",
+      "releaseWeek": 4,
+      "total": 4
+    },
+    {
+      "id": "tt-Y089572-2027-01",
+      "name": "MOTHER2 スタンドフィギュア",
+      "maker": "タカラトミーアーツ",
+      "price": 300,
+      "releaseMonth": "2027-01",
+      "releaseWeek": 1,
+      "total": 5
+    },
+    {
+      "id": "tt-Y905032-2027-01",
+      "name": "スパイダーマン テラリウム",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2027-01",
+      "releaseWeek": 1,
+      "total": 4
+    },
+    {
+      "id": "tt-Y905827-2027-01",
+      "name": "スター・ウォーズ プラプラマスコット PART4",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2027-01",
+      "releaseWeek": 1,
+      "total": 5
+    },
+    {
+      "id": "tt-Y901690-2027-01",
+      "name": "肩ズンFig. ペルソナ3 リロード　vol.2",
+      "maker": "タカラトミーアーツ",
+      "price": 500,
+      "releaseMonth": "2027-01",
+      "total": 5
+    },
+    {
+      "id": "tt-Y903670-2027-01",
+      "name": "肩ズンFig. カードキャプターさくら クリアカード編",
+      "maker": "タカラトミーアーツ",
+      "price": 500,
+      "releaseMonth": "2027-01",
+      "total": 4
+    },
+    {
+      "id": "tt-Y907777-2027-01",
+      "name": "肩ズンFig.  アオのハコ",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2027-01",
+      "total": 4
+    },
+    {
+      "id": "tt-Y907791-2027-01",
+      "name": "DROP KEY",
+      "maker": "タカラトミーアーツ",
+      "price": 300,
+      "releaseMonth": "2027-01",
+      "total": 5
+    },
+    {
+      "id": "tt-Y908569-2027-01",
+      "name": "BUTTER Family めじるしガチャマスコット",
+      "maker": "タカラトミーアーツ",
+      "price": 300,
+      "releaseMonth": "2027-01",
+      "total": 5,
+      "tags": [
+        "めじるし"
+      ]
+    },
+    {
+      "id": "tt-Y909337-2027-01",
+      "name": "リロ＆スティッチ コスチュームフィギュアコレクションDX",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2027-01",
+      "total": 4
+    },
+    {
+      "id": "tt-Y909344-2027-01",
+      "name": "肩ズンFig. ズートピア　ガラパーティ編",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2027-01",
+      "total": 4
+    },
+    {
+      "id": "tt-Y909375-2027-01",
+      "name": "バック・トゥ・ザ・フューチャー -ムービーアイテムコレクションDX-",
+      "maker": "タカラトミーアーツ",
+      "price": 500,
+      "releaseMonth": "2027-01",
+      "total": 5
+    },
+    {
+      "id": "tt-Y909559-2027-01",
+      "name": "ブルーイ ブルーイ＆フレンドマスコット",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2027-01",
+      "total": 6
+    },
+    {
+      "id": "tt-Y909801-2027-01",
       "name": "新テニスの王子様 ラブいコ めじるしガチャマスコット",
       "maker": "タカラトミーアーツ",
       "price": 400,
@@ -401,12 +4463,51 @@
       ]
     },
     {
-      "id": "fancy-mingei",
+      "id": "tt-Y910524-2027-01",
+      "name": "でふぉフィグ！ ハイキュー!!  烏野高校 制服 キーホルダー",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2027-01",
+      "total": 4
+    },
+    {
+      "id": "tt-Y910531-2027-01",
+      "name": "つながリングチャーム 呪術廻戦 コガネ",
+      "maker": "タカラトミーアーツ",
+      "price": 300,
+      "releaseMonth": "2027-01",
+      "total": 5
+    },
+    {
+      "id": "tt-Y910715-2027-01",
+      "name": "肩ズンFig. 初音ミク　Part4",
+      "maker": "タカラトミーアーツ",
+      "price": 500,
+      "releaseMonth": "2027-01",
+      "total": 4
+    },
+    {
+      "id": "tt-Y911019-2027-01",
       "name": "ファンシー民芸",
       "maker": "タカラトミーアーツ",
       "price": 300,
       "releaseMonth": "2027-01",
-      "releaseWeek": 3,
+      "total": 5
+    },
+    {
+      "id": "tt-Y912009-2027-01",
+      "name": "おさるのジョージ フェイス型シリコンケース3",
+      "maker": "タカラトミーアーツ",
+      "price": 400,
+      "releaseMonth": "2027-01",
+      "total": 4
+    },
+    {
+      "id": "tt-Y912689-2027-01",
+      "name": "ぐ～チョコランタン もふもふポーシェット",
+      "maker": "タカラトミーアーツ",
+      "price": 500,
+      "releaseMonth": "2027-01",
       "total": 5
     },
     {
