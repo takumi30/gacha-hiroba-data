@@ -100,6 +100,38 @@
       "snsUrl": "https://x.com/gachanomori",
       "area": "石内",
       "gashaponCode": "S90001009"
+    },
+    {
+      "id": "fes-itsukaichi",
+      "name": "ふぇすたらんど 五日市店",
+      "address": "広島市佐伯区八幡1-24-17 サンリブ五日市店内",
+      "area": "五日市",
+      "gashaponCode": "S90001350",
+      "snsUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350"
+    },
+    {
+      "id": "fes-kabe",
+      "name": "ふぇすたらんど 可部店",
+      "address": "広島市安佐北区可部7-4-13 山陽マルナカ可部店内",
+      "area": "可部",
+      "gashaponCode": "S90001352",
+      "snsUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001352"
+    },
+    {
+      "id": "gachaoukoku-foleo",
+      "name": "ガチャ王国オズコレボ フォレオ広島東店",
+      "address": "広島市東区温品1-3-2",
+      "area": "温品",
+      "gashaponCode": "S90000896",
+      "snsUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000896"
+    },
+    {
+      "id": "bandai-official-kamiyacho",
+      "name": "ガシャポンバンダイオフィシャルショップ 広島紙屋町店",
+      "address": "広島市中区大手町2-3-3 アニメイトビル1F",
+      "area": "紙屋町・本通・八丁堀",
+      "gashaponCode": "S90001468",
+      "snsUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468"
     }
   ],
   "products": [
@@ -10149,6 +10181,1973 @@
       "storeId": "mori-outlet",
       "date": "2026-12-25",
       "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001009",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770071214000-2026-12",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770026863000-2026-12",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770054668000-2026-12",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770054675000-2026-12",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770068320000-2026-12",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770076530000-2026-12",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770129083000-2026-12",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770031041000-2026-12",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770070248000-2026-12",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770081442000-2026-12",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770121926000-2026-12",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770130065000-2026-12",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770130171000-2026-12",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770140972000-2026-12",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770054811000-2026-12",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770095500000-2026-12",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118197153000-2026-12",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769979750000-2026-12",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770068931000-2026-12",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770069310000-2026-12",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770095425000-2026-12",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4549660562610000-2026-12",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769995149000-2026-12",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770095289000-2026-12",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770130461000-2026-12",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118186980000-2026-12",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770141047000-2026-12",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769855658000-2026-12",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770015324000-2026-12",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770027372000-2026-12",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118181442000-2026-12",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118185273000-2026-11",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770069075000-2026-11",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770095234000-2026-11",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770139730000-2026-11",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4535123852138000-2026-11",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118184474000-2026-11",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118197078000-2026-11",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769832642000-2026-11",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769990762000-2026-11",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769995224000-2026-11",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770054866000-2026-11",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770068276000-2026-11",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770129953000-2026-11",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770149159000-2026-11",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769777059000-2026-11",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769888434000-2026-11",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770055436000-2026-11",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770068450000-2026-11",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118206602000-2026-11",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770054699000-2026-11",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770068917000-2026-11",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770056044000-2026-11",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770068580000-2026-11",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770070897000-2026-11",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770129830000-2026-11",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770141306000-2026-11",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769995750000-2026-11",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118184450000-2026-11",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770094718000-2026-11",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4549660664413000-2026-11",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4549660664437000-2026-11",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118206145000-2026-11",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770055405000-2026-11",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118181541000-2026-11",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118182043000-2026-11",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118186904000-2026-11",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770053920000-2026-11",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770094367000-2026-11",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770026689000-2026-11",
+      "storeId": "fes-itsukaichi",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001350",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770140132000-2026-12",
+      "storeId": "fes-kabe",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001352",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770070811000-2026-12",
+      "storeId": "fes-kabe",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001352",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770071214000-2026-12",
+      "storeId": "fes-kabe",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001352",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770026863000-2026-12",
+      "storeId": "fes-kabe",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001352",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770054668000-2026-12",
+      "storeId": "fes-kabe",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001352",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770054675000-2026-12",
+      "storeId": "fes-kabe",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001352",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770068320000-2026-12",
+      "storeId": "fes-kabe",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001352",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770076530000-2026-12",
+      "storeId": "fes-kabe",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001352",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770129083000-2026-12",
+      "storeId": "fes-kabe",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001352",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770031041000-2026-12",
+      "storeId": "fes-kabe",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001352",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770069396000-2026-12",
+      "storeId": "fes-kabe",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001352",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770070248000-2026-12",
+      "storeId": "fes-kabe",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001352",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770081442000-2026-12",
+      "storeId": "fes-kabe",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001352",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770121926000-2026-12",
+      "storeId": "fes-kabe",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001352",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770130003000-2026-12",
+      "storeId": "fes-kabe",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001352",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770130065000-2026-12",
+      "storeId": "fes-kabe",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001352",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770130171000-2026-12",
+      "storeId": "fes-kabe",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001352",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770140972000-2026-12",
+      "storeId": "fes-kabe",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001352",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770054811000-2026-12",
+      "storeId": "fes-kabe",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001352",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770095500000-2026-12",
+      "storeId": "fes-kabe",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001352",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118197153000-2026-12",
+      "storeId": "fes-kabe",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001352",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769979750000-2026-12",
+      "storeId": "fes-kabe",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001352",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770027907000-2026-12",
+      "storeId": "fes-kabe",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001352",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770055252000-2026-12",
+      "storeId": "fes-kabe",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001352",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770069310000-2026-12",
+      "storeId": "fes-kabe",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001352",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770095425000-2026-12",
+      "storeId": "fes-kabe",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001352",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4549660562610000-2026-12",
+      "storeId": "fes-kabe",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001352",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769995149000-2026-12",
+      "storeId": "fes-kabe",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001352",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770095128000-2026-12",
+      "storeId": "fes-kabe",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001352",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770095289000-2026-12",
+      "storeId": "fes-kabe",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001352",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770129472000-2026-12",
+      "storeId": "fes-kabe",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001352",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770130461000-2026-12",
+      "storeId": "fes-kabe",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001352",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118186980000-2026-12",
+      "storeId": "fes-kabe",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001352",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770141047000-2026-12",
+      "storeId": "fes-kabe",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001352",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118185174000-2026-12",
+      "storeId": "fes-kabe",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001352",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118181725000-2026-11",
+      "storeId": "fes-kabe",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001352",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118185273000-2026-11",
+      "storeId": "fes-kabe",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001352",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770095142000-2026-11",
+      "storeId": "fes-kabe",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001352",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770139730000-2026-11",
+      "storeId": "fes-kabe",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001352",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4535123852138000-2026-11",
+      "storeId": "fes-kabe",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001352",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118184474000-2026-11",
+      "storeId": "fes-kabe",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001352",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769832642000-2026-11",
+      "storeId": "fes-kabe",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001352",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769846588000-2026-11",
+      "storeId": "fes-kabe",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001352",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769990762000-2026-11",
+      "storeId": "fes-kabe",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001352",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769995224000-2026-11",
+      "storeId": "fes-kabe",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001352",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770054866000-2026-11",
+      "storeId": "fes-kabe",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001352",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770149159000-2026-11",
+      "storeId": "fes-kabe",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001352",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118185099000-2026-11",
+      "storeId": "fes-kabe",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001352",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770055436000-2026-11",
+      "storeId": "fes-kabe",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001352",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770068450000-2026-11",
+      "storeId": "fes-kabe",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001352",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770026610000-2026-11",
+      "storeId": "fes-kabe",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001352",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770054699000-2026-11",
+      "storeId": "fes-kabe",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001352",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770068917000-2026-11",
+      "storeId": "fes-kabe",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001352",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770139204000-2026-11",
+      "storeId": "fes-kabe",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001352",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770056044000-2026-11",
+      "storeId": "fes-kabe",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001352",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770068580000-2026-11",
+      "storeId": "fes-kabe",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001352",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770129199000-2026-11",
+      "storeId": "fes-kabe",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001352",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118206145000-2026-11",
+      "storeId": "fes-kabe",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001352",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770055405000-2026-11",
+      "storeId": "fes-kabe",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001352",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118181541000-2026-11",
+      "storeId": "fes-kabe",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001352",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118182043000-2026-11",
+      "storeId": "fes-kabe",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001352",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118186904000-2026-11",
+      "storeId": "fes-kabe",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001352",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770094367000-2026-11",
+      "storeId": "fes-kabe",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001352",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118184122000-2026-11",
+      "storeId": "fes-kabe",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001352",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770054637000-2026-12",
+      "storeId": "gachaoukoku-foleo",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000896",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770054675000-2026-12",
+      "storeId": "gachaoukoku-foleo",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000896",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770068320000-2026-12",
+      "storeId": "gachaoukoku-foleo",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000896",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770071122000-2026-12",
+      "storeId": "gachaoukoku-foleo",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000896",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770094428000-2026-12",
+      "storeId": "gachaoukoku-foleo",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000896",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770129083000-2026-12",
+      "storeId": "gachaoukoku-foleo",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000896",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770081442000-2026-12",
+      "storeId": "gachaoukoku-foleo",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000896",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770095050000-2026-12",
+      "storeId": "gachaoukoku-foleo",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000896",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770122039000-2026-12",
+      "storeId": "gachaoukoku-foleo",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000896",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770130003000-2026-12",
+      "storeId": "gachaoukoku-foleo",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000896",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770130089000-2026-12",
+      "storeId": "gachaoukoku-foleo",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000896",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770130171000-2026-12",
+      "storeId": "gachaoukoku-foleo",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000896",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770140972000-2026-12",
+      "storeId": "gachaoukoku-foleo",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000896",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769979750000-2026-12",
+      "storeId": "gachaoukoku-foleo",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000896",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770068931000-2026-12",
+      "storeId": "gachaoukoku-foleo",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000896",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770069310000-2026-12",
+      "storeId": "gachaoukoku-foleo",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000896",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770071078000-2026-12",
+      "storeId": "gachaoukoku-foleo",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000896",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770095128000-2026-12",
+      "storeId": "gachaoukoku-foleo",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000896",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770130461000-2026-12",
+      "storeId": "gachaoukoku-foleo",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000896",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118186980000-2026-12",
+      "storeId": "gachaoukoku-foleo",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000896",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770027174000-2026-12",
+      "storeId": "gachaoukoku-foleo",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000896",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770141047000-2026-12",
+      "storeId": "gachaoukoku-foleo",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000896",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118185174000-2026-12",
+      "storeId": "gachaoukoku-foleo",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000896",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770121759000-2026-12",
+      "storeId": "gachaoukoku-foleo",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000896",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770026788000-2026-11",
+      "storeId": "gachaoukoku-foleo",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000896",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770122138000-2026-11",
+      "storeId": "gachaoukoku-foleo",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000896",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770055436000-2026-11",
+      "storeId": "gachaoukoku-foleo",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000896",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770054583000-2026-11",
+      "storeId": "gachaoukoku-foleo",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000896",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770054699000-2026-11",
+      "storeId": "gachaoukoku-foleo",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000896",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770055559000-2026-11",
+      "storeId": "gachaoukoku-foleo",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000896",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118206145000-2026-11",
+      "storeId": "gachaoukoku-foleo",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000896",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770081596000-2026-11",
+      "storeId": "gachaoukoku-foleo",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000896",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769935077000-2026-11",
+      "storeId": "gachaoukoku-foleo",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000896",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770053920000-2026-11",
+      "storeId": "gachaoukoku-foleo",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000896",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118184511000-2026-12",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769917271000-2026-12",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770054637000-2026-12",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770054675000-2026-12",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770068320000-2026-12",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770071122000-2026-12",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770081435000-2026-12",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770094428000-2026-12",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770129083000-2026-12",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118201942000-2026-12",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770031041000-2026-12",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770069396000-2026-12",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770070248000-2026-12",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770070828000-2026-12",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770081442000-2026-12",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770095050000-2026-12",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770122039000-2026-12",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770130003000-2026-12",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770130065000-2026-12",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770130089000-2026-12",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770130171000-2026-12",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770131482000-2026-12",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770139921000-2026-12",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770140187000-2026-12",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770140972000-2026-12",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770054811000-2026-12",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770095500000-2026-12",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769979750000-2026-12",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770068931000-2026-12",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770070651000-2026-12",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770071078000-2026-12",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770094374000-2026-12",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769995149000-2026-12",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770095128000-2026-12",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770130461000-2026-12",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770139976000-2026-12",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118186980000-2026-12",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770027174000-2026-12",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770140798000-2026-12",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770141047000-2026-12",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118185174000-2026-12",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769876202000-2026-12",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770015324000-2026-12",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770027372000-2026-12",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770121759000-2026-12",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118181442000-2026-12",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769981845000-2026-12",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770071115000-2026-12",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770070507000-2026-12",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770071030000-2026-12",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118185273000-2026-11",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118198471000-2026-11",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769968518000-2026-11",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770095142000-2026-11",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770129175000-2026-11",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118181701000-2026-11",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118205483000-2026-11",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118198433000-2026-11",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769832642000-2026-11",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769911477000-2026-11",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769928567000-2026-11",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769995224000-2026-11",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770026795000-2026-11",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770068276000-2026-11",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770070613000-2026-11",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770094824000-2026-11",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770129953000-2026-11",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770149159000-2026-11",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770055436000-2026-11",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770081565000-2026-11",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118202550000-2026-11",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769769207000-2026-11",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769891229000-2026-11",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769979675000-2026-11",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770026610000-2026-11",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770054583000-2026-11",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770054699000-2026-11",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770055559000-2026-11",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770070873000-2026-11",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770076783000-2026-11",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770081497000-2026-11",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770139204000-2026-11",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770026931000-2026-11",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770054651000-2026-11",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770056044000-2026-11",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770068269000-2026-11",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770068580000-2026-11",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770070644000-2026-11",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770070897000-2026-11",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770094725000-2026-11",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770129199000-2026-11",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770129830000-2026-11",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770130447000-2026-11",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770130454000-2026-11",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770140125000-2026-11",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118184450000-2026-11",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769889752000-2026-11",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769898525000-2026-11",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769927607000-2026-11",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4549660664413000-2026-11",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4549660664437000-2026-11",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118181589000-2026-11",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118186485000-2026-11",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118206145000-2026-11",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769817021000-2026-11",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770056051000-2026-11",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770081596000-2026-11",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770098372000-2026-11",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4570118186904000-2026-11",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769935077000-2026-11",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770053920000-2026-11",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582769968501000-2026-11",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
+      "source": "gashapon"
+    },
+    {
+      "productId": "g-4582770095357000-2026-11",
+      "storeId": "bandai-official-kamiyacho",
+      "date": "2026-12-25",
+      "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001468",
       "source": "gashapon"
     }
   ]
