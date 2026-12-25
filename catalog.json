@@ -74,6 +74,28 @@
       "snsUrl": "https://x.com/gachanomori"
     }
   ],
-  "products": [],
+  "products": [
+    {
+      "id": "qualia-kobito-osuwari6",
+      "name": "こびとづかん おすわりフレンズ6",
+      "maker": "Qualia",
+      "price": 400,
+      "releaseMonth": "2026-12"
+    },
+    {
+      "id": "qualia-cojicoji-sanrio",
+      "name": "コジコジ×サンリオキャラクターズ バラエティコレクション",
+      "maker": "Qualia",
+      "price": 400,
+      "releaseMonth": "2026-12"
+    },
+    {
+      "id": "bandai-sanrio-donut-charm",
+      "name": "サンリオ ドリーミィドーナツチャーム",
+      "maker": "バンダイ",
+      "price": 300,
+      "releaseMonth": "2026-12"
+    }
+  ],
   "arrivals": []
 }
