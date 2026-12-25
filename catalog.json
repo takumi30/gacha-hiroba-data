@@ -1,5 +1,73 @@
 {
-  "stores": [],
+  "stores": [
+    {
+      "id": "gachaoukoku-hondori",
+      "name": "ガチャ王国 本通店",
+      "address": "広島市中区本通4-9"
+    },
+    {
+      "id": "gachaoukoku-ozu",
+      "name": "ガチャ王国 オズコレボ広島店",
+      "address": "広島市中区大手町1-8-17 木定ビル2F"
+    },
+    {
+      "id": "cpla-niitani",
+      "name": "#C-pla 広島ニイタニビル店",
+      "address": "広島市中区紙屋町2-2-16 広島ニイタニビル1F",
+      "snsUrl": "https://x.com/Cplaniitanibiru"
+    },
+    {
+      "id": "cpla-parco",
+      "name": "#C-pla 広島PARCO店",
+      "address": "広島市中区本通10-1 広島PARCO本館8F"
+    },
+    {
+      "id": "cpla-minamoa",
+      "name": "#C-pla minamoa広島店",
+      "address": "広島市南区松原町2-37 minamoa 4F"
+    },
+    {
+      "id": "gashapon-edion",
+      "name": "ガシャポンのデパート エディオン広島本店",
+      "address": "広島市中区紙屋町2-1-18 B1F",
+      "snsUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001463"
+    },
+    {
+      "id": "gashapon-kamiyacho",
+      "name": "ガシャポンのデパート 広島紙屋町店",
+      "address": "広島市中区大手町2-3-3 アニメイトビル1F",
+      "snsUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481"
+    },
+    {
+      "id": "gashapon-youmetown",
+      "name": "ガシャポンのデパート ゆめタウン広島店",
+      "address": "広島市南区皆実町2-8-17 ゆめタウン広島3F namco内",
+      "snsUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231"
+    },
+    {
+      "id": "dreamcapsule-shareo",
+      "name": "ドリームカプセル 紙屋町シャレオ店",
+      "address": "広島市中区基町 地下街100号 シャレオ東通り",
+      "snsUrl": "https://www.dreamcapsule.co.jp/store/7954"
+    },
+    {
+      "id": "gachabokujo-hondori",
+      "name": "ガチャ牧場 広島本通店",
+      "address": "広島市中区本通3-12 1F"
+    },
+    {
+      "id": "mori-gion",
+      "name": "ガチャガチャの森 イオンモール広島祇園店",
+      "address": "広島市安佐南区祇園3-2-1 イオンモール広島祇園3F",
+      "snsUrl": "https://x.com/gachanomori"
+    },
+    {
+      "id": "mori-outlet",
+      "name": "ガチャガチャの森 ジ・アウトレット広島店",
+      "address": "広島市佐伯区石内東4-1-1 THE OUTLETS HIROSHIMA 1F",
+      "snsUrl": "https://x.com/gachanomori"
+    }
+  ],
   "products": [],
   "arrivals": []
 }
