@@ -3,81 +3,95 @@
     {
       "id": "gachaoukoku-hondori",
       "name": "ガチャ王国 本通店",
-      "address": "広島市中区本通4-9"
+      "address": "広島市中区本通4-9",
+      "area": "紙屋町・本通・八丁堀"
     },
     {
       "id": "gachaoukoku-ozu",
       "name": "ガチャ王国 オズコレボ広島店",
-      "address": "広島市中区大手町1-8-17 木定ビル2F"
+      "address": "広島市中区大手町1-8-17 木定ビル2F",
+      "area": "紙屋町・本通・八丁堀"
     },
     {
       "id": "cpla-niitani",
       "name": "#C-pla 広島ニイタニビル店",
       "address": "広島市中区紙屋町2-2-16 広島ニイタニビル1F",
-      "snsUrl": "https://x.com/Cplaniitanibiru"
+      "snsUrl": "https://x.com/Cplaniitanibiru",
+      "area": "紙屋町・本通・八丁堀"
     },
     {
       "id": "cpla-hondori",
       "name": "#C-pla 広島本通り店",
-      "address": "広島市中区本通8-32 鷲尾本通ビル"
+      "address": "広島市中区本通8-32 鷲尾本通ビル",
+      "area": "紙屋町・本通・八丁堀"
     },
     {
       "id": "cpla-parco",
       "name": "#C-pla 広島PARCO店",
       "address": "広島市中区本通10-1 広島PARCO本館8F",
-      "snsUrl": "https://x.com/cpla_parco"
-    },
-    {
-      "id": "cpla-minamoa",
-      "name": "#C-pla minamoa広島店",
-      "address": "広島市南区松原町2-37 minamoa 4F"
+      "snsUrl": "https://x.com/cpla_parco",
+      "area": "紙屋町・本通・八丁堀"
     },
     {
       "id": "gashapon-edion",
       "name": "ガシャポンのデパート エディオン広島本店",
       "address": "広島市中区紙屋町2-1-18 B1F",
-      "snsUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001463"
+      "snsUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001463",
+      "area": "紙屋町・本通・八丁堀"
     },
     {
       "id": "gashapon-kamiyacho",
       "name": "ガシャポンのデパート 広島紙屋町店",
       "address": "広島市中区大手町2-3-3 アニメイトビル1F",
-      "snsUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481"
-    },
-    {
-      "id": "gashapon-youmetown",
-      "name": "ガシャポンのデパート ゆめタウン広島店",
-      "address": "広島市南区皆実町2-8-17 ゆめタウン広島3F namco内",
-      "snsUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231"
+      "snsUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000481",
+      "area": "紙屋町・本通・八丁堀"
     },
     {
       "id": "gashapon-apina-hatchobori",
       "name": "ガシャポンのデパート アピナ広島八丁堀西店",
       "address": "広島市中区八丁堀16-10 ドン・キホーテ広島八丁堀西店7F",
-      "snsUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657"
+      "snsUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001657",
+      "area": "紙屋町・本通・八丁堀"
     },
     {
       "id": "dreamcapsule-shareo",
       "name": "ドリームカプセル 紙屋町シャレオ店",
       "address": "広島市中区基町 地下街100号 シャレオ東通り",
-      "snsUrl": "https://www.dreamcapsule.co.jp/store/7954"
+      "snsUrl": "https://www.dreamcapsule.co.jp/store/7954",
+      "area": "紙屋町・本通・八丁堀"
     },
     {
       "id": "gachabokujo-hondori",
       "name": "ガチャ牧場 広島本通店",
-      "address": "広島市中区本通3-12 1F"
+      "address": "広島市中区本通3-12 1F",
+      "area": "紙屋町・本通・八丁堀"
+    },
+    {
+      "id": "cpla-minamoa",
+      "name": "#C-pla minamoa広島店",
+      "address": "広島市南区松原町2-37 minamoa 4F",
+      "area": "広島駅"
+    },
+    {
+      "id": "gashapon-youmetown",
+      "name": "ガシャポンのデパート ゆめタウン広島店",
+      "address": "広島市南区皆実町2-8-17 ゆめタウン広島3F namco内",
+      "snsUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90000231",
+      "area": "皆実町"
     },
     {
       "id": "mori-gion",
       "name": "ガチャガチャの森 イオンモール広島祇園店",
       "address": "広島市安佐南区祇園3-2-1 イオンモール広島祇園3F",
-      "snsUrl": "https://x.com/gachanomori"
+      "snsUrl": "https://x.com/gachanomori",
+      "area": "祇園"
     },
     {
       "id": "mori-outlet",
       "name": "ガチャガチャの森 ジ・アウトレット広島店",
       "address": "広島市佐伯区石内東4-1-1 THE OUTLETS HIROSHIMA 1F",
-      "snsUrl": "https://x.com/gachanomori"
+      "snsUrl": "https://x.com/gachanomori",
+      "area": "石内"
     }
   ],
   "products": [
@@ -86,21 +100,37 @@
       "name": "こびとづかん おすわりフレンズ6",
       "maker": "Qualia",
       "price": 400,
-      "releaseMonth": "2026-12"
+      "releaseMonth": "2026-12",
+      "releaseWeek": 2,
+      "total": 7,
+      "tags": [
+        "こびとづかん"
+      ]
     },
     {
       "id": "qualia-cojicoji-sanrio",
       "name": "コジコジ×サンリオキャラクターズ バラエティコレクション",
       "maker": "Qualia",
       "price": 400,
-      "releaseMonth": "2026-12"
+      "releaseMonth": "2026-12",
+      "total": 6,
+      "tags": [
+        "コジコジ",
+        "サンリオ"
+      ]
     },
     {
       "id": "bandai-sanrio-donut-charm",
       "name": "サンリオ ドリーミィドーナツチャーム",
       "maker": "バンダイ",
       "price": 300,
-      "releaseMonth": "2026-12"
+      "releaseMonth": "2026-12",
+      "releaseWeek": 3,
+      "total": 5,
+      "tags": [
+        "サンリオ",
+        "チャーム"
+      ]
     }
   ],
   "arrivals": []
