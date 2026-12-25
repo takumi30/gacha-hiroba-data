@@ -183,7 +183,9 @@
       "price": 400,
       "releaseMonth": "2026-11",
       "releaseWeek": 1,
-      "resale": true
+      "resale": true,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000203727_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4570118184122000"
     },
     {
       "id": "g-4570118206565000-2026-11",
@@ -194,7 +196,9 @@
       "releaseWeek": 1,
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259554_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4570118206565000"
     },
     {
       "id": "g-4582770026689000-2026-11",
@@ -202,7 +206,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-11",
-      "releaseWeek": 1
+      "releaseWeek": 1,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000258582_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770026689000"
     },
     {
       "id": "g-4582770055627000-2026-11",
@@ -210,7 +216,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-11",
-      "releaseWeek": 1
+      "releaseWeek": 1,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000258559_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770055627000"
     },
     {
       "id": "g-4582770069136000-2026-11",
@@ -218,7 +226,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-11",
-      "releaseWeek": 1
+      "releaseWeek": 1,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000258551_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770069136000"
     },
     {
       "id": "g-4582770095357000-2026-11",
@@ -226,7 +236,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-11",
-      "releaseWeek": 1
+      "releaseWeek": 1,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000258538_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770095357000"
     },
     {
       "id": "g-4549660664413000-2026-11",
@@ -235,7 +247,9 @@
       "price": 500,
       "releaseMonth": "2026-11",
       "releaseWeek": 2,
-      "resale": true
+      "resale": true,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000163684_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4549660664413000"
     },
     {
       "id": "g-4549660664437000-2026-11",
@@ -244,7 +258,9 @@
       "price": 500,
       "releaseMonth": "2026-11",
       "releaseWeek": 2,
-      "resale": true
+      "resale": true,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000168843_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4549660664437000"
     },
     {
       "id": "g-4570118129611000-2026-11",
@@ -253,7 +269,9 @@
       "price": 500,
       "releaseMonth": "2026-11",
       "releaseWeek": 2,
-      "resale": true
+      "resale": true,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000201514_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4570118129611000"
     },
     {
       "id": "g-4570118211132000-2026-11",
@@ -265,7 +283,9 @@
       "tags": [
         "めじるし"
       ],
-      "resale": true
+      "resale": true,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000209596_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4570118211132000"
     },
     {
       "id": "g-4582769876028000-2026-11",
@@ -274,7 +294,9 @@
       "price": 500,
       "releaseMonth": "2026-11",
       "releaseWeek": 2,
-      "resale": true
+      "resale": true,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000245344_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582769876028000"
     },
     {
       "id": "g-4570118206145000-2026-11",
@@ -283,7 +305,9 @@
       "price": 300,
       "releaseMonth": "2026-11",
       "releaseWeek": 2,
-      "resale": true
+      "resale": true,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000248564_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4570118206145000"
     },
     {
       "id": "g-4582769817021000-2026-11",
@@ -292,7 +316,9 @@
       "price": 300,
       "releaseMonth": "2026-11",
       "releaseWeek": 2,
-      "resale": true
+      "resale": true,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000248639_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582769817021000"
     },
     {
       "id": "g-4582769911231000-2026-11",
@@ -304,7 +330,9 @@
       "tags": [
         "めじるし"
       ],
-      "resale": true
+      "resale": true,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000248645_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582769911231000"
     },
     {
       "id": "g-4582769968501000-2026-11",
@@ -316,7 +344,9 @@
       "tags": [
         "めじるし"
       ],
-      "resale": true
+      "resale": true,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000251592_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582769968501000"
     },
     {
       "id": "g-4570118181541000-2026-11",
@@ -327,7 +357,9 @@
       "releaseWeek": 2,
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259557_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4570118181541000"
     },
     {
       "id": "g-4570118181589000-2026-11",
@@ -335,7 +367,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-11",
-      "releaseWeek": 2
+      "releaseWeek": 2,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259556_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4570118181589000"
     },
     {
       "id": "g-4570118182043000-2026-11",
@@ -343,7 +377,9 @@
       "maker": "バンダイ",
       "price": 300,
       "releaseMonth": "2026-11",
-      "releaseWeek": 2
+      "releaseWeek": 2,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259580_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4570118182043000"
     },
     {
       "id": "g-4570118185587000-2026-11",
@@ -351,7 +387,9 @@
       "maker": "バンダイ",
       "price": 300,
       "releaseMonth": "2026-11",
-      "releaseWeek": 2
+      "releaseWeek": 2,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259582_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4570118185587000"
     },
     {
       "id": "g-4570118186485000-2026-11",
@@ -359,7 +397,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-11",
-      "releaseWeek": 2
+      "releaseWeek": 2,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000254802_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4570118186485000"
     },
     {
       "id": "g-4570118186904000-2026-11",
@@ -367,7 +407,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-11",
-      "releaseWeek": 2
+      "releaseWeek": 2,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259581_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4570118186904000"
     },
     {
       "id": "g-4582769935077000-2026-11",
@@ -375,7 +417,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-11",
-      "releaseWeek": 2
+      "releaseWeek": 2,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259591_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582769935077000"
     },
     {
       "id": "g-4582769981838000-2026-11",
@@ -383,7 +427,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-11",
-      "releaseWeek": 2
+      "releaseWeek": 2,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000260520_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582769981838000"
     },
     {
       "id": "g-4582770053920000-2026-11",
@@ -391,7 +437,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-11",
-      "releaseWeek": 2
+      "releaseWeek": 2,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259568_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770053920000"
     },
     {
       "id": "g-4582770054026000-2026-11",
@@ -399,7 +447,9 @@
       "maker": "バンダイ",
       "price": 300,
       "releaseMonth": "2026-11",
-      "releaseWeek": 2
+      "releaseWeek": 2,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259567_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770054026000"
     },
     {
       "id": "g-4582770055405000-2026-11",
@@ -407,7 +457,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-11",
-      "releaseWeek": 2
+      "releaseWeek": 2,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259560_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770055405000"
     },
     {
       "id": "g-4582770055498000-2026-11",
@@ -415,7 +467,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-11",
-      "releaseWeek": 2
+      "releaseWeek": 2,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000260537_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770055498000"
     },
     {
       "id": "g-4582770055504000-2026-11",
@@ -426,7 +480,9 @@
       "releaseWeek": 2,
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259559_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770055504000"
     },
     {
       "id": "g-4582770055931000-2026-11",
@@ -434,7 +490,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-11",
-      "releaseWeek": 2
+      "releaseWeek": 2,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000258609_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770055931000"
     },
     {
       "id": "g-4582770056051000-2026-11",
@@ -442,7 +500,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-11",
-      "releaseWeek": 2
+      "releaseWeek": 2,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000258608_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770056051000"
     },
     {
       "id": "g-4582770068832000-2026-11",
@@ -453,7 +513,9 @@
       "releaseWeek": 2,
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000258607_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770068832000"
     },
     {
       "id": "g-4582770081596000-2026-11",
@@ -461,7 +523,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-11",
-      "releaseWeek": 2
+      "releaseWeek": 2,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259533_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770081596000"
     },
     {
       "id": "g-4582770094367000-2026-11",
@@ -469,7 +533,9 @@
       "maker": "バンダイ",
       "price": 300,
       "releaseMonth": "2026-11",
-      "releaseWeek": 2
+      "releaseWeek": 2,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259531_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770094367000"
     },
     {
       "id": "g-4582770098372000-2026-11",
@@ -477,7 +543,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-11",
-      "releaseWeek": 2
+      "releaseWeek": 2,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259525_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770098372000"
     },
     {
       "id": "g-4582770121650000-2026-11",
@@ -488,7 +556,9 @@
       "releaseWeek": 2,
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259524_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770121650000"
     },
     {
       "id": "g-4582769769207000-2026-11",
@@ -497,7 +567,9 @@
       "price": 300,
       "releaseMonth": "2026-11",
       "releaseWeek": 3,
-      "resale": true
+      "resale": true,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000227905_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582769769207000"
     },
     {
       "id": "g-4582769889752000-2026-11",
@@ -506,7 +578,9 @@
       "price": 300,
       "releaseMonth": "2026-11",
       "releaseWeek": 3,
-      "resale": true
+      "resale": true,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000234106_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582769889752000"
     },
     {
       "id": "g-4582769911538000-2026-11",
@@ -518,7 +592,9 @@
       "tags": [
         "めじるし"
       ],
-      "resale": true
+      "resale": true,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000237814_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582769911538000"
     },
     {
       "id": "g-4582769860621000-2026-11",
@@ -527,7 +603,9 @@
       "price": 400,
       "releaseMonth": "2026-11",
       "releaseWeek": 3,
-      "resale": true
+      "resale": true,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000239666_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582769860621000"
     },
     {
       "id": "g-4582769898327000-2026-11",
@@ -539,7 +617,9 @@
       "tags": [
         "めじるし"
       ],
-      "resale": true
+      "resale": true,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000241578_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582769898327000"
     },
     {
       "id": "g-4582769898525000-2026-11",
@@ -548,7 +628,9 @@
       "price": 400,
       "releaseMonth": "2026-11",
       "releaseWeek": 3,
-      "resale": true
+      "resale": true,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000241576_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582769898525000"
     },
     {
       "id": "g-4582769927607000-2026-11",
@@ -557,7 +639,9 @@
       "price": 500,
       "releaseMonth": "2026-11",
       "releaseWeek": 3,
-      "resale": true
+      "resale": true,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000240826_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582769927607000"
     },
     {
       "id": "g-4582769890260000-2026-11",
@@ -569,7 +653,9 @@
       "tags": [
         "めじるし"
       ],
-      "resale": true
+      "resale": true,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000243168_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582769890260000"
     },
     {
       "id": "g-4570118205940000-2026-11",
@@ -581,7 +667,9 @@
       "tags": [
         "めじるし"
       ],
-      "resale": true
+      "resale": true,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000250078_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4570118205940000"
     },
     {
       "id": "g-4582769995774000-2026-11",
@@ -593,7 +681,9 @@
       "tags": [
         "めじるし"
       ],
-      "resale": true
+      "resale": true,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000251619_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582769995774000"
     },
     {
       "id": "g-4570118197252000-2026-11",
@@ -605,7 +695,9 @@
       "tags": [
         "めじるし"
       ],
-      "resale": true
+      "resale": true,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000251544_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4570118197252000"
     },
     {
       "id": "g-4570118184450000-2026-11",
@@ -613,7 +705,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-11",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259579_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4570118184450000"
     },
     {
       "id": "g-4570118202307000-2026-11",
@@ -621,7 +715,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-11",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000260541_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4570118202307000"
     },
     {
       "id": "g-4582769979248000-2026-11",
@@ -629,7 +725,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-11",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259584_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582769979248000"
     },
     {
       "id": "g-4582769995750000-2026-11",
@@ -640,7 +738,9 @@
       "releaseWeek": 3,
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259575_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582769995750000"
     },
     {
       "id": "g-4582770026504000-2026-11",
@@ -648,7 +748,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-11",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259574_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770026504000"
     },
     {
       "id": "g-4582770026931000-2026-11",
@@ -656,7 +758,9 @@
       "maker": "バンダイ",
       "price": 300,
       "releaseMonth": "2026-11",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259570_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770026931000"
     },
     {
       "id": "g-4582770054187000-2026-11",
@@ -664,7 +768,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-11",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259566_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770054187000"
     },
     {
       "id": "g-4582770054651000-2026-11",
@@ -672,7 +778,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-11",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000260518_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770054651000"
     },
     {
       "id": "g-4582770054996000-2026-11",
@@ -683,7 +791,9 @@
       "releaseWeek": 3,
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259561_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770054996000"
     },
     {
       "id": "g-4582770056044000-2026-11",
@@ -691,7 +801,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-11",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000260529_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770056044000"
     },
     {
       "id": "g-4582770061741000-2026-11",
@@ -702,7 +814,9 @@
       "releaseWeek": 3,
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000256573_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770061741000"
     },
     {
       "id": "g-4582770068269000-2026-11",
@@ -711,7 +825,9 @@
       "price": 400,
       "releaseMonth": "2026-11",
       "releaseWeek": 3,
-      "total": 4
+      "total": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259553_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770068269000"
     },
     {
       "id": "g-4582770068313000-2026-11",
@@ -722,7 +838,9 @@
       "releaseWeek": 3,
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259551_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770068313000"
     },
     {
       "id": "g-4582770068351000-2026-11",
@@ -733,7 +851,9 @@
       "releaseWeek": 3,
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259550_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770068351000"
     },
     {
       "id": "g-4582770068580000-2026-11",
@@ -744,7 +864,9 @@
       "releaseWeek": 3,
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259547_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770068580000"
     },
     {
       "id": "g-4582770070644000-2026-11",
@@ -752,7 +874,9 @@
       "maker": "バンダイ",
       "price": 300,
       "releaseMonth": "2026-11",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259545_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770070644000"
     },
     {
       "id": "g-4582770070897000-2026-11",
@@ -760,7 +884,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-11",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259541_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770070897000"
     },
     {
       "id": "g-4582770071191000-2026-11",
@@ -771,7 +897,9 @@
       "releaseWeek": 3,
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000258542_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770071191000"
     },
     {
       "id": "g-4582770094718000-2026-11",
@@ -779,7 +907,9 @@
       "maker": "バンダイ",
       "price": 300,
       "releaseMonth": "2026-11",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259530_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770094718000"
     },
     {
       "id": "g-4582770094725000-2026-11",
@@ -787,7 +917,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-11",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259529_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770094725000"
     },
     {
       "id": "g-4582770121773000-2026-11",
@@ -795,7 +927,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-11",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259523_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770121773000"
     },
     {
       "id": "g-4582770122527000-2026-11",
@@ -806,7 +940,9 @@
       "releaseWeek": 3,
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259521_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770122527000"
     },
     {
       "id": "g-4582770129199000-2026-11",
@@ -814,7 +950,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-11",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259519_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770129199000"
     },
     {
       "id": "g-4582770129830000-2026-11",
@@ -822,7 +960,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-11",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259517_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770129830000"
     },
     {
       "id": "g-4582770130447000-2026-11",
@@ -830,7 +970,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-11",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259516_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770130447000"
     },
     {
       "id": "g-4582770130454000-2026-11",
@@ -838,7 +980,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-11",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259515_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770130454000"
     },
     {
       "id": "g-4582770139860000-2026-11",
@@ -846,7 +990,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-11",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000260506_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770139860000"
     },
     {
       "id": "g-4582770140125000-2026-11",
@@ -854,7 +1000,9 @@
       "maker": "バンダイ",
       "price": 300,
       "releaseMonth": "2026-11",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259514_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770140125000"
     },
     {
       "id": "g-4582770141306000-2026-11",
@@ -862,7 +1010,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-11",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000260536_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770141306000"
     },
     {
       "id": "g-4570118201843000-2026-11",
@@ -870,7 +1020,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-11",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259590_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4570118201843000"
     },
     {
       "id": "g-4570118202550000-2026-11",
@@ -878,7 +1030,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-11",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259589_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4570118202550000"
     },
     {
       "id": "g-4570118206602000-2026-11",
@@ -886,7 +1040,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-11",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259588_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4570118206602000"
     },
     {
       "id": "g-4582769891229000-2026-11",
@@ -894,7 +1050,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-11",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000260525_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582769891229000"
     },
     {
       "id": "g-4582769910876000-2026-11",
@@ -902,7 +1060,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-11",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000251601_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582769910876000"
     },
     {
       "id": "g-4582769979675000-2026-11",
@@ -910,7 +1070,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-11",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000260523_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582769979675000"
     },
     {
       "id": "g-4582770026610000-2026-11",
@@ -918,7 +1080,9 @@
       "maker": "バンダイ",
       "price": 300,
       "releaseMonth": "2026-11",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259573_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770026610000"
     },
     {
       "id": "g-4582770054583000-2026-11",
@@ -926,7 +1090,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-11",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259565_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770054583000"
     },
     {
       "id": "g-4582770054699000-2026-11",
@@ -934,7 +1100,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-11",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259564_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770054699000"
     },
     {
       "id": "g-4582770054767000-2026-11",
@@ -943,7 +1111,9 @@
       "price": 300,
       "releaseMonth": "2026-11",
       "releaseWeek": 3,
-      "total": 5
+      "total": 5,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000260517_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770054767000"
     },
     {
       "id": "g-4582770055559000-2026-11",
@@ -951,7 +1121,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-11",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259558_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770055559000"
     },
     {
       "id": "g-4582770068917000-2026-11",
@@ -959,7 +1131,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-11",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000260514_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770068917000"
     },
     {
       "id": "g-4582770069327000-2026-11",
@@ -970,7 +1144,9 @@
       "releaseWeek": 3,
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000255532_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770069327000"
     },
     {
       "id": "g-4582770069341000-2026-11",
@@ -982,7 +1158,9 @@
       "tags": [
         "めじるし"
       ],
-      "total": 5
+      "total": 5,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000260531_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770069341000"
     },
     {
       "id": "g-4582770070873000-2026-11",
@@ -990,7 +1168,9 @@
       "maker": "バンダイ",
       "price": 300,
       "releaseMonth": "2026-11",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259542_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770070873000"
     },
     {
       "id": "g-4582770071467000-2026-11",
@@ -998,7 +1178,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-11",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000260512_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770071467000"
     },
     {
       "id": "g-4582770076783000-2026-11",
@@ -1006,7 +1188,9 @@
       "maker": "バンダイ",
       "price": 300,
       "releaseMonth": "2026-11",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259537_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770076783000"
     },
     {
       "id": "g-4582770081497000-2026-11",
@@ -1017,7 +1201,9 @@
       "releaseWeek": 3,
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259535_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770081497000"
     },
     {
       "id": "g-4582770081770000-2026-11",
@@ -1025,7 +1211,9 @@
       "maker": "バンダイ",
       "price": 300,
       "releaseMonth": "2026-11",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259532_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770081770000"
     },
     {
       "id": "g-4582770094862000-2026-11",
@@ -1036,7 +1224,9 @@
       "releaseWeek": 3,
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259528_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770094862000"
     },
     {
       "id": "g-4582770095418000-2026-11",
@@ -1048,7 +1238,9 @@
       "tags": [
         "めじるし"
       ],
-      "total": 6
+      "total": 6,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000260509_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770095418000"
     },
     {
       "id": "g-4582770095487000-2026-11",
@@ -1056,7 +1248,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-11",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259526_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770095487000"
     },
     {
       "id": "g-4582770098730000-2026-11",
@@ -1064,7 +1258,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-11",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000260526_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770098730000"
     },
     {
       "id": "g-4582770137750000-2026-11",
@@ -1072,7 +1268,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-11",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259513_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770137750000"
     },
     {
       "id": "g-4582770139204000-2026-11",
@@ -1080,7 +1278,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-11",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000260507_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770139204000"
     },
     {
       "id": "g-4570118121493000-2026-11",
@@ -1089,7 +1289,9 @@
       "price": 300,
       "releaseMonth": "2026-11",
       "releaseWeek": 4,
-      "resale": true
+      "resale": true,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000207031_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4570118121493000"
     },
     {
       "id": "g-4570118211354000-2026-11",
@@ -1101,7 +1303,9 @@
       "tags": [
         "めじるし"
       ],
-      "resale": true
+      "resale": true,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000213903_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4570118211354000"
     },
     {
       "id": "g-4582769832642000-2026-11",
@@ -1110,7 +1314,9 @@
       "price": 200,
       "releaseMonth": "2026-11",
       "releaseWeek": 4,
-      "resale": true
+      "resale": true,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000224899_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582769832642000"
     },
     {
       "id": "g-4582769752896000-2026-11",
@@ -1119,7 +1325,9 @@
       "price": 300,
       "releaseMonth": "2026-11",
       "releaseWeek": 4,
-      "resale": true
+      "resale": true,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000227900_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582769752896000"
     },
     {
       "id": "g-4582769722660000-2026-11",
@@ -1131,7 +1339,9 @@
       "tags": [
         "めじるし"
       ],
-      "resale": true
+      "resale": true,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000232437_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582769722660000"
     },
     {
       "id": "g-4582769836558000-2026-11",
@@ -1143,7 +1353,9 @@
       "tags": [
         "めじるし"
       ],
-      "resale": true
+      "resale": true,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000234170_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582769836558000"
     },
     {
       "id": "g-4582769911477000-2026-11",
@@ -1152,7 +1364,9 @@
       "price": 400,
       "releaseMonth": "2026-11",
       "releaseWeek": 4,
-      "resale": true
+      "resale": true,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000241566_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582769911477000"
     },
     {
       "id": "g-4582769809545000-2026-11",
@@ -1164,7 +1378,9 @@
       "tags": [
         "めじるし"
       ],
-      "resale": true
+      "resale": true,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000243173_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582769809545000"
     },
     {
       "id": "g-4582769928567000-2026-11",
@@ -1173,7 +1389,9 @@
       "price": 500,
       "releaseMonth": "2026-11",
       "releaseWeek": 4,
-      "resale": true
+      "resale": true,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000245377_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582769928567000"
     },
     {
       "id": "g-4582770055764000-2026-11",
@@ -1182,7 +1400,9 @@
       "price": 300,
       "releaseMonth": "2026-11",
       "releaseWeek": 4,
-      "resale": true
+      "resale": true,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000248531_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770055764000"
     },
     {
       "id": "g-4570118197955000-2026-11",
@@ -1194,7 +1414,9 @@
       "tags": [
         "めじるし"
       ],
-      "resale": true
+      "resale": true,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000250034_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4570118197955000"
     },
     {
       "id": "g-4582769978005000-2026-11",
@@ -1203,7 +1425,9 @@
       "price": 300,
       "releaseMonth": "2026-11",
       "releaseWeek": 4,
-      "resale": true
+      "resale": true,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000250066_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582769978005000"
     },
     {
       "id": "g-4582770095234000-2026-11",
@@ -1215,7 +1439,9 @@
       "tags": [
         "めじるし"
       ],
-      "resale": true
+      "resale": true,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000251511_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770095234000"
     },
     {
       "id": "g-4570118205483000-2026-11",
@@ -1227,7 +1453,9 @@
       "tags": [
         "めじるし"
       ],
-      "resale": true
+      "resale": true,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000250082_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4570118205483000"
     },
     {
       "id": "g-4535123852138000-2026-11",
@@ -1235,7 +1463,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-11",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259512_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4535123852138000"
     },
     {
       "id": "g-4570118181701000-2026-11",
@@ -1243,7 +1473,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-11",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259555_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4570118181701000"
     },
     {
       "id": "g-4570118181725000-2026-11",
@@ -1251,7 +1483,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-11",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000260515_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4570118181725000"
     },
     {
       "id": "g-4570118184474000-2026-11",
@@ -1262,7 +1496,9 @@
       "releaseWeek": 4,
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259578_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4570118184474000"
     },
     {
       "id": "g-4570118184993000-2026-11",
@@ -1273,7 +1509,9 @@
       "releaseWeek": 4,
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000260532_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4570118184993000"
     },
     {
       "id": "g-4570118185099000-2026-11",
@@ -1281,7 +1519,9 @@
       "maker": "バンダイ",
       "price": 300,
       "releaseMonth": "2026-11",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259583_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4570118185099000"
     },
     {
       "id": "g-4570118185273000-2026-11",
@@ -1289,7 +1529,9 @@
       "maker": "バンダイ",
       "price": 300,
       "releaseMonth": "2026-11",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000260530_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4570118185273000"
     },
     {
       "id": "g-4570118197078000-2026-11",
@@ -1297,7 +1539,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-11",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000260522_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4570118197078000"
     },
     {
       "id": "g-4570118198433000-2026-11",
@@ -1305,7 +1549,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-11",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259586_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4570118198433000"
     },
     {
       "id": "g-4570118198471000-2026-11",
@@ -1313,7 +1559,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-11",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259585_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4570118198471000"
     },
     {
       "id": "g-4582769777059000-2026-11",
@@ -1321,7 +1569,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-11",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000254803_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582769777059000"
     },
     {
       "id": "g-4582769846588000-2026-11",
@@ -1329,7 +1579,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-11",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000258615_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582769846588000"
     },
     {
       "id": "g-4582769888434000-2026-11",
@@ -1340,7 +1592,9 @@
       "releaseWeek": 4,
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000260534_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582769888434000"
     },
     {
       "id": "g-4582769968518000-2026-11",
@@ -1351,7 +1605,9 @@
       "releaseWeek": 4,
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259587_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582769968518000"
     },
     {
       "id": "g-4582769981791000-2026-11",
@@ -1362,7 +1618,9 @@
       "releaseWeek": 4,
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000260540_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582769981791000"
     },
     {
       "id": "g-4582769990762000-2026-11",
@@ -1373,7 +1631,9 @@
       "releaseWeek": 4,
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000260519_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582769990762000"
     },
     {
       "id": "g-4582769995224000-2026-11",
@@ -1381,7 +1641,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-11",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259577_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582769995224000"
     },
     {
       "id": "g-4582769995729000-2026-11",
@@ -1389,7 +1651,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-11",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259576_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582769995729000"
     },
     {
       "id": "g-4582770026788000-2026-11",
@@ -1397,7 +1661,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-11",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259572_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770026788000"
     },
     {
       "id": "g-4582770026795000-2026-11",
@@ -1405,7 +1671,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-11",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259571_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770026795000"
     },
     {
       "id": "g-4582770027587000-2026-11",
@@ -1413,7 +1681,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-11",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259569_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770027587000"
     },
     {
       "id": "g-4582770027648000-2026-11",
@@ -1421,7 +1691,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-11",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000260533_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770027648000"
     },
     {
       "id": "g-4582770054774000-2026-11",
@@ -1432,7 +1704,9 @@
       "releaseWeek": 4,
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259563_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770054774000"
     },
     {
       "id": "g-4582770054866000-2026-11",
@@ -1440,7 +1714,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-11",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259562_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770054866000"
     },
     {
       "id": "g-4582770055436000-2026-11",
@@ -1448,7 +1724,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-11",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000260516_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770055436000"
     },
     {
       "id": "g-4582770068276000-2026-11",
@@ -1456,7 +1734,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-11",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259552_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770068276000"
     },
     {
       "id": "g-4582770068368000-2026-11",
@@ -1464,7 +1744,9 @@
       "maker": "バンダイ",
       "price": 300,
       "releaseMonth": "2026-11",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259549_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770068368000"
     },
     {
       "id": "g-4582770068450000-2026-11",
@@ -1472,7 +1754,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-11",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259548_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770068450000"
     },
     {
       "id": "g-4582770068979000-2026-11",
@@ -1480,7 +1764,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-11",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000260528_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770068979000"
     },
     {
       "id": "g-4582770069075000-2026-11",
@@ -1488,7 +1774,9 @@
       "maker": "バンダイ",
       "price": 300,
       "releaseMonth": "2026-11",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000260513_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770069075000"
     },
     {
       "id": "g-4582770070446000-2026-11",
@@ -1499,7 +1787,9 @@
       "releaseWeek": 4,
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259546_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770070446000"
     },
     {
       "id": "g-4582770070613000-2026-11",
@@ -1507,7 +1797,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-11",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000260527_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770070613000"
     },
     {
       "id": "g-4582770070774000-2026-11",
@@ -1515,7 +1807,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-11",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259544_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770070774000"
     },
     {
       "id": "g-4582770070781000-2026-11",
@@ -1523,7 +1817,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-11",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259543_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770070781000"
     },
     {
       "id": "g-4582770071023000-2026-11",
@@ -1534,7 +1830,9 @@
       "releaseWeek": 4,
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259540_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770071023000"
     },
     {
       "id": "g-4582770071160000-2026-11",
@@ -1542,7 +1840,9 @@
       "maker": "バンダイ",
       "price": 300,
       "releaseMonth": "2026-11",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259538_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770071160000"
     },
     {
       "id": "g-4582770071634000-2026-11",
@@ -1550,7 +1850,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-11",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000260511_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770071634000"
     },
     {
       "id": "g-4582770081565000-2026-11",
@@ -1558,7 +1860,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-11",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259534_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770081565000"
     },
     {
       "id": "g-4582770094824000-2026-11",
@@ -1566,7 +1870,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-11",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000260510_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770094824000"
     },
     {
       "id": "g-4582770095142000-2026-11",
@@ -1574,7 +1880,9 @@
       "maker": "バンダイ",
       "price": 300,
       "releaseMonth": "2026-11",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259527_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770095142000"
     },
     {
       "id": "g-4582770122138000-2026-11",
@@ -1582,7 +1890,9 @@
       "maker": "バンダイ",
       "price": 300,
       "releaseMonth": "2026-11",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259522_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770122138000"
     },
     {
       "id": "g-4582770129175000-2026-11",
@@ -1590,7 +1900,9 @@
       "maker": "バンダイ",
       "price": 300,
       "releaseMonth": "2026-11",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259520_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770129175000"
     },
     {
       "id": "g-4582770129786000-2026-11",
@@ -1601,7 +1913,9 @@
       "releaseWeek": 4,
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259518_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770129786000"
     },
     {
       "id": "g-4582770129953000-2026-11",
@@ -1609,7 +1923,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-11",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000260508_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770129953000"
     },
     {
       "id": "g-4582770139730000-2026-11",
@@ -1617,7 +1933,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-11",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000260505_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770139730000"
     },
     {
       "id": "g-4582770149159000-2026-11",
@@ -1625,7 +1943,9 @@
       "maker": "バンダイ",
       "price": 300,
       "releaseMonth": "2026-11",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259511_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770149159000"
     },
     {
       "id": "g-4582770070507000-2026-12",
@@ -1633,7 +1953,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-12",
-      "releaseWeek": 1
+      "releaseWeek": 1,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262074_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770070507000"
     },
     {
       "id": "g-4582770070729000-2026-12",
@@ -1641,7 +1963,9 @@
       "maker": "バンダイ",
       "price": 300,
       "releaseMonth": "2026-12",
-      "releaseWeek": 1
+      "releaseWeek": 1,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262072_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770070729000"
     },
     {
       "id": "g-4582770070743000-2026-12",
@@ -1652,7 +1976,9 @@
       "releaseWeek": 1,
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262071_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770070743000"
     },
     {
       "id": "g-4582770071030000-2026-12",
@@ -1660,7 +1986,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-12",
-      "releaseWeek": 1
+      "releaseWeek": 1,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262066_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770071030000"
     },
     {
       "id": "g-4582770081688000-2026-12",
@@ -1671,7 +1999,9 @@
       "releaseWeek": 1,
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262057_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770081688000"
     },
     {
       "id": "g-4582769810268000-2026-12",
@@ -1683,7 +2013,9 @@
       "tags": [
         "めじるし"
       ],
-      "resale": true
+      "resale": true,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000229255_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582769810268000"
     },
     {
       "id": "g-4582769876240000-2026-12",
@@ -1695,7 +2027,9 @@
       "tags": [
         "めじるし"
       ],
-      "resale": true
+      "resale": true,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000239649_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582769876240000"
     },
     {
       "id": "g-4582769927997000-2026-12",
@@ -1707,7 +2041,9 @@
       "tags": [
         "めじるし"
       ],
-      "resale": true
+      "resale": true,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000245319_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582769927997000"
     },
     {
       "id": "g-4582769876202000-2026-12",
@@ -1716,7 +2052,9 @@
       "price": 500,
       "releaseMonth": "2026-12",
       "releaseWeek": 2,
-      "resale": true
+      "resale": true,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000248597_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582769876202000"
     },
     {
       "id": "g-4582769855658000-2026-12",
@@ -1725,7 +2063,9 @@
       "price": 300,
       "releaseMonth": "2026-12",
       "releaseWeek": 2,
-      "resale": true
+      "resale": true,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000253624_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582769855658000"
     },
     {
       "id": "g-4570118181442000-2026-12",
@@ -1733,7 +2073,9 @@
       "maker": "バンダイ",
       "price": 300,
       "releaseMonth": "2026-12",
-      "releaseWeek": 2
+      "releaseWeek": 2,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262149_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4570118181442000"
     },
     {
       "id": "g-4570118185174000-2026-12",
@@ -1741,7 +2083,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-12",
-      "releaseWeek": 2
+      "releaseWeek": 2,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262108_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4570118185174000"
     },
     {
       "id": "g-4582769981845000-2026-12",
@@ -1749,7 +2093,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-12",
-      "releaseWeek": 2
+      "releaseWeek": 2,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262103_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582769981845000"
     },
     {
       "id": "g-4582770015324000-2026-12",
@@ -1757,7 +2103,9 @@
       "maker": "バンダイ",
       "price": 300,
       "releaseMonth": "2026-12",
-      "releaseWeek": 2
+      "releaseWeek": 2,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262101_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770015324000"
     },
     {
       "id": "g-4582770027372000-2026-12",
@@ -1765,7 +2113,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-12",
-      "releaseWeek": 2
+      "releaseWeek": 2,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262139_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770027372000"
     },
     {
       "id": "g-4582770068900000-2026-12",
@@ -1773,7 +2123,9 @@
       "maker": "バンダイ",
       "price": 300,
       "releaseMonth": "2026-12",
-      "releaseWeek": 2
+      "releaseWeek": 2,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262021_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770068900000"
     },
     {
       "id": "g-4582770071115000-2026-12",
@@ -1781,7 +2133,9 @@
       "maker": "バンダイ",
       "price": 300,
       "releaseMonth": "2026-12",
-      "releaseWeek": 2
+      "releaseWeek": 2,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259594_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770071115000"
     },
     {
       "id": "g-4582770095036000-2026-12",
@@ -1789,7 +2143,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-12",
-      "releaseWeek": 2
+      "releaseWeek": 2,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262113_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770095036000"
     },
     {
       "id": "g-4582770121759000-2026-12",
@@ -1797,7 +2153,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-12",
-      "releaseWeek": 2
+      "releaseWeek": 2,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262044_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770121759000"
     },
     {
       "id": "g-4549660562559000-2026-12",
@@ -1806,7 +2164,9 @@
       "price": 550,
       "releaseMonth": "2026-12",
       "releaseWeek": 2,
-      "resale": true
+      "resale": true,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000153918_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4549660562559000"
     },
     {
       "id": "g-4570118181626000-2026-12",
@@ -1817,7 +2177,9 @@
       "releaseWeek": 2,
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262085_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4570118181626000"
     },
     {
       "id": "g-4570118186980000-2026-12",
@@ -1825,7 +2187,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-12",
-      "releaseWeek": 2
+      "releaseWeek": 2,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262106_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4570118186980000"
     },
     {
       "id": "g-4582770027174000-2026-12",
@@ -1833,7 +2197,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-12",
-      "releaseWeek": 2
+      "releaseWeek": 2,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262099_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770027174000"
     },
     {
       "id": "g-4582770070408000-2026-12",
@@ -1844,7 +2210,9 @@
       "releaseWeek": 2,
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262114_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770070408000"
     },
     {
       "id": "g-4582770129649000-2026-12",
@@ -1852,7 +2220,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-12",
-      "releaseWeek": 2
+      "releaseWeek": 2,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262146_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770129649000"
     },
     {
       "id": "g-4582770131529000-2026-12",
@@ -1863,7 +2233,9 @@
       "releaseWeek": 2,
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262034_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770131529000"
     },
     {
       "id": "g-4582770140798000-2026-12",
@@ -1871,7 +2243,9 @@
       "maker": "バンダイ",
       "price": 300,
       "releaseMonth": "2026-12",
-      "releaseWeek": 2
+      "releaseWeek": 2,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262133_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770140798000"
     },
     {
       "id": "g-4582770141047000-2026-12",
@@ -1879,7 +2253,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-12",
-      "releaseWeek": 2
+      "releaseWeek": 2,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262005_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770141047000"
     },
     {
       "id": "g-4549660562610000-2026-12",
@@ -1888,7 +2264,9 @@
       "price": 500,
       "releaseMonth": "2026-12",
       "releaseWeek": 3,
-      "resale": true
+      "resale": true,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000152780_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4549660562610000"
     },
     {
       "id": "g-4582769875991000-2026-12",
@@ -1900,7 +2278,9 @@
       "tags": [
         "めじるし"
       ],
-      "resale": true
+      "resale": true,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000237861_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582769875991000"
     },
     {
       "id": "g-4582769967337000-2026-12",
@@ -1912,7 +2292,9 @@
       "tags": [
         "めじるし"
       ],
-      "resale": true
+      "resale": true,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000238505_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582769967337000"
     },
     {
       "id": "g-4582769860256000-2026-12",
@@ -1924,7 +2306,9 @@
       "tags": [
         "めじるし"
       ],
-      "resale": true
+      "resale": true,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000238510_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582769860256000"
     },
     {
       "id": "g-4582769995149000-2026-12",
@@ -1933,7 +2317,9 @@
       "price": 500,
       "releaseMonth": "2026-12",
       "releaseWeek": 3,
-      "resale": true
+      "resale": true,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000250121_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582769995149000"
     },
     {
       "id": "g-4570118197153000-2026-12",
@@ -1941,7 +2327,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-12",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262105_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4570118197153000"
     },
     {
       "id": "g-4570118201942000-2026-12",
@@ -1949,7 +2337,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-12",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262111_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4570118201942000"
     },
     {
       "id": "g-4582769968389000-2026-12",
@@ -1957,7 +2347,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-12",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262152_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582769968389000"
     },
     {
       "id": "g-4582769979750000-2026-12",
@@ -1965,7 +2357,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-12",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262109_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582769979750000"
     },
     {
       "id": "g-4582770027105000-2026-12",
@@ -1976,7 +2370,9 @@
       "releaseWeek": 3,
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262100_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770027105000"
     },
     {
       "id": "g-4582770027181000-2026-12",
@@ -1987,7 +2383,9 @@
       "releaseWeek": 3,
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262119_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770027181000"
     },
     {
       "id": "g-4582770027907000-2026-12",
@@ -1995,7 +2393,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-12",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262097_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770027907000"
     },
     {
       "id": "g-4582770029062000-2026-12",
@@ -2003,7 +2403,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-12",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262083_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770029062000"
     },
     {
       "id": "g-4582770031041000-2026-12",
@@ -2011,7 +2413,9 @@
       "maker": "バンダイ",
       "price": 300,
       "releaseMonth": "2026-12",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262082_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770031041000"
     },
     {
       "id": "g-4582770054811000-2026-12",
@@ -2019,7 +2423,9 @@
       "maker": "バンダイ",
       "price": 300,
       "releaseMonth": "2026-12",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262091_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770054811000"
     },
     {
       "id": "g-4582770055245000-2026-12",
@@ -2027,7 +2433,9 @@
       "maker": "バンダイ",
       "price": 300,
       "releaseMonth": "2026-12",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262117_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770055245000"
     },
     {
       "id": "g-4582770055252000-2026-12",
@@ -2038,7 +2446,9 @@
       "releaseWeek": 3,
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262089_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770055252000"
     },
     {
       "id": "g-4582770055429000-2026-12",
@@ -2046,7 +2456,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-12",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262116_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770055429000"
     },
     {
       "id": "g-4582770068597000-2026-12",
@@ -2054,7 +2466,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-12",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262079_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770068597000"
     },
     {
       "id": "g-4582770068931000-2026-12",
@@ -2062,7 +2476,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-12",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262078_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770068931000"
     },
     {
       "id": "g-4582770068986000-2026-12",
@@ -2070,7 +2486,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-12",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262148_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770068986000"
     },
     {
       "id": "g-4582770069310000-2026-12",
@@ -2078,7 +2496,9 @@
       "maker": "バンダイ",
       "price": 300,
       "releaseMonth": "2026-12",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262076_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770069310000"
     },
     {
       "id": "g-4582770069396000-2026-12",
@@ -2086,7 +2506,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-12",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262020_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770069396000"
     },
     {
       "id": "g-4582770070248000-2026-12",
@@ -2094,7 +2516,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-12",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262075_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770070248000"
     },
     {
       "id": "g-4582770070651000-2026-12",
@@ -2102,7 +2526,9 @@
       "maker": "バンダイ",
       "price": 300,
       "releaseMonth": "2026-12",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262073_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770070651000"
     },
     {
       "id": "g-4582770070828000-2026-12",
@@ -2110,7 +2536,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-12",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262069_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770070828000"
     },
     {
       "id": "g-4582770071078000-2026-12",
@@ -2118,7 +2546,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-12",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262147_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770071078000"
     },
     {
       "id": "g-4582770081442000-2026-12",
@@ -2126,7 +2556,9 @@
       "maker": "バンダイ",
       "price": 300,
       "releaseMonth": "2026-12",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262060_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770081442000"
     },
     {
       "id": "g-4582770081527000-2026-12",
@@ -2134,7 +2566,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-12",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262059_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770081527000"
     },
     {
       "id": "g-4582770094374000-2026-12",
@@ -2142,7 +2576,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-12",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262056_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770094374000"
     },
     {
       "id": "g-4582770095050000-2026-12",
@@ -2150,7 +2586,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-12",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262051_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770095050000"
     },
     {
       "id": "g-4582770095128000-2026-12",
@@ -2158,7 +2596,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-12",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262354_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770095128000"
     },
     {
       "id": "g-4582770095289000-2026-12",
@@ -2169,7 +2609,9 @@
       "releaseWeek": 3,
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262120_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770095289000"
     },
     {
       "id": "g-4582770095425000-2026-12",
@@ -2180,7 +2622,9 @@
       "releaseWeek": 3,
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262050_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770095425000"
     },
     {
       "id": "g-4582770095500000-2026-12",
@@ -2188,7 +2632,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-12",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262019_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770095500000"
     },
     {
       "id": "g-4582770095517000-2026-12",
@@ -2196,7 +2642,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-12",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262048_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770095517000"
     },
     {
       "id": "g-4582770121926000-2026-12",
@@ -2204,7 +2652,9 @@
       "maker": "バンダイ",
       "price": 300,
       "releaseMonth": "2026-12",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262045_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770121926000"
     },
     {
       "id": "g-4582770122039000-2026-12",
@@ -2212,7 +2662,9 @@
       "maker": "バンダイ",
       "price": 300,
       "releaseMonth": "2026-12",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262014_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770122039000"
     },
     {
       "id": "g-4582770122565000-2026-12",
@@ -2223,7 +2675,9 @@
       "releaseWeek": 3,
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262024_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770122565000"
     },
     {
       "id": "g-4582770129472000-2026-12",
@@ -2231,7 +2685,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-12",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262023_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770129472000"
     },
     {
       "id": "g-4582770130003000-2026-12",
@@ -2239,7 +2695,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-12",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262040_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770130003000"
     },
     {
       "id": "g-4582770130065000-2026-12",
@@ -2247,7 +2705,9 @@
       "maker": "バンダイ",
       "price": 300,
       "releaseMonth": "2026-12",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262039_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770130065000"
     },
     {
       "id": "g-4582770130089000-2026-12",
@@ -2255,7 +2715,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-12",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262038_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770130089000"
     },
     {
       "id": "g-4582770130171000-2026-12",
@@ -2263,7 +2725,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-12",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262033_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770130171000"
     },
     {
       "id": "g-4582770130461000-2026-12",
@@ -2271,7 +2735,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-12",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262036_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770130461000"
     },
     {
       "id": "g-4582770131482000-2026-12",
@@ -2279,7 +2745,9 @@
       "maker": "バンダイ",
       "price": 300,
       "releaseMonth": "2026-12",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262035_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770131482000"
     },
     {
       "id": "g-4582770139921000-2026-12",
@@ -2287,7 +2755,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-12",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262135_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770139921000"
     },
     {
       "id": "g-4582770139976000-2026-12",
@@ -2295,7 +2765,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-12",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262011_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770139976000"
     },
     {
       "id": "g-4582770140187000-2026-12",
@@ -2303,7 +2775,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-12",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262134_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770140187000"
     },
     {
       "id": "g-4582770140972000-2026-12",
@@ -2311,7 +2785,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-12",
-      "releaseWeek": 3
+      "releaseWeek": 3,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262006_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770140972000"
     },
     {
       "id": "g-4549660664451000-2026-12",
@@ -2320,7 +2796,9 @@
       "price": 500,
       "releaseMonth": "2026-12",
       "releaseWeek": 4,
-      "resale": true
+      "resale": true,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000171525_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4549660664451000"
     },
     {
       "id": "g-4549660664475000-2026-12",
@@ -2329,7 +2807,9 @@
       "price": 500,
       "releaseMonth": "2026-12",
       "releaseWeek": 4,
-      "resale": true
+      "resale": true,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000175152_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4549660664475000"
     },
     {
       "id": "g-4582769822216000-2026-12",
@@ -2338,7 +2818,9 @@
       "price": 300,
       "releaseMonth": "2026-12",
       "releaseWeek": 4,
-      "resale": true
+      "resale": true,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000234187_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582769822216000"
     },
     {
       "id": "g-4582769917271000-2026-12",
@@ -2347,7 +2829,9 @@
       "price": 300,
       "releaseMonth": "2026-12",
       "releaseWeek": 4,
-      "resale": true
+      "resale": true,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000239606_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582769917271000"
     },
     {
       "id": "g-4582769935497000-2026-12",
@@ -2356,7 +2840,9 @@
       "price": 300,
       "releaseMonth": "2026-12",
       "releaseWeek": 4,
-      "resale": true
+      "resale": true,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000246964_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582769935497000"
     },
     {
       "id": "g-4582769927522000-2026-12",
@@ -2365,7 +2851,9 @@
       "price": 400,
       "releaseMonth": "2026-12",
       "releaseWeek": 4,
-      "resale": true
+      "resale": true,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000246938_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582769927522000"
     },
     {
       "id": "g-4570118198037000-2026-12",
@@ -2374,7 +2862,9 @@
       "price": 400,
       "releaseMonth": "2026-12",
       "releaseWeek": 4,
-      "resale": true
+      "resale": true,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000248556_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4570118198037000"
     },
     {
       "id": "g-4570118181602000-2026-12",
@@ -2385,7 +2875,9 @@
       "releaseWeek": 4,
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262086_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4570118181602000"
     },
     {
       "id": "g-4570118184511000-2026-12",
@@ -2394,7 +2886,9 @@
       "price": 500,
       "releaseMonth": "2026-12",
       "releaseWeek": 4,
-      "total": 5
+      "total": 5,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262102_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4570118184511000"
     },
     {
       "id": "g-4570118186164000-2026-12",
@@ -2405,7 +2899,9 @@
       "releaseWeek": 4,
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262107_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4570118186164000"
     },
     {
       "id": "g-4570118196811000-2026-12",
@@ -2413,7 +2909,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-12",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262126_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4570118196811000"
     },
     {
       "id": "g-4570118197351000-2026-12",
@@ -2421,7 +2919,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-12",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262104_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4570118197351000"
     },
     {
       "id": "g-4582769891960000-2026-12",
@@ -2429,7 +2929,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-12",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262128_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582769891960000"
     },
     {
       "id": "g-4582769917127000-2026-12",
@@ -2437,7 +2939,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-12",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262112_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582769917127000"
     },
     {
       "id": "g-4582769981876000-2026-12",
@@ -2445,7 +2949,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-12",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262125_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582769981876000"
     },
     {
       "id": "g-4582769995200000-2026-12",
@@ -2454,7 +2960,9 @@
       "price": 400,
       "releaseMonth": "2026-12",
       "releaseWeek": 4,
-      "total": 6
+      "total": 6,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262031_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582769995200000"
     },
     {
       "id": "g-4582770003680000-2026-12",
@@ -2462,7 +2970,9 @@
       "maker": "バンダイ",
       "price": 300,
       "releaseMonth": "2026-12",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262084_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770003680000"
     },
     {
       "id": "g-4582770026573000-2026-12",
@@ -2473,7 +2983,9 @@
       "releaseWeek": 4,
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262022_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770026573000"
     },
     {
       "id": "g-4582770026863000-2026-12",
@@ -2481,7 +2993,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-12",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000253715_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770026863000"
     },
     {
       "id": "g-4582770027259000-2026-12",
@@ -2489,7 +3003,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-12",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262098_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770027259000"
     },
     {
       "id": "g-4582770027297000-2026-12",
@@ -2497,7 +3013,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-12",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262030_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770027297000"
     },
     {
       "id": "g-4582770053913000-2026-12",
@@ -2508,7 +3026,9 @@
       "releaseWeek": 4,
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262096_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770053913000"
     },
     {
       "id": "g-4582770054590000-2026-12",
@@ -2516,7 +3036,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-12",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262095_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770054590000"
     },
     {
       "id": "g-4582770054637000-2026-12",
@@ -2524,7 +3046,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-12",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262094_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770054637000"
     },
     {
       "id": "g-4582770054668000-2026-12",
@@ -2532,7 +3056,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-12",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262118_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770054668000"
     },
     {
       "id": "g-4582770054675000-2026-12",
@@ -2540,7 +3066,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-12",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262093_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770054675000"
     },
     {
       "id": "g-4582770054781000-2026-12",
@@ -2548,7 +3076,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-12",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262092_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770054781000"
     },
     {
       "id": "g-4582770054941000-2026-12",
@@ -2559,7 +3089,9 @@
       "releaseWeek": 4,
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262090_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770054941000"
     },
     {
       "id": "g-4582770055139000-2026-12",
@@ -2567,7 +3099,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-12",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262124_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770055139000"
     },
     {
       "id": "g-4582770055818000-2026-12",
@@ -2575,7 +3109,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-12",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262088_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770055818000"
     },
     {
       "id": "g-4582770056068000-2026-12",
@@ -2583,7 +3119,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-12",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262355_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770056068000"
     },
     {
       "id": "g-4582770056181000-2026-12",
@@ -2591,7 +3129,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-12",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262081_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770056181000"
     },
     {
       "id": "g-4582770061758000-2026-12",
@@ -2602,7 +3142,9 @@
       "releaseWeek": 4,
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262127_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770061758000"
     },
     {
       "id": "g-4582770068320000-2026-12",
@@ -2610,7 +3152,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-12",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262080_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770068320000"
     },
     {
       "id": "g-4582770069358000-2026-12",
@@ -2618,7 +3162,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-12",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262123_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770069358000"
     },
     {
       "id": "g-4582770070552000-2026-12",
@@ -2629,7 +3175,9 @@
       "releaseWeek": 4,
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262028_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770070552000"
     },
     {
       "id": "g-4582770070811000-2026-12",
@@ -2637,7 +3185,9 @@
       "maker": "バンダイ",
       "price": 300,
       "releaseMonth": "2026-12",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262070_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770070811000"
     },
     {
       "id": "g-4582770070866000-2026-12",
@@ -2645,7 +3195,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-12",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262068_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770070866000"
     },
     {
       "id": "g-4582770071009000-2026-12",
@@ -2653,7 +3205,9 @@
       "maker": "バンダイ",
       "price": 300,
       "releaseMonth": "2026-12",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262067_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770071009000"
     },
     {
       "id": "g-4582770071047000-2026-12",
@@ -2661,7 +3215,9 @@
       "maker": "バンダイ",
       "price": 300,
       "releaseMonth": "2026-12",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262065_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770071047000"
     },
     {
       "id": "g-4582770071108000-2026-12",
@@ -2669,7 +3225,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-12",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000256572_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770071108000"
     },
     {
       "id": "g-4582770071122000-2026-12",
@@ -2677,7 +3235,9 @@
       "maker": "バンダイ",
       "price": 300,
       "releaseMonth": "2026-12",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262063_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770071122000"
     },
     {
       "id": "g-4582770071214000-2026-12",
@@ -2685,7 +3245,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-12",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262027_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770071214000"
     },
     {
       "id": "g-4582770071320000-2026-12",
@@ -2693,7 +3255,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-12",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262062_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770071320000"
     },
     {
       "id": "g-4582770071382000-2026-12",
@@ -2701,7 +3265,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-12",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262122_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770071382000"
     },
     {
       "id": "g-4582770076530000-2026-12",
@@ -2709,7 +3275,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-12",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262061_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770076530000"
     },
     {
       "id": "g-4582770076615000-2026-12",
@@ -2717,7 +3285,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-12",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262026_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770076615000"
     },
     {
       "id": "g-4582770081435000-2026-12",
@@ -2725,7 +3295,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-12",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262138_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770081435000"
     },
     {
       "id": "g-4582770081558000-2026-12",
@@ -2733,7 +3305,9 @@
       "maker": "バンダイ",
       "price": 300,
       "releaseMonth": "2026-12",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262058_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770081558000"
     },
     {
       "id": "g-4582770094428000-2026-12",
@@ -2741,7 +3315,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-12",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262055_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770094428000"
     },
     {
       "id": "g-4582770094671000-2026-12",
@@ -2749,7 +3325,9 @@
       "maker": "バンダイ",
       "price": 300,
       "releaseMonth": "2026-12",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262054_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770094671000"
     },
     {
       "id": "g-4582770094794000-2026-12",
@@ -2757,7 +3335,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-12",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262121_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770094794000"
     },
     {
       "id": "g-4582770094879000-2026-12",
@@ -2765,7 +3345,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-12",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262053_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770094879000"
     },
     {
       "id": "g-4582770094893000-2026-12",
@@ -2776,7 +3358,9 @@
       "releaseWeek": 4,
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262052_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770094893000"
     },
     {
       "id": "g-4582770095463000-2026-12",
@@ -2787,7 +3371,9 @@
       "releaseWeek": 4,
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262049_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770095463000"
     },
     {
       "id": "g-4582770095555000-2026-12",
@@ -2798,7 +3384,9 @@
       "releaseWeek": 4,
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262047_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770095555000"
     },
     {
       "id": "g-4582770095630000-2026-12",
@@ -2806,7 +3394,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-12",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262018_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770095630000"
     },
     {
       "id": "g-4582770098389000-2026-12",
@@ -2815,7 +3405,9 @@
       "price": 500,
       "releaseMonth": "2026-12",
       "releaseWeek": 4,
-      "total": 4
+      "total": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262017_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770098389000"
     },
     {
       "id": "g-4582770098594000-2026-12",
@@ -2823,7 +3415,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-12",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262016_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770098594000"
     },
     {
       "id": "g-4582770098723000-2026-12",
@@ -2835,7 +3429,9 @@
       "tags": [
         "めじるし"
       ],
-      "total": 5
+      "total": 5,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262015_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770098723000"
     },
     {
       "id": "g-4582770121971000-2026-12",
@@ -2843,7 +3439,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-12",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262137_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770121971000"
     },
     {
       "id": "g-4582770122152000-2026-12",
@@ -2851,7 +3449,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-12",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262043_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770122152000"
     },
     {
       "id": "g-4582770122244000-2026-12",
@@ -2859,7 +3459,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-12",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262013_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770122244000"
     },
     {
       "id": "g-4582770122466000-2026-12",
@@ -2867,7 +3469,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-12",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262025_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770122466000"
     },
     {
       "id": "g-4582770122497000-2026-12",
@@ -2875,7 +3479,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-12",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262046_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770122497000"
     },
     {
       "id": "g-4582770129083000-2026-12",
@@ -2883,7 +3489,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-12",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262042_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770129083000"
     },
     {
       "id": "g-4582770129748000-2026-12",
@@ -2891,7 +3499,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-12",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262136_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770129748000"
     },
     {
       "id": "g-4582770130386000-2026-12",
@@ -2899,7 +3509,9 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-12",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262037_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770130386000"
     },
     {
       "id": "g-4582770131406000-2026-12",
@@ -2907,7 +3519,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2026-12",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262012_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770131406000"
     },
     {
       "id": "g-4582770140132000-2026-12",
@@ -2918,7 +3532,9 @@
       "releaseWeek": 4,
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262010_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770140132000"
     },
     {
       "id": "g-4582770140545000-2026-12",
@@ -2926,7 +3542,9 @@
       "maker": "バンダイ",
       "price": 300,
       "releaseMonth": "2026-12",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262009_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770140545000"
     },
     {
       "id": "g-4582770140644000-2026-12",
@@ -2937,7 +3555,9 @@
       "releaseWeek": 4,
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262008_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770140644000"
     },
     {
       "id": "g-4582770141344000-2026-12",
@@ -2949,7 +3569,9 @@
       "tags": [
         "めじるし"
       ],
-      "total": 5
+      "total": 5,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000261272_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770141344000"
     },
     {
       "id": "g-4582770157185000-2026-12",
@@ -2961,7 +3583,9 @@
       "tags": [
         "めじるし"
       ],
-      "resale": true
+      "resale": true,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262004_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770157185000"
     },
     {
       "id": "g-4582770172355000-2026-12",
@@ -2969,14 +3593,18 @@
       "maker": "バンダイ",
       "price": 500,
       "releaseMonth": "2026-12",
-      "releaseWeek": 4
+      "releaseWeek": 4,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262003_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770172355000"
     },
     {
       "id": "g-4582770070675000-2026-12",
       "name": "シャカシャカビーズチャーム RIIZE FANLIGHT ver.",
       "maker": "バンダイ",
       "price": 500,
-      "releaseMonth": "2026-12"
+      "releaseMonth": "2026-12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000256981_2.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770070675000"
     },
     {
       "id": "g-4570118184061000-2027-01",
@@ -2989,7 +3617,9 @@
         "めじるし"
       ],
       "resale": true,
-      "total": 6
+      "total": 6,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000213851_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4570118184061000"
     },
     {
       "id": "g-4570118181664000-2027-01",
@@ -2997,7 +3627,9 @@
       "maker": "バンダイ",
       "price": 400,
       "releaseMonth": "2027-01",
-      "releaseWeek": 2
+      "releaseWeek": 2,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262115_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4570118181664000"
     },
     {
       "id": "g-4582769860638000-2027-01",
@@ -3009,21 +3641,27 @@
         "めじるし"
       ],
       "resale": true,
-      "total": 6
+      "total": 6,
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000246978_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582769860638000"
     },
     {
       "id": "g-4570118186522000-2027-01",
       "name": "aespa ミニチュアパッケージチャーム",
       "maker": "バンダイ",
       "price": 400,
-      "releaseMonth": "2027-01"
+      "releaseMonth": "2027-01",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000256980_2.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4570118186522000"
     },
     {
       "id": "g-4582769935084000-2027-01",
       "name": "Capsuleトルソー 魔法騎士レイアース",
       "maker": "バンダイ",
       "price": 500,
-      "releaseMonth": "2027-01"
+      "releaseMonth": "2027-01",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262032_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582769935084000"
     },
     {
       "id": "g-4582770068535000-2027-01",
@@ -3033,7 +3671,9 @@
       "releaseMonth": "2027-01",
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259592_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770068535000"
     },
     {
       "id": "g-4582770069037000-2027-01",
@@ -3043,21 +3683,27 @@
       "releaseMonth": "2027-01",
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262029_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770069037000"
     },
     {
       "id": "g-4582770071368000-2027-01",
       "name": "黒子のバスケ ねむらせ隊",
       "maker": "バンダイ",
       "price": 400,
-      "releaseMonth": "2027-01"
+      "releaseMonth": "2027-01",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262799_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770071368000"
     },
     {
       "id": "g-4582770071412000-2027-01",
       "name": "豆ガシャ本 「ジャンプSQ.コミックスコレクション」",
       "maker": "バンダイ",
       "price": 500,
-      "releaseMonth": "2027-01"
+      "releaseMonth": "2027-01",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262551_2.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770071412000"
     },
     {
       "id": "g-4582770140705000-2027-01",
@@ -3067,14 +3713,18 @@
       "releaseMonth": "2027-01",
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262007_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770140705000"
     },
     {
       "id": "g-4582770156539000-2027-01",
       "name": "【バンダイナムコアミューズメント限定】機動戦士ガンダム MSメカニカルバスト ストライクフリーダムガンダム SPECIAL",
       "maker": "バンダイ",
       "price": 500,
-      "releaseMonth": "2027-01"
+      "releaseMonth": "2027-01",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000263041_1.jpg",
+      "pageUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770156539000"
     },
     {
       "id": "tt-Y088759-2026-11",
@@ -3083,7 +3733,9 @@
       "price": 400,
       "releaseMonth": "2026-11",
       "releaseWeek": 2,
-      "total": 5
+      "total": 5,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y088759_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y088759"
     },
     {
       "id": "tt-Y096952-2026-11",
@@ -3092,7 +3744,9 @@
       "price": 300,
       "releaseMonth": "2026-11",
       "releaseWeek": 2,
-      "total": 7
+      "total": 7,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y096952_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y096952"
     },
     {
       "id": "tt-Y097263-2026-11",
@@ -3101,7 +3755,9 @@
       "price": 300,
       "releaseMonth": "2026-11",
       "releaseWeek": 2,
-      "total": 4
+      "total": 4,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y097263_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y097263"
     },
     {
       "id": "tt-Y903373-2026-11",
@@ -3110,7 +3766,9 @@
       "price": 400,
       "releaseMonth": "2026-11",
       "releaseWeek": 2,
-      "total": 3
+      "total": 3,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y903373_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y903373"
     },
     {
       "id": "tt-Y904219-2026-11",
@@ -3119,7 +3777,9 @@
       "price": 300,
       "releaseMonth": "2026-11",
       "releaseWeek": 2,
-      "total": 5
+      "total": 5,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y904219_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y904219"
     },
     {
       "id": "tt-Y904363-2026-11",
@@ -3131,7 +3791,9 @@
       "total": 5,
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y904363_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y904363"
     },
     {
       "id": "tt-Y906251-2026-11",
@@ -3140,7 +3802,9 @@
       "price": 500,
       "releaseMonth": "2026-11",
       "releaseWeek": 2,
-      "total": 3
+      "total": 3,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y906251_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y906251"
     },
     {
       "id": "tt-Y906824-2026-11",
@@ -3149,7 +3813,9 @@
       "price": 300,
       "releaseMonth": "2026-11",
       "releaseWeek": 2,
-      "total": 7
+      "total": 7,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y906824_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y906824"
     },
     {
       "id": "tt-Y907623-2026-11",
@@ -3158,7 +3824,9 @@
       "price": 400,
       "releaseMonth": "2026-11",
       "releaseWeek": 2,
-      "total": 4
+      "total": 4,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y907623_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y907623"
     },
     {
       "id": "tt-Y907753-2026-11",
@@ -3167,7 +3835,9 @@
       "price": 400,
       "releaseMonth": "2026-11",
       "releaseWeek": 2,
-      "total": 5
+      "total": 5,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y907753_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y907753"
     },
     {
       "id": "tt-Y908491-2026-11",
@@ -3176,7 +3846,9 @@
       "price": 400,
       "releaseMonth": "2026-11",
       "releaseWeek": 2,
-      "total": 4
+      "total": 4,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y908491_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y908491"
     },
     {
       "id": "tt-Y908736-2026-11",
@@ -3185,7 +3857,9 @@
       "price": 400,
       "releaseMonth": "2026-11",
       "releaseWeek": 2,
-      "total": 4
+      "total": 4,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y908736_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y908736"
     },
     {
       "id": "tt-Y909016-2026-11",
@@ -3194,7 +3868,9 @@
       "price": 500,
       "releaseMonth": "2026-11",
       "releaseWeek": 2,
-      "total": 4
+      "total": 4,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y909016_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y909016"
     },
     {
       "id": "tt-Y911613-2026-11",
@@ -3206,7 +3882,9 @@
       "total": 4,
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y911613_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y911613"
     },
     {
       "id": "tt-Y086861-2026-11",
@@ -3215,7 +3893,9 @@
       "price": 400,
       "releaseMonth": "2026-11",
       "releaseWeek": 3,
-      "total": 4
+      "total": 4,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y086861_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y086861"
     },
     {
       "id": "tt-Y091582-2026-11",
@@ -3224,7 +3904,9 @@
       "price": 500,
       "releaseMonth": "2026-11",
       "releaseWeek": 3,
-      "total": 4
+      "total": 4,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y091582_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y091582"
     },
     {
       "id": "tt-Y094743-2026-11",
@@ -3233,7 +3915,9 @@
       "price": 400,
       "releaseMonth": "2026-11",
       "releaseWeek": 3,
-      "total": 4
+      "total": 4,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y094743_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y094743"
     },
     {
       "id": "tt-Y099380-2026-11",
@@ -3242,7 +3926,9 @@
       "price": 400,
       "releaseMonth": "2026-11",
       "releaseWeek": 3,
-      "total": 4
+      "total": 4,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y099380_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y099380"
     },
     {
       "id": "tt-Y904165-2026-11",
@@ -3251,7 +3937,9 @@
       "price": 400,
       "releaseMonth": "2026-11",
       "releaseWeek": 3,
-      "total": 4
+      "total": 4,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y904165_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y904165"
     },
     {
       "id": "tt-Y904776-2026-11",
@@ -3260,7 +3948,9 @@
       "price": 400,
       "releaseMonth": "2026-11",
       "releaseWeek": 3,
-      "total": 4
+      "total": 4,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y904776_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y904776"
     },
     {
       "id": "tt-Y905575-2026-11",
@@ -3269,7 +3959,9 @@
       "price": 300,
       "releaseMonth": "2026-11",
       "releaseWeek": 3,
-      "total": 9
+      "total": 9,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y905575_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y905575"
     },
     {
       "id": "tt-Y907098-2026-11",
@@ -3278,7 +3970,9 @@
       "price": 400,
       "releaseMonth": "2026-11",
       "releaseWeek": 3,
-      "total": 5
+      "total": 5,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y907098_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y907098"
     },
     {
       "id": "tt-Y907760-2026-11",
@@ -3290,7 +3984,9 @@
       "total": 5,
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y907760_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y907760"
     },
     {
       "id": "tt-Y909795-2026-11",
@@ -3302,7 +3998,9 @@
       "total": 12,
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y909795_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y909795"
     },
     {
       "id": "tt-Y912016-2026-11",
@@ -3314,7 +4012,9 @@
       "total": 5,
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y912016_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y912016"
     },
     {
       "id": "tt-Y912030-2026-11",
@@ -3323,7 +4023,9 @@
       "price": 500,
       "releaseMonth": "2026-11",
       "releaseWeek": 3,
-      "total": 5
+      "total": 5,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y912030_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y912030"
     },
     {
       "id": "tt-Y912337-2026-11",
@@ -3332,7 +4034,9 @@
       "price": 400,
       "releaseMonth": "2026-11",
       "releaseWeek": 3,
-      "total": 8
+      "total": 8,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y912337_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y912337"
     },
     {
       "id": "tt-Y088766-2026-11",
@@ -3341,7 +4045,9 @@
       "price": 400,
       "releaseMonth": "2026-11",
       "releaseWeek": 4,
-      "total": 5
+      "total": 5,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y088766_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y088766"
     },
     {
       "id": "tt-Y094453-2026-11",
@@ -3350,7 +4056,9 @@
       "price": 500,
       "releaseMonth": "2026-11",
       "releaseWeek": 4,
-      "total": 4
+      "total": 4,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y094453_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y094453"
     },
     {
       "id": "tt-Y099403-2026-11",
@@ -3359,7 +4067,9 @@
       "price": 400,
       "releaseMonth": "2026-11",
       "releaseWeek": 4,
-      "total": 12
+      "total": 12,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y099403_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y099403"
     },
     {
       "id": "tt-Y901393-2026-11",
@@ -3368,7 +4078,9 @@
       "price": 500,
       "releaseMonth": "2026-11",
       "releaseWeek": 4,
-      "total": 6
+      "total": 6,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y901393_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y901393"
     },
     {
       "id": "tt-Y905636-2026-11",
@@ -3377,7 +4089,9 @@
       "price": 400,
       "releaseMonth": "2026-11",
       "releaseWeek": 4,
-      "total": 4
+      "total": 4,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y905636_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y905636"
     },
     {
       "id": "tt-Y905902-2026-11",
@@ -3389,7 +4103,9 @@
       "total": 4,
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y905902_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y905902"
     },
     {
       "id": "tt-Y906022-2026-11",
@@ -3398,7 +4114,9 @@
       "price": 400,
       "releaseMonth": "2026-11",
       "releaseWeek": 4,
-      "total": 4
+      "total": 4,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y906022_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y906022"
     },
     {
       "id": "tt-Y906787-2026-11",
@@ -3407,7 +4125,9 @@
       "price": 300,
       "releaseMonth": "2026-11",
       "releaseWeek": 4,
-      "total": 5
+      "total": 5,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y906787_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y906787"
     },
     {
       "id": "tt-Y907715-2026-11",
@@ -3416,7 +4136,9 @@
       "price": 400,
       "releaseMonth": "2026-11",
       "releaseWeek": 4,
-      "total": 6
+      "total": 6,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y907715_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y907715"
     },
     {
       "id": "tt-Y908538-2026-11",
@@ -3425,7 +4147,9 @@
       "price": 300,
       "releaseMonth": "2026-11",
       "releaseWeek": 4,
-      "total": 4
+      "total": 4,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y908538_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y908538"
     },
     {
       "id": "tt-Y908675-2026-11",
@@ -3434,7 +4158,9 @@
       "price": 400,
       "releaseMonth": "2026-11",
       "releaseWeek": 4,
-      "total": 4
+      "total": 4,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y908675_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y908675"
     },
     {
       "id": "tt-Y908835-2026-11",
@@ -3443,7 +4169,9 @@
       "price": 400,
       "releaseMonth": "2026-11",
       "releaseWeek": 4,
-      "total": 5
+      "total": 5,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y908835_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y908835"
     },
     {
       "id": "tt-Y908842-2026-11",
@@ -3452,7 +4180,9 @@
       "price": 300,
       "releaseMonth": "2026-11",
       "releaseWeek": 4,
-      "total": 5
+      "total": 5,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y908842_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y908842"
     },
     {
       "id": "tt-Y908859-2026-11",
@@ -3461,7 +4191,9 @@
       "price": 400,
       "releaseMonth": "2026-11",
       "releaseWeek": 4,
-      "total": 5
+      "total": 5,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y908859_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y908859"
     },
     {
       "id": "tt-Y909047-2026-11",
@@ -3470,7 +4202,9 @@
       "price": 300,
       "releaseMonth": "2026-11",
       "releaseWeek": 4,
-      "total": 5
+      "total": 5,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y909047_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y909047"
     },
     {
       "id": "tt-Y909207-2026-11",
@@ -3479,7 +4213,9 @@
       "price": 300,
       "releaseMonth": "2026-11",
       "releaseWeek": 4,
-      "total": 5
+      "total": 5,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y909207_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y909207"
     },
     {
       "id": "tt-Y909474-2026-11",
@@ -3488,7 +4224,9 @@
       "price": 400,
       "releaseMonth": "2026-11",
       "releaseWeek": 4,
-      "total": 4
+      "total": 4,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y909474_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y909474"
     },
     {
       "id": "tt-Y909597-2026-11",
@@ -3500,7 +4238,9 @@
       "total": 6,
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y909597_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y909597"
     },
     {
       "id": "tt-Y909658-2026-11",
@@ -3512,7 +4252,9 @@
       "total": 5,
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y909658_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y909658"
     },
     {
       "id": "tt-Y909726-2026-11",
@@ -3521,7 +4263,9 @@
       "price": 300,
       "releaseMonth": "2026-11",
       "releaseWeek": 4,
-      "total": 6
+      "total": 6,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y909726_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y909726"
     },
     {
       "id": "tt-Y909788-2026-11",
@@ -3530,7 +4274,9 @@
       "price": 300,
       "releaseMonth": "2026-11",
       "releaseWeek": 4,
-      "total": 6
+      "total": 6,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y909788_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y909788"
     },
     {
       "id": "tt-Y910319-2026-11",
@@ -3539,7 +4285,9 @@
       "price": 400,
       "releaseMonth": "2026-11",
       "releaseWeek": 4,
-      "total": 6
+      "total": 6,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y910319_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y910319"
     },
     {
       "id": "tt-Y910555-2026-11",
@@ -3548,7 +4296,9 @@
       "price": 400,
       "releaseMonth": "2026-11",
       "releaseWeek": 4,
-      "total": 6
+      "total": 6,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y910555_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y910555"
     },
     {
       "id": "tt-Y911125-2026-11",
@@ -3557,7 +4307,9 @@
       "price": 300,
       "releaseMonth": "2026-11",
       "releaseWeek": 4,
-      "total": 7
+      "total": 7,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y911125_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y911125"
     },
     {
       "id": "tt-Y911767-2026-11",
@@ -3566,7 +4318,9 @@
       "price": 300,
       "releaseMonth": "2026-11",
       "releaseWeek": 4,
-      "total": 9
+      "total": 9,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y911767_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y911767"
     },
     {
       "id": "tt-Y911965-2026-11",
@@ -3575,7 +4329,9 @@
       "price": 300,
       "releaseMonth": "2026-11",
       "releaseWeek": 4,
-      "total": 5
+      "total": 5,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y911965_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y911965"
     },
     {
       "id": "tt-Y912375-2026-11",
@@ -3584,7 +4340,9 @@
       "price": 400,
       "releaseMonth": "2026-11",
       "releaseWeek": 4,
-      "total": 7
+      "total": 7,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y912375_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y912375"
     },
     {
       "id": "tt-Y912771-2026-11",
@@ -3593,7 +4351,9 @@
       "price": 300,
       "releaseMonth": "2026-11",
       "releaseWeek": 4,
-      "total": 11
+      "total": 11,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y912771_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y912771"
     },
     {
       "id": "tt-Y901614-2026-11",
@@ -3602,7 +4362,9 @@
       "price": 300,
       "releaseMonth": "2026-11",
       "releaseWeek": 5,
-      "total": 5
+      "total": 5,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y901614_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y901614"
     },
     {
       "id": "tt-Y903618-2026-11",
@@ -3611,7 +4373,9 @@
       "price": 400,
       "releaseMonth": "2026-11",
       "releaseWeek": 5,
-      "total": 6
+      "total": 6,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y903618_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y903618"
     },
     {
       "id": "tt-Y905001-2026-11",
@@ -3620,7 +4384,9 @@
       "price": 300,
       "releaseMonth": "2026-11",
       "releaseWeek": 5,
-      "total": 5
+      "total": 5,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y905001_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y905001"
     },
     {
       "id": "tt-Y905711-2026-11",
@@ -3629,7 +4395,9 @@
       "price": 300,
       "releaseMonth": "2026-11",
       "releaseWeek": 5,
-      "total": 7
+      "total": 7,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y905711_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y905711"
     },
     {
       "id": "tt-Y906503-2026-11",
@@ -3638,7 +4406,9 @@
       "price": 300,
       "releaseMonth": "2026-11",
       "releaseWeek": 5,
-      "total": 5
+      "total": 5,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y906503_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y906503"
     },
     {
       "id": "tt-Y906527-2026-11",
@@ -3647,7 +4417,9 @@
       "price": 400,
       "releaseMonth": "2026-11",
       "releaseWeek": 5,
-      "total": 4
+      "total": 4,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y906527_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y906527"
     },
     {
       "id": "tt-Y911248-2026-11",
@@ -3656,7 +4428,9 @@
       "price": 300,
       "releaseMonth": "2026-11",
       "releaseWeek": 5,
-      "total": 5
+      "total": 5,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y911248_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y911248"
     },
     {
       "id": "tt-Y912238-2026-11",
@@ -3668,7 +4442,9 @@
       "total": 6,
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y912238_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y912238"
     },
     {
       "id": "tt-Y096457-2026-12",
@@ -3677,7 +4453,9 @@
       "price": 400,
       "releaseMonth": "2026-12",
       "releaseWeek": 1,
-      "total": 4
+      "total": 4,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y096457_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y096457"
     },
     {
       "id": "tt-Y099687-2026-12",
@@ -3686,7 +4464,9 @@
       "price": 300,
       "releaseMonth": "2026-12",
       "releaseWeek": 1,
-      "total": 4
+      "total": 4,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y099687_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y099687"
     },
     {
       "id": "tt-Y900129-2026-12",
@@ -3695,7 +4475,9 @@
       "price": 400,
       "releaseMonth": "2026-12",
       "releaseWeek": 1,
-      "total": 4
+      "total": 4,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y900129_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y900129"
     },
     {
       "id": "tt-Y901201-2026-12",
@@ -3704,7 +4486,9 @@
       "price": 400,
       "releaseMonth": "2026-12",
       "releaseWeek": 1,
-      "total": 4
+      "total": 4,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y901201_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y901201"
     },
     {
       "id": "tt-Y905087-2026-12",
@@ -3713,7 +4497,9 @@
       "price": 400,
       "releaseMonth": "2026-12",
       "releaseWeek": 1,
-      "total": 4
+      "total": 4,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y905087_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y905087"
     },
     {
       "id": "tt-Y905438-2026-12",
@@ -3722,7 +4508,9 @@
       "price": 400,
       "releaseMonth": "2026-12",
       "releaseWeek": 1,
-      "total": 4
+      "total": 4,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y905438_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y905438"
     },
     {
       "id": "tt-Y906275-2026-12",
@@ -3731,7 +4519,9 @@
       "price": 400,
       "releaseMonth": "2026-12",
       "releaseWeek": 1,
-      "total": 5
+      "total": 5,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y906275_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y906275"
     },
     {
       "id": "tt-Y906626-2026-12",
@@ -3740,7 +4530,9 @@
       "price": 500,
       "releaseMonth": "2026-12",
       "releaseWeek": 1,
-      "total": 3
+      "total": 3,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y906626_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y906626"
     },
     {
       "id": "tt-Y907869-2026-12",
@@ -3752,7 +4544,9 @@
       "total": 6,
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y907869_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y907869"
     },
     {
       "id": "tt-Y908521-2026-12",
@@ -3761,7 +4555,9 @@
       "price": 500,
       "releaseMonth": "2026-12",
       "releaseWeek": 1,
-      "total": 5
+      "total": 5,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y908521_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y908521"
     },
     {
       "id": "tt-Y909078-2026-12",
@@ -3770,7 +4566,9 @@
       "price": 400,
       "releaseMonth": "2026-12",
       "releaseWeek": 1,
-      "total": 5
+      "total": 5,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y909078_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y909078"
     },
     {
       "id": "tt-Y909436-2026-12",
@@ -3778,7 +4576,9 @@
       "maker": "タカラトミーアーツ",
       "price": 400,
       "releaseMonth": "2026-12",
-      "releaseWeek": 1
+      "releaseWeek": 1,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y909436_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y909436"
     },
     {
       "id": "tt-Y910975-2026-12",
@@ -3787,7 +4587,9 @@
       "price": 500,
       "releaseMonth": "2026-12",
       "releaseWeek": 1,
-      "total": 5
+      "total": 5,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y910975_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y910975"
     },
     {
       "id": "tt-Y911293-2026-12",
@@ -3796,7 +4598,9 @@
       "price": 400,
       "releaseMonth": "2026-12",
       "releaseWeek": 1,
-      "total": 8
+      "total": 8,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y911293_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y911293"
     },
     {
       "id": "tt-Y911699-2026-12",
@@ -3805,7 +4609,9 @@
       "price": 400,
       "releaseMonth": "2026-12",
       "releaseWeek": 1,
-      "total": 4
+      "total": 4,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y911699_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y911699"
     },
     {
       "id": "tt-Y912214-2026-12",
@@ -3814,7 +4620,9 @@
       "price": 300,
       "releaseMonth": "2026-12",
       "releaseWeek": 1,
-      "total": 12
+      "total": 12,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y912214_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y912214"
     },
     {
       "id": "tt-Y913075-2026-12",
@@ -3823,7 +4631,9 @@
       "price": 400,
       "releaseMonth": "2026-12",
       "releaseWeek": 1,
-      "total": 5
+      "total": 5,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y913075_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y913075"
     },
     {
       "id": "tt-Y093739-2026-12",
@@ -3832,7 +4642,9 @@
       "price": 400,
       "releaseMonth": "2026-12",
       "releaseWeek": 2,
-      "total": 8
+      "total": 8,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y093739_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y093739"
     },
     {
       "id": "tt-Y901683-2026-12",
@@ -3841,7 +4653,9 @@
       "price": 500,
       "releaseMonth": "2026-12",
       "releaseWeek": 2,
-      "total": 5
+      "total": 5,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y901683_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y901683"
     },
     {
       "id": "tt-Y904318-2026-12",
@@ -3850,7 +4664,9 @@
       "price": 500,
       "releaseMonth": "2026-12",
       "releaseWeek": 2,
-      "total": 4
+      "total": 4,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y904318_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y904318"
     },
     {
       "id": "tt-Y904325-2026-12",
@@ -3859,7 +4675,9 @@
       "price": 500,
       "releaseMonth": "2026-12",
       "releaseWeek": 2,
-      "total": 4
+      "total": 4,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y904325_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y904325"
     },
     {
       "id": "tt-Y905025-2026-12",
@@ -3868,7 +4686,9 @@
       "price": 400,
       "releaseMonth": "2026-12",
       "releaseWeek": 2,
-      "total": 5
+      "total": 5,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y905025_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y905025"
     },
     {
       "id": "tt-Y905186-2026-12",
@@ -3877,7 +4697,9 @@
       "price": 300,
       "releaseMonth": "2026-12",
       "releaseWeek": 2,
-      "total": 4
+      "total": 4,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y905186_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y905186"
     },
     {
       "id": "tt-Y905773-2026-12",
@@ -3886,7 +4708,9 @@
       "price": 400,
       "releaseMonth": "2026-12",
       "releaseWeek": 2,
-      "total": 4
+      "total": 4,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y905773_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y905773"
     },
     {
       "id": "tt-Y905780-2026-12",
@@ -3895,7 +4719,9 @@
       "price": 400,
       "releaseMonth": "2026-12",
       "releaseWeek": 2,
-      "total": 6
+      "total": 6,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y905780_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y905780"
     },
     {
       "id": "tt-Y907371-2026-12",
@@ -3904,7 +4730,9 @@
       "price": 300,
       "releaseMonth": "2026-12",
       "releaseWeek": 2,
-      "total": 4
+      "total": 4,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y907371_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y907371"
     },
     {
       "id": "tt-Y907609-2026-12",
@@ -3916,7 +4744,9 @@
       "total": 5,
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y907609_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y907609"
     },
     {
       "id": "tt-Y908156-2026-12",
@@ -3925,7 +4755,9 @@
       "price": 400,
       "releaseMonth": "2026-12",
       "releaseWeek": 2,
-      "total": 5
+      "total": 5,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y908156_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y908156"
     },
     {
       "id": "tt-Y908545-2026-12",
@@ -3934,7 +4766,9 @@
       "price": 300,
       "releaseMonth": "2026-12",
       "releaseWeek": 2,
-      "total": 5
+      "total": 5,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y908545_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y908545"
     },
     {
       "id": "tt-Y908637-2026-12",
@@ -3943,7 +4777,9 @@
       "price": 500,
       "releaseMonth": "2026-12",
       "releaseWeek": 2,
-      "total": 6
+      "total": 6,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y908637_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y908637"
     },
     {
       "id": "tt-Y908712-2026-12",
@@ -3952,7 +4788,9 @@
       "price": 400,
       "releaseMonth": "2026-12",
       "releaseWeek": 2,
-      "total": 4
+      "total": 4,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y908712_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y908712"
     },
     {
       "id": "tt-Y908958-2026-12",
@@ -3961,7 +4799,9 @@
       "price": 400,
       "releaseMonth": "2026-12",
       "releaseWeek": 2,
-      "total": 4
+      "total": 4,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y908958_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y908958"
     },
     {
       "id": "tt-Y909467-2026-12",
@@ -3970,7 +4810,9 @@
       "price": 400,
       "releaseMonth": "2026-12",
       "releaseWeek": 2,
-      "total": 5
+      "total": 5,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y909467_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y909467"
     },
     {
       "id": "tt-Y909665-2026-12",
@@ -3981,7 +4823,9 @@
       "releaseWeek": 2,
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y909665_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y909665"
     },
     {
       "id": "tt-Y910449-2026-12",
@@ -3993,7 +4837,9 @@
       "total": 5,
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y910449_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y910449"
     },
     {
       "id": "tt-Y910562-2026-12",
@@ -4002,7 +4848,9 @@
       "price": 400,
       "releaseMonth": "2026-12",
       "releaseWeek": 2,
-      "total": 7
+      "total": 7,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y910562_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y910562"
     },
     {
       "id": "tt-Y911262-2026-12",
@@ -4011,7 +4859,9 @@
       "price": 400,
       "releaseMonth": "2026-12",
       "releaseWeek": 2,
-      "total": 5
+      "total": 5,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y911262_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y911262"
     },
     {
       "id": "tt-Y911279-2026-12",
@@ -4020,7 +4870,9 @@
       "price": 300,
       "releaseMonth": "2026-12",
       "releaseWeek": 2,
-      "total": 5
+      "total": 5,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y911279_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y911279"
     },
     {
       "id": "tt-Y911873-2026-12",
@@ -4032,7 +4884,9 @@
       "total": 9,
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y911873_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y911873"
     },
     {
       "id": "tt-Y911958-2026-12",
@@ -4041,7 +4895,9 @@
       "price": 400,
       "releaseMonth": "2026-12",
       "releaseWeek": 2,
-      "total": 5
+      "total": 5,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y911958_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y911958"
     },
     {
       "id": "tt-Y912153-2026-12",
@@ -4050,7 +4906,9 @@
       "price": 500,
       "releaseMonth": "2026-12",
       "releaseWeek": 2,
-      "total": 5
+      "total": 5,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y912153_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y912153"
     },
     {
       "id": "tt-Y912641-2026-12",
@@ -4062,7 +4920,9 @@
       "total": 5,
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y912641_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y912641"
     },
     {
       "id": "tt-Y912788-2026-12",
@@ -4074,7 +4934,9 @@
       "total": 4,
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y912788_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y912788"
     },
     {
       "id": "tt-Y913327-2026-12",
@@ -4083,7 +4945,9 @@
       "price": 500,
       "releaseMonth": "2026-12",
       "releaseWeek": 2,
-      "total": 4
+      "total": 4,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y913327_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y913327"
     },
     {
       "id": "tt-Y093142-2026-12",
@@ -4092,7 +4956,9 @@
       "price": 500,
       "releaseMonth": "2026-12",
       "releaseWeek": 3,
-      "total": 4
+      "total": 4,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y093142_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y093142"
     },
     {
       "id": "tt-Y901706-2026-12",
@@ -4101,7 +4967,9 @@
       "price": 300,
       "releaseMonth": "2026-12",
       "releaseWeek": 3,
-      "total": 7
+      "total": 7,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y901706_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y901706"
     },
     {
       "id": "tt-Y901942-2026-12",
@@ -4110,7 +4978,9 @@
       "price": 300,
       "releaseMonth": "2026-12",
       "releaseWeek": 3,
-      "total": 8
+      "total": 8,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y901942_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y901942"
     },
     {
       "id": "tt-Y903397-2026-12",
@@ -4119,7 +4989,9 @@
       "price": 400,
       "releaseMonth": "2026-12",
       "releaseWeek": 3,
-      "total": 4
+      "total": 4,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y903397_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y903397"
     },
     {
       "id": "tt-Y904172-2026-12",
@@ -4128,7 +5000,9 @@
       "price": 400,
       "releaseMonth": "2026-12",
       "releaseWeek": 3,
-      "total": 4
+      "total": 4,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y904172_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y904172"
     },
     {
       "id": "tt-Y904301-2026-12",
@@ -4137,7 +5011,9 @@
       "price": 400,
       "releaseMonth": "2026-12",
       "releaseWeek": 3,
-      "total": 4
+      "total": 4,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y904301_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y904301"
     },
     {
       "id": "tt-Y906145-2026-12",
@@ -4146,7 +5022,9 @@
       "price": 400,
       "releaseMonth": "2026-12",
       "releaseWeek": 3,
-      "total": 4
+      "total": 4,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y906145_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y906145"
     },
     {
       "id": "tt-Y906510-2026-12",
@@ -4155,7 +5033,9 @@
       "price": 500,
       "releaseMonth": "2026-12",
       "releaseWeek": 3,
-      "total": 5
+      "total": 5,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y906510_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y906510"
     },
     {
       "id": "tt-Y906534-2026-12",
@@ -4164,7 +5044,9 @@
       "price": 300,
       "releaseMonth": "2026-12",
       "releaseWeek": 3,
-      "total": 5
+      "total": 5,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y906534_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y906534"
     },
     {
       "id": "tt-Y906947-2026-12",
@@ -4173,7 +5055,9 @@
       "price": 400,
       "releaseMonth": "2026-12",
       "releaseWeek": 3,
-      "total": 5
+      "total": 5,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y906947_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y906947"
     },
     {
       "id": "tt-Y907548-2026-12",
@@ -4182,7 +5066,9 @@
       "price": 400,
       "releaseMonth": "2026-12",
       "releaseWeek": 3,
-      "total": 4
+      "total": 4,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y907548_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y907548"
     },
     {
       "id": "tt-Y908972-2026-12",
@@ -4191,7 +5077,9 @@
       "price": 300,
       "releaseMonth": "2026-12",
       "releaseWeek": 3,
-      "total": 4
+      "total": 4,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y908972_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y908972"
     },
     {
       "id": "tt-Y909719-2026-12",
@@ -4200,7 +5088,9 @@
       "price": 300,
       "releaseMonth": "2026-12",
       "releaseWeek": 3,
-      "total": 6
+      "total": 6,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y909719_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y909719"
     },
     {
       "id": "tt-Y910593-2026-12",
@@ -4209,7 +5099,9 @@
       "price": 300,
       "releaseMonth": "2026-12",
       "releaseWeek": 3,
-      "total": 5
+      "total": 5,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y910593_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y910593"
     },
     {
       "id": "tt-Y910616-2026-12",
@@ -4218,7 +5110,9 @@
       "price": 400,
       "releaseMonth": "2026-12",
       "releaseWeek": 3,
-      "total": 8
+      "total": 8,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y910616_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y910616"
     },
     {
       "id": "tt-Y912160-2026-12",
@@ -4227,7 +5121,9 @@
       "price": 300,
       "releaseMonth": "2026-12",
       "releaseWeek": 3,
-      "total": 15
+      "total": 15,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y912160_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y912160"
     },
     {
       "id": "tt-Y912993-2026-12",
@@ -4236,7 +5132,9 @@
       "price": 300,
       "releaseMonth": "2026-12",
       "releaseWeek": 3,
-      "total": 6
+      "total": 6,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y912993_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y912993"
     },
     {
       "id": "tt-Y913563-2026-12",
@@ -4245,7 +5143,9 @@
       "price": 300,
       "releaseMonth": "2026-12",
       "releaseWeek": 3,
-      "total": 5
+      "total": 5,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y913563_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y913563"
     },
     {
       "id": "tt-Y083822-2026-12",
@@ -4254,7 +5154,9 @@
       "price": 500,
       "releaseMonth": "2026-12",
       "releaseWeek": 4,
-      "total": 4
+      "total": 4,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y083822_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y083822"
     },
     {
       "id": "tt-Y096204-2026-12",
@@ -4263,7 +5165,9 @@
       "price": 400,
       "releaseMonth": "2026-12",
       "releaseWeek": 4,
-      "total": 7
+      "total": 7,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y096204_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y096204"
     },
     {
       "id": "tt-Y904752-2026-12",
@@ -4275,7 +5179,9 @@
       "total": 5,
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y904752_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y904752"
     },
     {
       "id": "tt-Y906657-2026-12",
@@ -4284,7 +5190,9 @@
       "price": 500,
       "releaseMonth": "2026-12",
       "releaseWeek": 4,
-      "total": 4
+      "total": 4,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y906657_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y906657"
     },
     {
       "id": "tt-Y907333-2026-12",
@@ -4293,7 +5201,9 @@
       "price": 400,
       "releaseMonth": "2026-12",
       "releaseWeek": 4,
-      "total": 4
+      "total": 4,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y907333_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y907333"
     },
     {
       "id": "tt-Y908507-2026-12",
@@ -4302,7 +5212,9 @@
       "price": 500,
       "releaseMonth": "2026-12",
       "releaseWeek": 4,
-      "total": 5
+      "total": 5,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y908507_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y908507"
     },
     {
       "id": "tt-Y908514-2026-12",
@@ -4311,7 +5223,9 @@
       "price": 500,
       "releaseMonth": "2026-12",
       "releaseWeek": 4,
-      "total": 5
+      "total": 5,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y908514_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y908514"
     },
     {
       "id": "tt-Y909290-2026-12",
@@ -4320,7 +5234,9 @@
       "price": 500,
       "releaseMonth": "2026-12",
       "releaseWeek": 4,
-      "total": 5
+      "total": 5,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y909290_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y909290"
     },
     {
       "id": "tt-Y909313-2026-12",
@@ -4329,7 +5245,9 @@
       "price": 400,
       "releaseMonth": "2026-12",
       "releaseWeek": 4,
-      "total": 6
+      "total": 6,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y909313_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y909313"
     },
     {
       "id": "tt-Y912917-2026-12",
@@ -4338,7 +5256,9 @@
       "price": 500,
       "releaseMonth": "2026-12",
       "releaseWeek": 4,
-      "total": 6
+      "total": 6,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y912917_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y912917"
     },
     {
       "id": "tt-Y913686-2026-12",
@@ -4347,7 +5267,9 @@
       "price": 300,
       "releaseMonth": "2026-12",
       "releaseWeek": 4,
-      "total": 4
+      "total": 4,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y913686_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y913686"
     },
     {
       "id": "tt-Y089572-2027-01",
@@ -4356,7 +5278,9 @@
       "price": 300,
       "releaseMonth": "2027-01",
       "releaseWeek": 1,
-      "total": 5
+      "total": 5,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y089572_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y089572"
     },
     {
       "id": "tt-Y905032-2027-01",
@@ -4365,7 +5289,9 @@
       "price": 400,
       "releaseMonth": "2027-01",
       "releaseWeek": 1,
-      "total": 4
+      "total": 4,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y905032_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y905032"
     },
     {
       "id": "tt-Y905827-2027-01",
@@ -4374,7 +5300,9 @@
       "price": 400,
       "releaseMonth": "2027-01",
       "releaseWeek": 1,
-      "total": 5
+      "total": 5,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y905827_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y905827"
     },
     {
       "id": "tt-Y901690-2027-01",
@@ -4382,7 +5310,9 @@
       "maker": "タカラトミーアーツ",
       "price": 500,
       "releaseMonth": "2027-01",
-      "total": 5
+      "total": 5,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y901690_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y901690"
     },
     {
       "id": "tt-Y903670-2027-01",
@@ -4390,7 +5320,9 @@
       "maker": "タカラトミーアーツ",
       "price": 500,
       "releaseMonth": "2027-01",
-      "total": 4
+      "total": 4,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y903670_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y903670"
     },
     {
       "id": "tt-Y907777-2027-01",
@@ -4398,7 +5330,9 @@
       "maker": "タカラトミーアーツ",
       "price": 400,
       "releaseMonth": "2027-01",
-      "total": 4
+      "total": 4,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y907777_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y907777"
     },
     {
       "id": "tt-Y907791-2027-01",
@@ -4406,7 +5340,9 @@
       "maker": "タカラトミーアーツ",
       "price": 300,
       "releaseMonth": "2027-01",
-      "total": 5
+      "total": 5,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y907791_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y907791"
     },
     {
       "id": "tt-Y908569-2027-01",
@@ -4417,7 +5353,9 @@
       "total": 5,
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y908569_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y908569"
     },
     {
       "id": "tt-Y909337-2027-01",
@@ -4425,7 +5363,9 @@
       "maker": "タカラトミーアーツ",
       "price": 400,
       "releaseMonth": "2027-01",
-      "total": 4
+      "total": 4,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y909337_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y909337"
     },
     {
       "id": "tt-Y909344-2027-01",
@@ -4433,7 +5373,9 @@
       "maker": "タカラトミーアーツ",
       "price": 400,
       "releaseMonth": "2027-01",
-      "total": 4
+      "total": 4,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y909344_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y909344"
     },
     {
       "id": "tt-Y909375-2027-01",
@@ -4441,7 +5383,9 @@
       "maker": "タカラトミーアーツ",
       "price": 500,
       "releaseMonth": "2027-01",
-      "total": 5
+      "total": 5,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y909375_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y909375"
     },
     {
       "id": "tt-Y909559-2027-01",
@@ -4449,7 +5393,9 @@
       "maker": "タカラトミーアーツ",
       "price": 400,
       "releaseMonth": "2027-01",
-      "total": 6
+      "total": 6,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y909559_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y909559"
     },
     {
       "id": "tt-Y909801-2027-01",
@@ -4460,7 +5406,9 @@
       "total": 5,
       "tags": [
         "めじるし"
-      ]
+      ],
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y909801_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y909801"
     },
     {
       "id": "tt-Y910524-2027-01",
@@ -4468,7 +5416,9 @@
       "maker": "タカラトミーアーツ",
       "price": 400,
       "releaseMonth": "2027-01",
-      "total": 4
+      "total": 4,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y910524_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y910524"
     },
     {
       "id": "tt-Y910531-2027-01",
@@ -4476,7 +5426,9 @@
       "maker": "タカラトミーアーツ",
       "price": 300,
       "releaseMonth": "2027-01",
-      "total": 5
+      "total": 5,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y910531_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y910531"
     },
     {
       "id": "tt-Y910715-2027-01",
@@ -4484,7 +5436,9 @@
       "maker": "タカラトミーアーツ",
       "price": 500,
       "releaseMonth": "2027-01",
-      "total": 4
+      "total": 4,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y910715_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y910715"
     },
     {
       "id": "tt-Y911019-2027-01",
@@ -4492,7 +5446,9 @@
       "maker": "タカラトミーアーツ",
       "price": 300,
       "releaseMonth": "2027-01",
-      "total": 5
+      "total": 5,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y911019_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y911019"
     },
     {
       "id": "tt-Y912009-2027-01",
@@ -4500,7 +5456,9 @@
       "maker": "タカラトミーアーツ",
       "price": 400,
       "releaseMonth": "2027-01",
-      "total": 4
+      "total": 4,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y912009_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y912009"
     },
     {
       "id": "tt-Y912689-2027-01",
@@ -4508,7 +5466,9 @@
       "maker": "タカラトミーアーツ",
       "price": 500,
       "releaseMonth": "2027-01",
-      "total": 5
+      "total": 5,
+      "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y912689_b.jpg",
+      "pageUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y912689"
     },
     {
       "id": "toystory-sid",
